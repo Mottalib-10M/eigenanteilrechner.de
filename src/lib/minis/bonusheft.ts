@@ -14,7 +14,7 @@ export default (l: L): MiniSpec => ({
     const r = M.bonusStufe(v.jahre, !!v.luecke);
     return {
       head: [T(l, 'Ihr Festzuschuss', 'Your subsidy'), `${eur2(b.eur[r.stufe], l)} (${stufeLabel(r.stufe, l)})`],
-      rows: [[T(l, 'Mehr als ohne Bonusheft', 'More than without a booklet'), eur(b.eur[r.stufe] - b.eur[0], l)], [T(l, 'Möglich mit Kulanz der Kasse (75 %)', 'Possible at the insurer’s discretion (75%)'), r.kann75 ? eur2(b.eur[2], l) : T(l, 'nicht einschlägig', 'not applicable')]],
+      rows: [[T(l, 'Mehr als ohne Bonusheft', 'More than without a booklet'), eur(b.eur[r.stufe] - b.eur[0], l)], [T(l, 'Möglich mit Kulanz der Kasse (75 %)', 'Possible at the insurer’s discretion (75%)'), r.kann75 ? eur2(b.eur[2], l) : T(l, 'trifft bei Ihnen nicht zu', 'does not apply to you')]],
       details: T(l, 'Ab 18 Jahren zählt eine Untersuchung je Kalenderjahr, von 6 bis 17 Jahren eine je Kalenderhalbjahr. Ein fehlendes Jahr 2020 schadet nicht.', 'From 18, one check-up per calendar year counts; from 6 to 17, one per calendar half-year. A missing 2020 does no harm.'),
       sources: T(l, '§ 55 Abs. 1 Satz 3 bis 8 und § 22 Abs. 1 SGB V.', 's. 55(1) sentences 3-8 and s. 22(1) SGB V.'),
     };

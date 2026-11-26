@@ -1,0 +1,602 @@
+ 
+ 
+ 
+Richtlinie  
+des Gemeinsamen Bundesauschusses  
+für eine ausreichende, zweckmäßige und 
+wirtschaftliche vertragszahnärztliche Versorgung 
+(Behandlungsrichtlinie)  
+in der Fassung vom 4. Juni 2003/24. September 2003 
+veröffentlicht im Bundesanzeiger 2003 (S. 24 966) 
+in Kraft getreten am 1. Januar 2004 
+zuletzt geändert am 16. Dezember 2021 
+veröffentlicht im Bundesanzeiger am 8. März 2022 (BAnz AT 08.03.2022 B4) 
+in Kraft getreten am 9. März 2022 
+ 
+  
+=====PAGE
+2 
+   
+Inhalt 
+A. Allgemeines ............................................................................................................ 3 
+B. Vertragszahnärztliche Behandlung .......................................................................... 5 
+I. Befunderhebung und Diagnose einschließlich Dokumentation; Parodontaler 
+Screening-Index (PSI) ................................................................................................ 5 
+II. Röntgendiagnostik .................................................................................................... 6 
+III. Konservierende Behandlung .................................................................................... 6 
+IV. Chirurgische Behandlung .......................................................................................... 9 
+V. Behandlung von Parodontalerkrankungen außerhalb der systematischen 
+Behandlung von Parodontitis und anderer Parodontalerkrankungen .................. 10 
+VI. Sonstige Behandlungsmaßnahmen ........................................................................ 11 
+VII. Ausnahmeindikationen für implantologische Leistungen ...................................... 13 
+C. Verordnung von Arzneimitteln .............................................................................. 15 
+I. Allgemeine Grundsätze .......................................................................................... 15 
+II. Auswahl der Arzneimittel ....................................................................................... 15 
+III. Verordnungsumfang ............................................................................................... 16 
+IV. Hinweise auf Verordnungsmöglichkeiten und Preisgestaltung ............................. 17 
+=====PAGE
+ 
+3 
+        
+A. Allgemeines 
+1. Die vom Bundesausschuss der Zahnärzte und Krankenkassen gemäß § 92 Abs. 1 SGB V 
+beschlossenen Richtlinien sichern die Maßnahmen, die im Sinne der §§ 2, 12 Abs. 1 und 
+70 SGB V. Gewähr für eine ausreichende, zweckmäßige und wirtschaftliche Behandlung 
+der Versicherten bieten sowie eine dem allgemein anerkannten Stand der 
+medizinischen Erkenntnisse und dem medizinischen Fortschritt berücksichtigende 
+Versorgung der Versicherten gewä hrleisten. Sie sind auf eine ursachengerechte, 
+zahnsubstanzschonende und präventi onsorientierte zahnärztliche Behandlung 
+ausgerichtet. Die Richtlinien sind auch Kriterien im Sinne von § 136 Abs. 1 Satz 2 SGB V. 
+Die Abrechenbarkeit der in diesen Richtlinien beschriebenen Maßnahmen regeln die 
+Vertragspartner gemäß § 87 SGB V. 
+2. Die vertragszahnärztliche Versorgung umfasst die Maßnahmen, die geeignet sind, 
+Krankheiten der Zähne, des Mundes und der Kiefer nach dem wissenschaftlich 
+anerkannten Stand der medizinischen Erkenntnisse zu verhüten, zu heilen, durch diese 
+Krankheiten verursachte Beschwerden zu lindern oder Verschlimmerungen 
+abzuwenden, soweit diese Maßnahmen nicht der Eigenverantwortung der Versicherten 
+zugerechnet werden. Die Versicherten sind für ihre Gesundheit mit verantwortlich; sie 
+sollen durch eine gesundheitsbewusste Lebensführung, durch frühzeitige Beteiligung an 
+gesundheitlichen Vorsorgemaßnahmen sowie durch aktive Mitwirkung an der 
+Krankenbehandlung dazu beitragen, den Eintritt von Krankheit zu vermeiden oder ihre 
+Folgen zu überwinden. 
+Ob die Behandlung zum Erfolg führt, ist auch von der aktiven Mitwirkung des Patienten 
+abhängig; deswegen soll der Zahnarzt (Vertragszahnarzt) den Patienten auf die 
+Notwendigkeit einer ausreichenden Mundhygiene hinweisen. 
+Außerdem soll der Zahnarzt den Patienten darauf hinweisen, dass eine zahnärztliche 
+Behandlung einer entsprechenden Mitarbeit des Patienten bedarf. Einzelheiten über die 
+erforderliche Mitarbeit des Patienten werden für die einzelnen Behandlungsbereiche in 
+den Richtlinien näher beschrieben. 
+3. Maßnahmen, die lediglich kosmetischen Zwecken dienen, gehören nicht zur 
+vertragszahnärztlichen Versorgung. 
+4. Im Rahmen der vertragszahnärztlichen Versorgung bestimmt der Zahnarzt nach 
+entsprechender Aufklärung und unter Wahrung des Selbstbestimmungsrechts des 
+Patienten Art und Umfang der Behandlungsmaß nahmen. Der Zahnarzt hat auf ei ne 
+zweckmäßige Verwendung der von der Gemeinschaft aufgebrachten Mittel der 
+Krankenversicherung zu achten. Das Maß des medizinisch Notwendigen darf nicht 
+überschritten werden. Die diagnostischen Maßnahmen und die Therapie haben dem 
+Gebot der Wirtschaftlichkeit zu entsprechen. 
+5. Zur vertragszahnärztlichen Versorgung gehört die Tätigkeit eines Zahnarztes auch dann, 
+wenn er sie auf Veranlassung eines Arztes vornimmt. 
+6. Bei der vertragszahnärztlichen Versorgung sind Maßnahmen der Praxishygiene und des 
+Infektionsschutzes von Patienten, Personal und Zahnärzten sorgfältig zu beachten. 
+=====PAGE
+4 
+   
+7. Es sollen nur Untersuchungs - oder Heilmethoden angewandt werden, deren 
+diagnostischer und therapeutischer Wert ausreichend gesichert ist. Die Erprobung 
+solcher Methoden auf Kosten der Versicherungsträger ist unzulässig. 
+8. Die in der vertragszahnärztlichen Versorgung tätigen Zahnärzte haben darauf 
+hinzuwirken, dass auch für sie tätig werdende Vertreter und Assistenten diese 
+Richtlinien kennen und beachten. 
+  
+=====PAGE
+5 
+ 
+B. Vertragszahnärztliche Behandlung 
+I. Befunderhebung und Diagnose einschließlich Dokumentation; Parodontaler 
+Screening-Index (PSI) 
+1. Zur vertragszahnärztlichen Versorgung gehören die Befunderhebung und Diagnose 
+sowie ihre Dokumentation. Inhalt und Umfang der diagnostischen Maßnahmen sind in 
+zahnmedizinisch sinnvoller Weise zu beschränken. 
+Die zahnärztlichen Maßnahmen beginnen mit Ausnahme von Akut-  oder Notfällen 
+grundsätzlich mit der Untersuchung zur Feststellung von Zahn- , Mund-  und 
+Kieferkrankheiten. Diese Untersuchung soll in regelmäßigen Abständen wiederholt 
+werden. Sie umfasst diagnostische Maßnahmen um festzustellen, ob ein pathologischer 
+Befund vorliegt, oder ob weitere diagnostische, präventive und/oder therapeutische 
+Interventionen angezeigt sind. 
+Bei der Untersuchung sollen die klinisch notwendigen Befunde erhoben werden.  
+2. Versicherte haben einmal innerhalb von zwei Jahren Anspruch auf Erhebung des 
+Parodontalen Screening-Index (PSI). Der PSI bietet einen orientierenden Überblick über 
+das mögliche Vorliegen oder die Schwere einer parodontalen Erkrankung und den 
+Behandlungsbedarf. Sind Anzeiche n einer parodontalen Erkrankung festgestellt 
+worden, ist eine gezielte Diagnostik nach § 3 der Richtlinie zur systematischen 
+Behandlung von Parodontitis und anderer Parodontalerkrankungen (PAR -Richtlinie) 
+erforderlich. Die Messung des PSI erfolgt bei Kinde rn und Jugendlichen bis zum 
+vollendeten 18. Lebensjahr an den Indexzähnen 11, 16, 26, 31, 36, 46 bzw. bei deren 
+Fehlen an den benachbarten bleibenden Zähnen. Der Durchbruch dieser Zähne sollte 
+abgeschlossen sein. Bei Erwachsenen erfolgt die Messung an allen vorhandenen Zähnen 
+mit Ausnahme der Weisheitszähne. Die Befundung wird mittels einer Mess -Sonde 
+(WHO-Sonde) mit halbkugelförmiger Spitze und Markierung (schwarzes Band zwischen 
+3,5 und 5,5 mm) durchgeführt. Zur Erhebung ist das Gebiss in Sextanten eingeteilt. 
+Aufgezeichnet wird der höchste Wert pro Sextant: 
+Code 0 =  schwarzes Band bleibt vollständig sichtbar (Sondierungstiefe < 3,5 mm), 
+keine Blutung, kein Zahnstein und keine defekten Restaurationsränder, 
+Code 1 =  schwarzes Band bleibt vollständig sichtbar (Sondierungstiefe < 3,5 mm), 
+Blutung auf Sondieren, kein Zahnstein und keine defekten 
+Restaurationsränder, 
+Code 2 =  schwarzes Band bleibt vollständig sichtbar (Sondierungstiefe < 3,5 mm), 
+Zahnstein und/oder defekte Restaurationsränder, 
+Code 3 =  schwarzes Band bleibt teilweise sichtbar (Sondierungstiefe 3,5 mm – 5,5 
+mm), 
+Code 4 =  schwarzes Band verschwindet ganz (Sondierungstiefe > 5,5 mm). 
+ 
+Wird an einem Parodontium ein Wert von Code 4 gemessen, wird für den Sextanten die 
+Messung beendet und für den Sextanten ein Wert von Code 4 eingetragen. Sextanten 
+ohne oder mit nur einem Zahn werden mit einem „X“ kenntlich gemacht. Klinische 
+=====PAGE
+6 
+   
+Abnormitäten (z.  B. Furkationsbeteiligungen, mukogingivale Probleme, Rezessionen 
+≥ 3,5 mm, Zahnbeweglichkeit etc.) werden mit einem Stern „*“ gekennzeichnet und eine 
+Einordnung in den nächsthöheren als den per Messung festgestellten Code 
+vorgenommen. 
+Die Information der Versicherten über das Untersuchungsergebnis, den möglichen 
+Behandlungsbedarf sowie die Notwendigkeit einen klinischen und einen 
+röntgenologischen Befund zu erstellen sowie die Diagnose zu stellen, erfolgt auf einem 
+von der Vertragszahnärztin oder dem Vertragszahnarzt auszufüllendem Vordruck. Der 
+oder die Versicherte erhält einen Ausdruck des ausgefüllten Vordrucks. Die Einzelheiten 
+zum Format des Vordrucks werden vom Spitzenverband Bund der Krankenkassen sowie 
+von der Kassenzahnärztliche n Bundesvereinigung vereinbart. Der Vordruck ist 
+patientenverständlich zu fassen. 
+II. Röntgendiagnostik 
+1. Die Röntgenuntersuchung gehört zur vertragszahnärztlichen Versorgung, wenn die 
+klinische Untersuchung für eine Diagnose nicht ausreicht oder bestimmte 
+Behandlungsschritte dies erfordern.  
+2. Röntgenuntersuchungen dürfen nur durchgeführt werden, wenn dies aus zahnärztlicher 
+Indikation geboten ist. Dies kann auch der Fall sein zur Früherkennung von 
+Zahnerkrankungen, z.B., wenn der Verdacht auf Approximalkaries besteht, die klinisch 
+nicht erkennbar ist.  
+3. Vor Röntgenuntersuchungen ist stets abzuwägen, ob ihr gesundheitlicher Nutzen das 
+Strahlenrisiko überwiegt. Die Strahlenexposition ist auf das notwendige Maß zu 
+beschränken. Bei Röntgenuntersuchungen von Kindern und Jugendlichen ist ein 
+besonders strenger Indikationsmaßstab zu Grunde zu legen.  
+4. Bei neuen Patienten oder bei Überweisungen sollen nach Möglichkeit 
+Röntgenaufnahmen, die von vorbehandelnden Zahnärzten im zeitlichen 
+Zusammenhang angefertigt worden sind, beschafft werden. Diese Röntgenaufnahmen 
+sollen vom nachbehandelnden Zahnarzt in Diagnose und Therapie einbezogen werden. 
+5. Für Röntgenuntersuchungen finde n die Vorgaben des Strahlenschutzgesetzes und der 
+Strahlenschutzverordnung Anwendung. Das gilt auch für die Aufzeichnungspflicht. 
+III. Konservierende Behandlung 
+1. Die Vorbeugung und Behandlung der Gingivitis, Parodontitis und Karies bei Patienten, 
+die das 18. Lebensjahr vollendet haben, umfasst insbesondere die Anleitung des 
+Patienten zu effektiver Mundhygiene und Hinweise zur Reduktion von Risikofaktoren 
+sowie ggf. die Entfernung harter Beläge und iatrogener Reizfaktoren. 
+2. Die konservierende Behandlung sollte ursachengerecht, zahnsubstanzschonend und 
+präventionsorientiert erfolgen. Jeder Zahn, der erhaltungsfähig und erhaltungswürdig 
+ist, soll erhalten werden. Jeder kariöse Defekt an einem solchen Zahn soll behandelt 
+werden. Dabei soll die gesunde natürliche Zahnhartsubstanz soweit wie möglich 
+=====PAGE
+7 
+ 
+erhalten bleiben. Die Regelungen zur endodontischen Behandlung in Nummer 9 dieser 
+Richtlinien sind zu beachten. 
+3. Die konservierende Behandlung der Zähne soll so erfolgen, dass 
+a) die Kavitäten unter Beachtung der Substanzschonung präpariert werden, 
+b) die Karies vollständig entfernt wird,  
+c) notwendige Maßnahmen zum Pulpenschutz durchgeführt werden, 
+d) Form und Funktion der Zähne wiederhergestellt werden, 
+e) die Füllungsoberflächen geglättet werden. 
+4. Es sollen nur anerkannte und erprobte plastische Füllungsmaterialien gemäß ihrer 
+medizinischen Indikation verwendet werden. Die aktuellen Gebrauchs - und 
+Fachinformationen und Aufbereitungsmonographien sollen berücksichtigt werden. 
+5. Alle nach Nummer 4 indizierten plastischen Füllungen sind auch im Seitenzahnbereich 
+im Rahmen der vertragszahnärztlichen Versorgung zu erbringen. Adhäsiv befestigte 
+Füllungen im Seitenzahngebiet sind nur in Ausnahmefällen Bestandteil der 
+vertragszahnärztlichen Versorgung.  
+ Im Frontzahnbereich sind in der Regel adhäsiv befestigte Füllungen das Mittel der Wahl. 
+ Mehrfarbentechnik im Sinne einer ästhetischen Optimierung ist nicht Bestandteil der 
+vertragszahnärztlichen Versorgung. 
+6. Zur form - und funktionsgerechten Füllungsgestaltung sind gegebenenfalls geeignete 
+Hilfsmittel anzuwenden (wie z. B. Matrizen/Keile). 
+7. Das Legen einer Einlagefüllung, ebenso die gegebenenfalls im Zusammenhang mit der 
+Herstellung und Eingliederung erbrachte Anästhesie oder durchgeführten besonderen 
+Maßnahmen sind nicht Bestandteile der vertragszahnärztlichen Versorgung, wohl aber 
+eine vorausgegangene Behandlung des Zahnes. 
+8. In der konservierenden Behandlung hat die Erhaltung der vitalen Pulpa Vorrang. 
+ Bei Erhaltung der Zähne durch Methoden der Pulpaüberkappung und Wurzel -
+kanalbehandlung soll in angemessenen Zeitabständen eine klinische und ggf. eine 
+Sensibilitätsprüfung bzw. röntgenologische Kontrolle des Heilerfolges durchgeführt 
+werden. 
+9. Zähne mit Erkrankungen oder traumatischen Schädigungen der Pulpa sowie Zähne mit 
+nekrotischem Zahnmark können in der Regel durch endodontische Maßnahmen 
+erhalten werden. 
+ Die Wurzelkanalbehandlung von Molaren ist in der Regel angezeigt, wenn 
+- damit eine geschlossene Zahnreihe erhalten werden kann, 
+- eine einseitige Freiendsituation vermieden wird, 
+- der Erhalt von funktionstüchtigem Zahnersatz möglich wird. 
+=====PAGE
+8 
+   
+9.1 Für alle endodontischen Maßnahmen gilt insbesondere: 
+a) Eine Behandlung im Rahmen der vertragszahnärztlichen Versorgung ist nur dann 
+angezeigt, wenn die Aufbereitbarkeit und Möglichkeit der Füllung des Wurzelkanals 
+bis bzw. bis nahe an die Wurzelspitze gegeben sind. 
+b) Medikamentöse Einlagen sind unterstützende Maßnahmen zur Sicherung des 
+Behandlungserfolgs; sie sind grundsätzlich auf drei Sitzungen beschränkt. 
+c) Es sollen biologisch verträgliche, erprobte, dauerhafte, randständige und 
+röntgenpositive Wurzelfüllmaterialien verwendet werden. 
+d) Die Wurzelkanalfüllung soll das Kanallumen vollständig ausfüllen. 
+e) Begleitende Röntgenuntersuchungen (diagnostische Aufnahmen, Messauf-
+nahmen, Kontrollaufnahmen) sind unter Beachtung der Strahlenschutz-
+bestimmungen abrechenbar. 
+9.2 Eine Vitalamputation (Pulpotomie) ist nur bei Kindern und Jugendlichen angezeigt. Bei 
+Milchzähnen mit Pulpitis oder Nekrose des Pulpengewebes kann eine Pulpektomie und 
+Wurzelkanalbehandlung angezeigt sein. 
+9.3 Bei einer Nekrose des Pulpengewebes muss die massive bakterielle Infektion des 
+Wurzelkanalsystems beseitigt werden. Nach der Entfernung des infizierten 
+Pulpagewebes sollen die Wurzelkanäle mechanisch -chemisch ausreichend aufbereitet, 
+desinfiziert und bis zur apikalen Konstriktion gefüllt werden. 
+9.4 Bei pulpentoten Zähnen mit im Röntgenbild diagnostizierter pathologischer 
+Veränderung an der Wurzelspitze ist bei der Prognose kritisch zu überprüfen, ob der 
+Versuch der Erhaltung des Zahnes durch konservierende oder konservierend -
+chirurgische Behandlung unternommen wird. 
+ Für die Therapie von Zähnen mit Wurzelkanalfüllungen und apikaler Veränderung sind 
+primär chirurgische Maßnahmen angezeigt.  
+ Lediglich bei im Röntgenbild erkennbaren nicht randständigen oder undichten 
+Wurzelkanalfüllungen ist die Revision in der Regel angezeigt, wenn damit  
+- eine geschlossene Zahnreihe erhalten werden kann, 
+- eine einseitige Freiendsituation vermieden wird, 
+- der Erhalt von funktionstüchtigem Zahnersatz möglich wird. 
+9.5 Bei endodontal-parodontalen Läsionen ist die Erhaltung der Zähne im Hinblick auf die 
+parodontale und endodontische Prognose kritisch zu prüfen. 
+10. In der Regel ist die Entfernung eines Zahnes angezeigt, wenn er nach den in diesen 
+Richtlinien beschriebenen Kriterien nicht erhaltungsfähig ist. Ein Zahn, der nach diesen 
+Richtlinien nicht erhaltungswürdig ist, soll entfernt werden. Eine andere Behandlun g 
+von nicht erhaltungswürdigen Zähnen ist kein Bestandteil der vertragszahnärztlichen 
+Versorgung. 
+11. Die Milchzähne sollen durch eine konservierende Behandlung erhalten werden, damit 
+die Kaufähigkeit des kindlichen Gebisses bewahrt und eine Fehlentwicklung des 
+bleibenden Gebisses verhütet wird. 
+=====PAGE
+9 
+ 
+IV. Chirurgische Behandlung 
+1. Zur vertragszahnärztlichen Versorgung gehören 
+a) das Entfernen von Zähnen oder deren Wurzeln, 
+b) chirurgische Eingriffe bei Mund - und Kieferkrankheiten, wenn die Heilung durch 
+andere Maßnahmen voraussichtlich nicht oder nicht so schnell zu erreichen ist. 
+2. Beim Entfernen von Zähnen und anderen chirurgischen Eingriffen im Mund-  und 
+Kieferbereich soll die Vorgehensweise gewählt werden, die 
+a) eine schnelle Wundheilung erwarten lässt, 
+b) Schleimhaut und Knochenverhältnisse soweit wie möglich erhält, 
+c) günstige Voraussetzungen schafft für eine spätere prothetische Versorgung. 
+3. Die Notwendigkeit zur Zahnextraktion ergibt sich aus Befund und Diagnose. 
+ Die Zahnextraktion kann angezeigt sein bei 
+a) umfangreicher kariöser Zerstörung eines Zahnes, 
+b) fortgeschrittener Parodontalerkrankung, 
+c) Erkrankungen der Pulpa und des apikalen Parodontiums, die einer endodontischen 
+und chirurgischen Therapie nicht zugänglich sind, 
+d) traumatischen Zahnfrakturen, 
+e) fehlstehenden, verlagerten oder impaktierten Zähnen sowie bei 
+kieferorthopädischer Indikation, 
+f) schlechter Prognose anderer Maßnahmen 
+g) oder wenn wichtige medizinische Gründe eine zwingende Rechtfertigung da -für 
+liefern, eine bestehende oder potentielle orale Infektionsquelle zu beseitigen. 
+4. Eine Wurzelspitzenresektion ist insbesondere indiziert 
+a) wenn das Wurzelkanalsystem durch andere Verfahren nicht ausreichend zu 
+behandeln ist, 
+b) wenn ein periapikaler Krankheitsprozess besteht, der einer konservierenden 
+Therapie nicht zugänglich ist, 
+c) bei Wurzelfrakturen im apikalen Drittel oder aktiver Wurzelresorption. 
+Die Wurzelspitzenresektion von Molaren ist in der Regel angezeigt, wenn 
+- damit eine geschlossene Zahnreihe erhalten werden kann, 
+- eine einseitige Freiendsituation vermieden wird, 
+- der Erhalt von funktionstüchtigem Zahnersatz möglich wird. 
+5. Die Hemisektion und Teilextraktion eines mehrwurzeligen Zahnes ist nur in begründeten 
+Ausnahmefällen zum Erhalt einer geschlossenen Zahnreihe angezeigt und/oder zum 
+Erhalt einer bestehenden prothetischen Versorgung.  
+=====PAGE
+10 
+   
+6. Bei der chirurgischen Behandlung im Oberkiefer wird der Schmerz durch Infiltrations -
+anästhesie ausgeschaltet, bei größeren Eingriffen oder bei entzündlichen Pro zessen 
+sowie bei der chirurgischen Behandlung im Unterkiefer durch Leitungsanästhesie. Die 
+Infiltrationsanästhesie ist neben der Leitungsanästhesie in der Regel nicht angezeigt. 
+Dies gilt nicht bei der Parodontalbehandlung. 
+ 
+ 
+Protokollnotiz 
+Der Bundesausschuss stellt fest: 
+„Eine zentrale Anästhesie (Narkose) oder Analgosedierung gehört dann zur Leistungspflicht 
+der GKV, wenn im Zusammenhang mit zahnärztlichen Leistungen eine andere Art der 
+Schmerzausschaltung nicht möglich ist. Die Leistung ist im Rahmen der vertragsärztlichen 
+Versorgung zu erbringen.“ 
+ 
+ 
+V. Behandlung von Parodontalerkrankungen außerhalb der systematischen 
+Behandlung von Parodontitis und anderer Parodontalerkrankungen 
+1. Neben der Behandlung nach der Richtlinie zur systematischen Behandlung von 
+Parodontitis und anderen Parodontalerkrankungen (PAR -Richtlinie) gehört zur 
+vertragszahnärztlichen Versorgung die Behandlung von  
+1.  Parodontalabszessen,  
+2.  nekrotisierenden Parodontalerkrankungen,  
+3.  endodontal-parodontalen Läsionen. Dieser Behandlung geht in der Regel eine 
+endodontische Behandlung voraus.  
+Nicht zur vertragszahnärztlichen Versorgung gehört die Behandlung der Rezessionen, 
+des Fehlens keratinisierter Gingiva und der verkürzten angewachsenen Schleimhaut.  
+2. Versicherte, die einem Pflegegrad nach § 15 des Elften Buches Sozialgesetzbuch (SGB XI) 
+zugeordnet sind oder Eingliederungshilfe nach § 99 des Neunten Buches 
+Sozialgesetzgesetzbuch (SGB IX) erhalten 
+- und bei denen die Fähigkeit zur Aufrechterhaltung der Mundhygiene nicht oder 
+nur eingeschränkt gegeben ist, 
+- oder die einer Behandlung in Allgemeinnarkose bedürfen, 
+- oder bei denen die Kooperationsfähigkeit nicht oder nur eingeschränkt gegeben 
+ist, 
+können aufgrund vertragszahnärztlicher Entscheidung anstelle der systematischen 
+Behandlung gemäß der PAR-Richtlinie Leistungen in einem bedarfsgerecht modifizierten 
+Umfang zur Behandlung einer Parodontitis erhalten. Die vertragszahnärztliche 
+Entscheidung, anstelle der systematischen Behandlung gemäß der PAR -Richtlinie die 
+Leistungen nach Satz 1 zu erbringen, ist der Krankenkasse anzuzeigen. 
+=====PAGE
+11 
+ 
+Die Leistungen erhalten die Versicherten nach Satz 1 wie folgt:  
+a) Erhebung von Anamnese, Befund und Diagnose nach § 3 PAR -Richtlinie als 
+Grundlage für die Therapie, sofern dies aufgrund der individuellen Situation der 
+Versicherten oder des Versicherten nicht vollständig möglich ist, zumindest die 
+Messung der Sondierungstiefen an mindestens zwei Stellen pro Zahn 
+(mesioapproximal und distoapproximal) in Millimetern, 
+b) bei Sondierungstiefen von ≥ 4mm Behandlung der Parodontitis mittels 
+antiinfektiöser Therapie nach § 9 PAR-Richtlinie. 
+Bei Versicherten, die einer Behandlung in Allgemeinnarkose bedürfen, kann in 
+Ausnahmefällen an Zähnen mit einer Sondierungstiefe von ≥ 6 mm anstelle der 
+antiinfektiösen Therapie eine chirurgische Therapie (offenes Vorgehen) erfolgen. 
+Die Entscheidung, ob e in offenes Vorgehen durchgeführt wird, trifft die 
+Vertragszahnärztin oder der Vertragszahnarzt nach gemeinsamer Erörterung mit 
+der oder dem Versicherten oder ihrer oder seiner Bezugsperson. Im 
+Frontzahnbereich besteht aus ästhetischen Gründen eine strenge Indikation zum 
+offenen Vorgehen. 
+c) adjuvante systemische Antibiotikatherapie entsprechend § 10 PAR-Richtlinie 
+d) drei bis sechs Monate nach Beendigung der antiinfektiösen oder gegebenenfalls 
+der chirurgischen Therapie, für die Dauer von zwei Jahren einmal je 
+Kalenderhalbjahr mit einem Mindestabstand von fünf Monaten:  
+- die Messung der Sondierungstiefen an mindestens zwei Stellen pro Zahn 
+(mesioapproximal und distoapproximal) in Millimetern sowie die Erhebung 
+von Sondierungsbluten und  
+- die subgingivale Instrumentierung an den betroffenen Zähnen, mit einer 
+Sondierungstiefe von ≥ 4 mm und Sondierungsbluten sowie an allen Stellen 
+mit einer Sondierungstiefe von ≥ 5 mm, 
+sowie 
+- die vollständige supragingivale und gingivale Reinigung aller Zähne von 
+anheftenden Biofilmen und Belägen. 
+VI. Sonstige Behandlungsmaßnahmen 
+1. Zur vertragszahnärztlichen Versorgung gehören das Entfernen von harten verkalkten 
+Belägen und die Behandlung von Erkrankungen der Mundschleimhaut. 
+2. Aufbissbehelfe 
+a) Das Eingliedern eines Aufbissbehelfs mit adjustierter Oberfläche kann angezeigt 
+sein bei Kiefergelenkstörungen, Myoarthropathien und zur Behebung von 
+Fehlgewohnheiten. Angezeigt sind nur 
+- individuell adjustierte Aufbissbehelfe, 
+- Miniplastschienen mit individuell geformtem Kunststoffrelief, 
+- Interzeptoren, 
+=====PAGE
+12 
+   
+- spezielle Aufbissschienen am Oberkiefer, die alle Okklusionsflächen bedecken 
+(z.B. Michigan-Schienen). 
+b) Das Eingliedern eines Aufbissbehelfs ohne adjustierte Oberfläche kann angezeigt 
+sein bei akuten Schmerzzuständen. 
+c) Die Umarbeitung einer vorhandenen Prothese zum Aufbissbehelf kann angezeigt 
+sein bei Kiefergelenkstörungen, Myoarthropathien und nach chirurgischen 
+Behandlungen. 
+d) Die semipermanente Schienung kann angezeigt sein zur Stabilisierung gelockerter 
+Zähne und bei prä- bzw. postchirurgischen Fixationsmaßnahmen. 
+3.  Unterkieferprotrusionsschiene bei obstruktiver Schlafapnoe 
+a) Zur vertragszahnärztlichen Versorgung gehört die Versorgung mit zahntechnisch 
+individuell angefertigten adjustierbaren Unterkieferprotrusionsschienen im 
+Rahmen der vertragsärztlichen Behandlung einer obstruktiven Schlafapnoe. 
+Die Versorgung mit einer Unterkieferprotrusionsschiene darf nur auf Grundlage 
+einer entsprechenden vertragsärztlichen Indikationsstellung nach Anlage I Nummer 
+36 der Richtlinie Methoden vertragsärztliche Versorgung (MVV -RL) und 
+vertragsärztlicher Veranlassung erfolgen. 
+b) Zahnmedizinische Voraussetzungen für die Versorgung mit einer 
+Unterkieferprotrusionsschiene sind insbesondere 
+- eine ausreichende Fähigkeit zur Mundöffnung, 
+- eine ausreichende aktive Protrusionsbewegungsmöglichkeit des Unterkiefers, 
+- eine ausreichende Verankerungsmöglichkeit der Schiene, 
+- keine der Versorgung entgegenstehenden Kiefergelenksstörungen. 
+c) Die Unterkieferprotrusionsschiene wird nach Abdrucknahme und 
+dreidimensionaler Registrierung der Startprotrusionsposition zahntechnisch 
+individuell angefertigt und durch die Vertragszahnärztin oder den Vertragszahnarzt 
+eingegliedert. Dabei sind insbesondere im Hinblick auf unterschiedliche 
+Protrusions- und Konstruktionselemente sowie Materialien die individuellen 
+Besonderheiten einer jeden Patientin oder eines jeden Patienten zu 
+berücksichtigen. 
+d) Die Unterkieferprotrusionsschiene muss folgende Eigenschaften aufweisen: 
+- zweiteilig, bimaxillär verankert, mit individuell reproduzierbarer Adjustierung 
+- Möglichkeit einer individuellen Nachjustierung mindestens in 
+Millimeterschritten.  
+e) Bei der Erstanpassung erfolgt die individuelle Einstellung des Protrusionsgrads 
+durch die Vertragszahnärztin oder den Vertragszahnarzt, ausgehend von regelhaft 
+mindestens 50  % der maximal möglichen aktiven Unterkieferprotrusion in 
+Abstimmung mit der Vertragsärztin oder dem Vertragsarzt, die oder der die 
+jeweilige Behandlung nach Anlage I N ummer 36 MVV-RL verantwortet. Die 
+Vertragsärztin oder der Vertragsarzt überprüft anschließend die Wirksamkeit des 
+eingestellten Protrusionsgrads. 
+=====PAGE
+13 
+ 
+f) Im Rahmen der Therapieführung der Versicherten erfolgen Therapiekontrollen 
+durch die Vertragsärztin oder durch den Vertragsarzt. Auf Veranlassung der 
+Vertragsärztin oder des Vertragsarztes nimmt die Vertragszahnärztin oder der 
+Vertragszahnarzt eine Nachadaption der Einstellung des Protrusionsgrads vor. Die 
+Wirksamkeit der individuellen Nachadaption wird anschließend durch die 
+Vertragsärztin oder den Vertragsarzt überprüft. 
+VII. Ausnahmeindikationen für implantologische Leistungen 
+1. Der Bundesausschuss der Zahnärzte und Krankenkassen legt in Richtlinien gem. § 92 
+Abs. 1 SGB V die seltenen Ausnahmeindikationen für besonders schwere Fälle fest, in 
+denen der Anspruch auf implantologische Leistungen einschließlich der Epithesen 
+und/oder der Suprakonstruktionen (implantatgetragener Zahnersatz) im Rahmen einer 
+medizinischen Gesamtbehandlung gemäß § 28 Abs. 2 Satz 9 SGB V als Sachleistung 
+besteht. Der Bundesausschuss der Zahnärzte und Krankenkassen folgt dabei den 
+Intentionen des Gesetzgeb ers, dass Versicherte nur in zwingend notwendigen 
+Ausnahmefällen diese Leistungen erhalten.  
+2. Ausnahmeindikationen für Implantate und Suprakonstruktionen im Sinne von § 28 
+Abs. 2 Satz 9 SGB V liegen in den in Satz 4 aufgeführten besonders schweren Fällen vor. 
+Bei Vorliegen dieser Ausnahmeindikationen besteht Anspruch auf Implantate zur 
+Abstützung von Zahnersatz als Sachleistung nur dann, wenn eine konventionelle 
+prothetische Vers orgung ohne Implantate nicht möglich ist. In den Fällen von Satz  4 
+Buchstaben a) bis c) gilt dies nur dann, wenn das rekonstruierte Prothesenlager durch 
+einen schleimhautgelagerten Zahnersatz nicht belastbar ist. 
+Besonders schwere Fälle liegen vor 
+a) bei größeren Kiefer- oder Gesichtsdefekten, die ihre Ursache  
+- in Tumoroperationen,  
+- in Entzündungen des Kiefers, 
+- in Operationen infolge von großen Zysten (z.B. große follikuläre Zysten oder 
+Keratozysten), 
+- in Operationen infolge von Osteopathien, sofern keine Kontraindikation für 
+eine Implantatversorgung vorliegt, 
+- in angeborenen Fehlbildungen des Kiefers (Lippen- , Kiefer -, Gaum enspalten, 
+ektodermale Dysplasien) oder  
+- in Unfällen 
+ haben, 
+b) bei dauerhaft bestehender extremer Xerostomie, insbesondere im Rahmen einer 
+Tumorbehandlung 
+c) bei generalisierter genetischer Nichtanlage von Zähnen, 
+d) bei nicht willentlich beeinflussbaren muskulären Fehlfunktionen im Mund - und 
+Gesichtsbereich (z. B. Spastiken). 
+=====PAGE
+14 
+   
+3. Bei extraoralen Defekten im Gesichtsbereich nach Tumoroperationen oder Unfällen 
+oder infolge genetisch bedingter Nichtanlagen ist die operative Deckung der Defekte das 
+primäre Ziel. Ist eine rein operative Rehabilitation nicht möglich und scheidet die 
+Fixierung von Epithesen zum Defektverschluss durch andere Fixierungsmöglichkeiten 
+aus, so ist eine Verankerung von Epithesen durch Implantate angezeigt. 
+4. Die Krankenkasse muss die in diesen Richtlinien genannten Behandlungsfälle mit dem 
+Ziel begutachten lassen, ob die Ausnahmeindikationen vorliegen. Zahnarzt und 
+Krankenkasse können eine Überprüfung des Gutachtens durch einen Obergutachter bei 
+der KZBV beantragen. 
+ Gutachter und Obergutachter müssen implantologisch erfahrene Zahnärzte sein, die 
+von der KZBV im Einvernehmen mit den Spitzenverbänden der Krankenkassen benannt 
+werden. Das Vorschlagsrecht für entsprechende Gutachter und Obergutachter liegt 
+sowohl bei der KZBV als auch bei den Spitzenverbänden der Krankenkassen. 
+  
+=====PAGE
+15 
+ 
+C. Verordnung von Arzneimitteln 
+I. Allgemeine Grundsätze 
+1. Zur vertragszahnärztlichen Versorgung gehört die Verordnung von Arzneimitteln nur 
+dann, wenn sie im Zusammenhang mit einer zu behandelnden Zahn -, Mund - oder 
+Kieferkrankheit steht. 
+ Dies gilt auch, wenn Zahnärzte, welche die Approbation als Arzt besitzen, im Rahmen 
+der vertragszahnärztlichen Versorgung tätig werden. 
+2. Der Zahnarzt soll Arzneimittel in der Regel nur verordnen, wenn er sich von dem Zustand 
+des Kranken überzeugt hat oder wenn ihm der Zustand aus der laufenden Behandlung 
+bekannt ist. 
+3. Vor der Verordnung von Arzneimitteln soll der Zahnarzt prüfen, ob sie erforderlich ist 
+oder ob andere Maßnahmen (z. B. hygienische, physikalische, diätetische) angezeigt 
+sind. 
+4. Die Krankenkassen sollen die Versicherten allgemein und soweit nötig im Einzelfall 
+darüber aufklären, dass sie Anspruch auf eine ausreichende und nach den Regeln der 
+ärztlichen Kunst zweckmäßige Versorgung mit Arzneimitteln haben, dass sie jedoch die 
+Verordnung von Arzneimitteln, die für die Erzielung des Heilerfolges nicht notwendig 
+oder die unwirtschaftlich sind, nicht beanspruchen können, dass die Zahnärzte solche 
+Arzneimittel auf Kosten der Krankenkassen nicht verordnen und dass die Krankenkassen 
+sie nicht nachträglich bewilligen dürfen. 
+II. Auswahl der Arzneimittel 
+1. Für die Wirtschaftlichkeit einer Arzneimittelverordnung ist vor dem Preis der 
+therapeutische Nutzen entscheidend. Die Wirtschaftlichkeit einer Behandlung ist zu 
+beurteilen nach dem Verhältnis ihrer Kosten zur Sicherung des Erfolges und zu der dafür 
+erforderlichen Zeit. Ziel der zahnärztlichen Behandlung ist vornehmlich die bald 
+mögliche Wiederherstellung der Gesundheit oder Arbeitsfähigkeit. Die Berück -
+sichtigung der Wirtschaftlichkeit bei der Verordnung von Arzneimitteln besagt nicht, 
+dass nur einfache und  billige Arzneimittel verordnet werden dürfen; auch die 
+Verordnung von teuren Arzneimitteln kann im Hinblick auf die Art der Erkrankung und 
+die Umstände des Krankheitsfalles wirtschaftlich sein. Jedoch soll der Zahnarzt stets 
+prüfen, ob sich der angestrebte Erfolg auch durch preisgünstigere Arzneimittel erreichen 
+lässt.  
+ Die Verordnung von Kombinationspräparaten kann unwirtschaftlich sein, so z. B., wenn 
+weder durch die einzelnen Komponenten noch mit deren Synergismus eine Steigerung 
+des therapeutischen Nutzens oder eine Verminderung von unerwünschten Wirkungen 
+verbunden ist, besonders dann, wenn die Kombination unnötige Bestandteile enthält. 
+ Eine gleichzeitige Verordnung mehrerer pharmakologisch gleichsinnig wirkender 
+Arzneimittel kann nur sinnvoll sein, wenn durch sie ein therapeutisch zweckmäßiger 
+Synergismus bewirkt bzw. unerwünschte Wirkungen gemindert oder vermieden 
+werden. 
+=====PAGE
+16 
+   
+2. Es sollen nur solche Arzneimittel verordnet werden, deren therapeutische Wirksamkeit 
+durch objektiv festgestellte Ergebnisse ausreichend gesichert ist. Erprobungen von 
+Arzneimitteln auf Kosten der Versicherungsträger sind unzulässig. 
+3. Die Kassenzahnärztlichen Vereinigungen sollen die Zahnärzte hinsichtlich der 
+Arzneimittelverordnungen beraten und durch Einholung und Bekanntgabe 
+gutachterlicher Stellungnahmen, insbesondere der Zahnärztlichen Arzneimittel-
+kommission der Bundeszahnärztekammer, unterstützen. 
+4. Die Kassenzahnärztliche Bundesvereinigung soll von der Zahnärztlichen Arzneimittel -
+kommission der Bundeszahnärztekammer in erforderlichen Fällen Gutachten darüber 
+einholen, ob bei einem Arzneimittel die in Nummer 2 bezeichnete Voraus-setzung erfüllt 
+ist. 
+5. Arzneimittel, deren therapeutisch wirksame Bestandteile nicht gem. § 10 Abs.  1 
+Nummer 8 des Arzneimittelgesetzes qualitativ und quantitativ deklariert sind, dürfen im 
+Rahmen der vertragszahnärztlichen Versorgung nicht verordnet werden. Die 
+Arzneimittel, deren Wirkstoffgehalt in den Ausgangsprodukten Schwankungen 
+unterworfen ist, sollen nur verordnet werden, wenn der Hersteller eine standardisierte 
+biologische Einstellung des Wirkstoffgehaltes vorgenommen und deklariert hat. 
+6. Von gleichartig wirkenden Arzneimitteln soll unter Berücksichtigung der Qualität, der 
+Unbedenklichkeit und, soweit erforderlich und möglich, der Bioverfügbarkeit das in 
+Form und Menge wirtschaftlichste verordnet werden. 
+7. Es kann kostensparend sein, Arzneimittel nicht mit dem wortgeschützten Namen, 
+sondern unter ihrem chemischen Namen oder unter dem internationalen Freinamen der 
+Weltgesundheitsorganisation zu verschreiben, wobei die unter Nummer  6 genannten 
+Gesichtspunkte zu berücksichtigen sind. 
+8. Gemäß § 31 SGB V dürfen nur solche Arzneimittel verordnet werden, die apotheken -
+pflichtig sind. 
+9. Gegenüber Verordnungswünschen der Versicherten ist Zurückhaltung geboten, 
+insbesondere bei Arzneimitteln, für die nicht nur in Fachkreisen geworben wird, weil 
+erfahrungsgemäß die Publikumswerbung zu einem das therapeutisch notwendige Maß 
+übersteigenden Arzneimittelverbrauch anreizt und damit gesundheitliche Gefahren mit 
+sich bringt. Außerdem beeinträchtigt die Publikumswerbung die dem Zahnarzt 
+zustehende Entscheidungsfreiheit über die im Einzelfall angezeigte Art der 
+Arzneimittelverordnung. 
+10. Nicht verordnet werden dürfen  
+a) Nähr-, Stärkungs- und Genussmittel, Vitamine, 
+b) Zahn- und Mundpflegemittel; diese gelten als Mittel der täglichen Hygiene, auch 
+dann, wenn sie auf Grund arzneilicher Zusätze prophylaktischen oder 
+therapeutischen Zwecken dienen sollen. 
+III. Verordnungsumfang 
+1. Überhöhte Kosten entstehen auch dann, wenn der Zahnarzt zwar preisgünstige 
+Arzneimittel, diese aber in zu großem Umfang verordnet. 
+=====PAGE
+17 
+ 
+2. Die zu verordnende Menge hängt in erster Linie von der Art und Dauer der Erkrankung 
+ab. Bei akuten Erkrankungen führt die Verordnung einer zu großen Menge leicht zu 
+Arzneimittelvergeudung; bei chronischen Krankheiten können wiederholte 
+Verordnungen von kl einen Mengen unwirtschaftlicher sein als die einmalige 
+Verordnung einer größeren Menge. 
+ Bei Verordnungen sind Art und Menge der vom Kranken bereits verbrauchten 
+Arzneimittel zu berücksichtigen. Vor jeder Wiederholung von Arzneimittelverordnungen 
+soll der Zahnarzt prüfen, ob eine Wiederholung erforderlich ist und ob die verbrauchte 
+Menge mit der vorgesehenen Anwendungszeit übereinstimmt. Dabei ist insbesondere 
+auf Arzneimittelmissbrauch im Sinne einer Gewöhnung oder Sucht zu achten (z. B. bei 
+Schmerzstillungs-, Beruhigungs- und Schlafmitteln). 
+IV. Hinweise auf Verordnungsmöglichkeiten und Preisgestaltung 
+1. Zur wirtschaftlichen Verordnungsweise gehört auch die Verpflichtung des Zahnarztes, 
+sich im Rahmen des Möglichen über die Preise der Arzneimittel zu unterrichten. 
+2. Bei der Verordnung von Fertigarzneimitteln muss der Zahnarzt die Arzneiform angeben 
+und auf die richtige Mengenangabe der abgabefertigen Packung achten. Beim 
+Verschreiben von Tabletten, Dragees und dergleichen in abgabefertigen Packungen ist, 
+wenn diese mit verschiedenem Gehalt an wirksamen Stoffen im Handel sind, die Menge 
+des wirksamen Bestandteiles anzugeben.  Zusätze zum Arzneimittelnamen,  
+wie z. B. forte, mite, retard sind anzugeben. Die Verordnung eines Arzneimittels ohne 
+die Angaben kann unwirtscha ftlich sein, weil der Apotheker dann verpflichtet ist, die 
+Packung mit dem niedrigsten Wirkstoffgehalt, bei gleichem Wirkstoffgehalt die Packung 
+mit der kleinsten Menge, abzugeben. 
+3. Für die Inanspruchnahme der Apotheken in der Zeit von 20 Uhr bis 7 Uhr können die 
+Apotheken ein zusätzliches Entgelt berechnen. Deshalb müssen alle Verordnungen, 
+deren Belieferung während dieser Zeit erforderlich ist, mit dem Vermerk noctu oder 
+cito versehen werden. 
+ 

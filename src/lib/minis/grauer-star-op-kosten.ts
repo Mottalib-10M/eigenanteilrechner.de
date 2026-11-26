@@ -1,7 +1,7 @@
 /** Cataracte : GKV (Zuzahlung + Mehrkosten lentille) ou privé (GOÄ 1375). */
 import type { MiniSpec } from '../mini-types';
 import * as M from '../engine/index';
-import { T, eur, EX, exemple, faktorInput, type L } from './_kit';
+import { T, eur, P, EX, exemple, faktorInput, type L } from './_kit';
 export default (l: L): MiniSpec => ({
   title: T(l, 'Grauer Star: was Sie selbst zahlen', 'Cataract surgery: what you pay yourself'), cta: '', exemple: exemple(l),
   inputs: [
@@ -17,7 +17,7 @@ export default (l: L): MiniSpec => ({
       head: [T(l, 'Sie zahlen', 'You pay'), eur(r.summe, l)],
       rows: v.gkv === 1 ? [[T(l, 'Operation und Standardlinse', 'Operation and standard lens'), eur(0, l)], [T(l, 'Zuzahlung Krankenhaus', 'Hospital co-payment'), eur(r.zuzahlung, l)], [T(l, 'Aufpreis Sonderlinse', 'Premium lens surcharge'), eur(r.mehrkosten, l)]]
         : [[T(l, 'Operation (GOÄ 1375)', 'Operation (GOÄ 1375)'), eur(r.honorar, l)], [T(l, 'Aufpreis Sonderlinse', 'Premium lens surcharge'), eur(r.mehrkosten, l)]],
-      details: T(l, 'Ambulant fällt keine Zuzahlung an; stationär 10 € je Kalendertag, höchstens 28 Tage im Jahr, ab 18 Jahren. Privat: ohne Narkose, Voruntersuchung und Linse als Auslage.', 'No co-payment as an outpatient; as an inpatient €10 per calendar day, 28 days a year at most, from age 18. Private: excludes anaesthesia, the pre-operative examination and the lens billed as an expense.'),
+      details: T(l, `Ambulant fällt keine Zuzahlung an; stationär ${eur(P.zuzahlung.stationaer_tag, l)} je Kalendertag, höchstens ${P.zuzahlung.max_tage} Tage im Jahr, ab 18 Jahren. Privat: ohne Narkose, Voruntersuchung und Linse als Auslage.`, `No co-payment as an outpatient; as an inpatient ${eur(P.zuzahlung.stationaer_tag, l)} per calendar day, ${P.zuzahlung.max_tage} days a year at most, from age 18. Private: excludes anaesthesia, the pre-operative examination and the lens billed as an expense.`),
       sources: T(l, '§ 39 Abs. 4 und § 61 Satz 2 SGB V; § 5 GOÄ, GOÄ Nr. 1375.', 's. 39(4) and s. 61 sentence 2 SGB V; s. 5 GOÄ, GOÄ item 1375.'),
     };
   },

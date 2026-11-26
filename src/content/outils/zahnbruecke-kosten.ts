@@ -5,7 +5,7 @@ export default defineGuide({
   de: {
     slug: 'zahnbruecke-kosten', nav: 'Zahnbrücke', card: 'Befund 2.1 bis 2.4 und Verblendungen: der Festzuschuss Ihrer Brücke.',
     title: 'Zahnbrücke Kosten 2026: Festzuschuss je Lücke, Eigenanteil',
-    description: 'Was kostet eine Zahnbrücke 2026? Festzuschuss nach Befund 2.1 bis 2.4 nach Lückengröße, Befund 2.7 je Verblendung, Bonusheft 70 oder 75 %: Ihr Anteil in Euro.',
+    description: 'Was kostet eine Zahnbrücke 2026? Festzuschuss von Befund 2.1 bis Befund 2.4 nach Lückengröße, Befund 2.7 je Verblendung, Bonusheft: Ihr Anteil in Euro.',
     h1: 'Zahnbrücke: Festzuschuss nach Lückengröße',
     intro: 'Zahnbrücke Kosten 2026, nachgerechnet: Fehlende Zähne, sichtbare Verblendungen, Bonusheft und Planbetrag eintragen: der Rechner zieht den Zuschuss ab.',
     resume: (h) => `Bei einer Brücke richtet sich der Festzuschuss nach der Größe der Lücke, nicht nach der Zahl der Brückenglieder. Fehlt ein Zahn zwischen zwei eigenen Zähnen, gilt Befund 2.1: ${h.eur2(h.M.festzuschuss('2.1', 0))} ohne Bonus, ${h.eur2(h.M.festzuschuss('2.1', 2))} mit zehn Jahren Bonusheft. Bei zwei nebeneinander fehlenden Zähnen ist es 2.2, bei drei 2.3, bei vier fehlenden Frontzähnen 2.4. Im sichtbaren Bereich kommt je verblendetem Brückenglied der Befund 2.7 hinzu, ${h.eur2(h.M.festzuschuss('2.7', 0))} ohne Bonus. Alle Beträge gelten ab 1. Januar 2026. Ersetzen Sie die Lücke durch ein Implantat statt einer Brücke, bleibt der Festzuschuss gleich: die Kasse zahlt für den Befund, nicht für die gewählte Lösung. Ihr Eigenanteil ist der Gesamtbetrag des Heil- und Kostenplans minus dieser Summe. Der Rechner addiert Lücke und Verblendungen und zieht die Summe von Ihrem Planbetrag ab.`,

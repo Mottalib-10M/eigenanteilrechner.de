@@ -13,10 +13,10 @@ export default (l: L): MiniSpec => ({
     const s = Math.round((a + b + c) * 100) / 100;
     return {
       head: [T(l, 'Honorar', 'Fee'), eur(s, l)],
-      rows: [[T(l, 'Eröffnen (2390)', 'Opening (2390)'), eur2(a, l)], [T(l, 'Aufbereiten je Kanal (2410)', 'Shaping per canal (2410)'), eur2(b, l)], [T(l, 'Füllen je Kanal (2440)', 'Filling per canal (2440)'), eur2(c, l)]],
+      rows: [[T(l, 'Zahn eröffnen (2390), einmal', 'Opening the tooth (2390), once'), eur2(a, l)], [T(l, `Aufbereiten (2410) × ${v.k} Kanäle`, `Shaping (2410) × ${v.k} canals`), eur2(b, l)], [T(l, `Füllen (2440) × ${v.k} Kanäle`, `Filling (2440) × ${v.k} canals`), eur2(c, l)]],
       alert: T(l, 'Ohne Röntgen, Längenmessung, Spülungen, Betäubung und Material: sie kommen je nach Fall hinzu.', 'Excludes X-rays, length measurement, rinsing, anaesthesia and material: they are added case by case.'),
-      details: T(l, 'Für gesetzlich Versicherte ist die Wurzelbehandlung eines erhaltungswürdigen Zahns Kassenleistung, unter den Bedingungen der Behandlungsrichtlinie des G-BA; darüber hinausgehende Verfahren werden privat vereinbart.', 'For statutory patients, root-canal treatment of a tooth worth keeping is covered under the conditions of the G-BA treatment guideline; methods beyond it are agreed privately.'),
-      sources: QUELLE_GOZ(l),
+      details: T(l, 'Für gesetzlich Versicherte ist die Wurzelbehandlung Kassenleistung, wenn die Bedingungen der Behandlungsrichtlinie erfüllt sind: der Kanal lässt sich bis nahe an die Wurzelspitze aufbereiten und füllen; bei Backenzähnen, wenn damit eine geschlossene Zahnreihe oder vorhandener Zahnersatz erhalten oder eine einseitig verkürzte Zahnreihe vermieden wird. Verfahren darüber hinaus werden privat vereinbart.', 'For statutory patients, root-canal treatment is covered when the treatment guideline’s conditions are met: the canal can be shaped and filled close to the root tip; for molars, when it keeps a closed row of teeth or existing dentures, or avoids a row shortened on one side. Methods beyond that are agreed privately.'),
+      sources: `${QUELLE_GOZ(l)} ${T(l, 'G-BA, Behandlungsrichtlinie, Abschnitt B.III Nr. 9 und 9.1.', 'Federal Joint Committee, dental treatment guideline, section B.III nos. 9 and 9.1.')}`,
     };
   },
 });

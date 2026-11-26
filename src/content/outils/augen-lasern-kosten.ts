@@ -1,7 +1,7 @@
 import { defineGuide } from '../../lib/guide-types';
 export default defineGuide({
   id: 'augen-lasern-kosten', group: 'augen', order: 50, mini: 'augen-lasern-kosten',
-  related: ['augen-lasern-krankenkasse', 'grauer-star-op-kosten', 'mrt-kosten-privat'], sources: ['sgb5_33'],
+  related: ['augen-lasern-krankenkasse', 'grauer-star-op-kosten', 'mrt-kosten-privat'], sources: ['gbaMVV', 'sgb5_33'],
   de: {
     slug: 'augen-lasern-kosten', nav: 'Augenlasern', card: 'Preis laut Angebot gegen Brille und Linsen: nach wie vielen Jahren es sich rechnet.',
     title: 'Augen lasern Kosten 2026: wann sich der Preis rechnet',

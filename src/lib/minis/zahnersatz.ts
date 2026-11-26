@@ -5,7 +5,7 @@ import { T, eur, eur2, EX, exemple, bonusInput, befundOpts, befundIdx, stufeLabe
 export default (l: L): MiniSpec => ({
   title: T(l, 'Ihr Eigenanteil beim Zahnersatz', 'Your share for dentures and crowns'), cta: '', exemple: exemple(l),
   inputs: [
-    { id: 'befund', label: T(l, 'Befund laut Heil- und Kostenplan', 'Finding on your treatment plan'), def: befundIdx('1.1'), options: befundOpts(l) },
+    { id: 'befund', label: T(l, 'Befund laut Heil- und Kostenplan', 'Finding on your treatment plan'), def: befundIdx('1.1'), options: befundOpts(l), help: T(l, 'Die Nummer steht in Ihrem Plan neben jedem Zahn, zum Beispiel Befund 1.1 für eine Krone', 'The number is on your plan next to each tooth, for example finding 1.1 for a crown') },
     { id: 'anzahl', label: T(l, 'Anzahl (Zähne, Lücken oder Kiefer)', 'Number (teeth, gaps or jaws)'), def: 1, max: 32 },
     bonusInput(l),
     { id: 'rechnung', label: T(l, 'Gesamtbetrag des Plans', 'Total of the plan'), def: EX.rechnung, unit: '€', max: 100000 },

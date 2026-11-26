@@ -88,6 +88,13 @@ describe('Kieferorthopädie, Kinderwunsch, Sehhilfen, Zuzahlung', () => {
     const r = M.kinderwunsch({ kosten: 4000, versuch: 1, verheiratet: true, alterFrau: 32, alterMann: 35, landKoop: true });
     expect(r.bund).toBe(500); expect(r.land).toBe(500); expect(r.eigen).toBe(1000);
   });
+  it('Bundesrichtlinie Nr. 6 Abs. 3 (lue le 2026-11-26) : marié 4e essai 25 % du tout ; non marié 12,5 % (1-3) puis 25 % (4e) ; 5e essai : rien', () => {
+    const k = (versuch: number, verheiratet: boolean) => M.kinderwunsch({ kosten: 4000, versuch, verheiratet, alterFrau: 32, alterMann: 35, landKoop: true });
+    expect(k(4, true)).toMatchObject({ gkv: 0, bund: 1000, land: 1000, eigen: 2000 });
+    expect(k(2, false)).toMatchObject({ gkv: 0, bund: 500, land: 500, eigen: 3000 });
+    expect(k(4, false)).toMatchObject({ gkv: 0, bund: 1000, land: 1000, eigen: 2000 });
+    expect(k(5, true).bund).toBe(0);
+  });
   it('lunettes : enfant toujours, adulte > 6 dpt ou > 4 dpt cyl.', () => {
     expect(M.sehhilfeAnspruch({ alter: 12, sph: -1, cyl: 0 })).toBe('kind');
     expect(M.sehhilfeAnspruch({ alter: 30, sph: -6, cyl: 0 })).toBe('kein');

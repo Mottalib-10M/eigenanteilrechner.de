@@ -19,7 +19,7 @@ export default (l: L): MiniSpec => ({
     return {
       head: [T(l, 'Honorar nach GOZ', 'Fee under GOZ'), eur(sum, l)],
       rows: [[T(l, 'Kieferumformung', 'Jaw reshaping'), eur2(um, l)], [T(l, 'Brackets kleben (GOZ 6100)', 'Bonding brackets (GOZ 6100)'), eur2(br, l)], [T(l, 'Kasse zahlt', 'Insurer pays'), v.chirurgie ? T(l, 'möglich, bei schwerer Kieferanomalie', 'possibly, for a severe jaw anomaly') : eur(0, l)]],
-      alert: T(l, 'Ohne Material, Labor, Diagnostik und Retention: diese Posten stehen getrennt im Plan.', 'Excludes material, lab work, diagnostics and retention: they appear separately on the plan.'),
+      alert: T(l, 'Ohne Material, Labor und Diagnostik: diese Posten stehen getrennt im Plan.', 'Excludes material, lab work and diagnostics: they appear separately on the plan.'),
       sources: `${QUELLE_GOZ(l)} ${T(l, '§ 28 Abs. 2 Satz 6 und 7 SGB V.', 's. 28(2) sentences 6-7 SGB V.')}`,
     };
   },

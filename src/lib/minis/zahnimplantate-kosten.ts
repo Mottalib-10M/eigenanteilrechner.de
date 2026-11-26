@@ -1,7 +1,7 @@
 /** Implantat : honoraire GOZ 9000 + 9010 + 2200, Labor tapé, moins le FZ du Befund 2.1 (andersartige Versorgung, § 55 Abs. 5). */
 import type { MiniSpec } from '../mini-types';
 import * as M from '../engine/index';
-import { T, eur, eur2, EX, exemple, bonusInput, faktorInput, stufeLabel, QUELLE_GOZ, type L } from './_kit';
+import { T, eur, eur2, num, P, EX, exemple, bonusInput, faktorInput, stufeLabel, QUELLE_GOZ, type L } from './_kit';
 export default (l: L): MiniSpec => ({
   title: T(l, 'Kosten eines Einzelzahn-Implantats', 'Cost of a single-tooth implant'), cta: '', exemple: exemple(l),
   inputs: [
@@ -17,7 +17,7 @@ export default (l: L): MiniSpec => ({
     return {
       head: [T(l, 'Ihr Eigenanteil', 'Your share'), eur(M.eigenanteil(total, fz), l)],
       rows: [[T(l, 'Zahnärztliches Honorar (GOZ)', 'Dentist’s fee (GOZ)'), eur2(Math.round(hon * 100) / 100, l)], [T(l, 'Labor und Material', 'Lab and material'), eur(v.labor, l)], [T(l, 'Gesamt', 'Total'), eur(total, l)], [T(l, 'Festzuschuss Befund 2.1', 'Subsidy, finding 2.1'), `− ${eur2(fz, l)} (${stufeLabel(s, l)})`]],
-      details: T(l, 'Honorar = GOZ 9000 (Planung, 884 Punkte) + 9010 (Implantation, 1.545 Punkte) + 2200 (Krone auf dem Implantat, 1.322 Punkte). Knochenaufbau, Röntgen und Narkose kommen gegebenenfalls hinzu.', 'Fee = GOZ 9000 (planning, 884 points) + 9010 (placing the implant, 1,545 points) + 2200 (crown on the implant, 1,322 points). Bone grafting, X-rays and anaesthesia come on top where needed.'),
+      details: T(l, `Honorar = GOZ 9000 (Planung, ${num(P.goz.nr['9000'], l)} Punkte) + 9010 (Implantation, ${num(P.goz.nr['9010'], l)} Punkte) + 2200 (Krone auf dem Implantat, ${num(P.goz.nr['2200'], l)} Punkte). Knochenaufbau, Röntgen und Narkose kommen gegebenenfalls hinzu.`, `Fee = GOZ 9000 (planning, ${num(P.goz.nr['9000'], l)} points) + 9010 (placing the implant, ${num(P.goz.nr['9010'], l)} points) + 2200 (crown on the implant, ${num(P.goz.nr['2200'], l)} points). Bone grafting, X-rays and anaesthesia come on top where needed.`),
       sources: `${QUELLE_GOZ(l)} ${T(l, '§ 28 Abs. 2 Satz 9, § 55 Abs. 5 SGB V.', 's. 28(2) sentence 9, s. 55(5) SGB V.')}`,
     };
   },

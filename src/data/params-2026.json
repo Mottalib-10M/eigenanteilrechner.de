@@ -647,7 +647,7 @@
   "bund_verheiratet_4": 0.25,
   "bund_unverheiratet_1_3": 0.125,
   "bund_unverheiratet_4": 0.25,
-  "_bund": "informationsportal-kinderwunsch.de (BMBFSFJ), 'Unterstützung von Bund und Ländern': Zuschuss des Bundes bis zu 25 % des nach Abrechnung mit der Krankenversicherung verbleibenden Eigenanteils (Ehepaare, 1. bis 3. Versuch); 4. Versuch: Selbstbehalt bis zu 50 %, da die Kasse ihn in der Regel nicht fördert; nicht verheiratet: bis zu 12,5 % (1. bis 3.) und 25 % (4.). Das Land beteiligt sich mindestens in gleicher Höhe. Rechner: Bund = Prozentsatz × Eigenanteil nach Kasse, Land = gleicher Betrag (Mindestbeteiligung), als 'bis zu' gezeigt.",
+  "_bund": "Bundesförderrichtlinie (BMFSFJ, Fassung vom 23.12.2015, in Kraft 07.01.2016), am 2026-11-26 im Volltext gelesen: Nr. 3 nur IVF und ICSI, 1. bis 4. Behandlung; Nr. 2 Abs. 2 kein Rechtsanspruch; Nr. 5 Voraussetzungen des § 27a SGB V im Übrigen, Land beteiligt sich mindestens in gleicher Höhe; Nr. 6 Abs. 3: Ehepaare bis zu 25 % des nach Abrechnung mit der Krankenversicherung verbleibenden Eigenanteils (1. bis 4. Behandlung); nichteheliche Lebensgemeinschaft bis zu 12,5 % (1. bis 3.) und bis zu 25 % (4.). Rechner: Bund = Prozentsatz × Eigenanteil nach Kasse, Land = gleicher Betrag (Mindestbeteiligung), beides als 'bis zu' gezeigt. Zahl der Versuche der Kasse: G-BA, Richtlinien über künstliche Befruchtung Nr. 8 (IUI ohne Stimulation 8, mit Stimulation 3, IVF 3, ICSI 3), gelesen am 2026-11-26.",
   "laender_kooperation": [
    "HB",
    "HE",
@@ -828,6 +828,41 @@
     "de": "§ 56 SGB V – Festsetzung der Regelversorgungen",
     "en": "Section 56 SGB V – setting standard care"
    }
+  },
+  "kiwuRichtlinie": {
+   "url": "https://www.informationsportal-kinderwunsch.de/resource/blob/147120/7174105f36b4c515d017f72af22a48d2/bundesfoerderrichtlinie-201802-data.pdf",
+   "label": {
+    "de": "BMFSFJ – Richtlinie über Zuwendungen zur Förderung von Maßnahmen der assistierten Reproduktion (Fassung vom 23.12.2015)",
+    "en": "Federal Family Ministry – directive on grants for assisted reproduction (version of 23 Dec 2015)"
+   }
+  },
+  "gbaKB": {
+   "url": "https://www.g-ba.de/richtlinien/1/",
+   "label": {
+    "de": "G-BA – Richtlinien über künstliche Befruchtung (Nr. 8: Zahl der Versuche)",
+    "en": "Federal Joint Committee – guideline on assisted reproduction (no. 8: number of attempts)"
+   }
+  },
+  "gbaMVV": {
+   "url": "https://www.g-ba.de/richtlinien/7/",
+   "label": {
+    "de": "G-BA – Richtlinie Methoden vertragsärztliche Versorgung, Anlage II Nr. 13 (refraktive Augenchirurgie)",
+    "en": "Federal Joint Committee – guideline on methods in statutory care, Annex II no. 13 (refractive eye surgery)"
+   }
+  },
+  "gbaBehandl": {
+   "url": "https://www.g-ba.de/richtlinien/32/",
+   "label": {
+    "de": "G-BA – Behandlungsrichtlinie (vertragszahnärztliche Versorgung), B.III Nr. 9: Wurzelkanalbehandlung",
+    "en": "Federal Joint Committee – dental treatment guideline, B.III no. 9: root-canal treatment"
+   }
+  },
+  "gbaFZ": {
+   "url": "https://www.g-ba.de/richtlinien/27/",
+   "label": {
+    "de": "G-BA – Festzuschuss-Richtlinie (Befunde und Regelversorgungen, gültig ab 01.01.2026)",
+    "en": "Federal Joint Committee – fixed-subsidy guideline (findings and standard care, valid from 1 January 2026)"
+   }
   }
  },
  "exemple": {
@@ -868,5 +903,6 @@
    "brackets": 20,
    "veneers": 2
   }
- }
+ },
+ "_relecture": "Relecture du 2026-11-26 : KZBV 48/48 Befunde recomparés au PDF ; GOZ 28/28 et GOÄ 13/13 points recomparés aux annexes ; § 55, § 27a, § 28, § 29, § 33 SGB V, § 5 GOZ, § 5 GOÄ, SVBezGrV 2026 relus ; Bezugsgröße 2027 toujours au stade du Kabinettbeschluss (BMAS, « Abschluss der Verordnung: noch nicht veröffentlicht »)."
 }

@@ -1,7 +1,7 @@
 import { defineGuide } from '../../lib/guide-types';
 export default defineGuide({
   id: 'augen-lasern-krankenkasse', group: 'augen', order: 51, mini: 'augen-lasern-krankenkasse',
-  related: ['augen-lasern-kosten', 'grauer-star-op-kosten', 'kuenstliche-befruchtung-kosten'], sources: ['sgb5_33'],
+  related: ['augen-lasern-kosten', 'grauer-star-op-kosten', 'kuenstliche-befruchtung-kosten'], sources: ['gbaMVV', 'sgb5_33'],
   de: {
     slug: 'augen-lasern-krankenkasse', nav: 'Sehhilfe und Kasse', card: 'Alter und Dioptrien: ob die Kasse Brillengläser zahlt, und warum nicht das Lasern.',
     title: 'Augen lasern Krankenkasse: was die Kasse beim Sehen zahlt',
@@ -15,11 +15,11 @@ export default defineGuide({
       { q: 'Zahlt die Kasse das Brillengestell?', a: 'Nein, das Gestell zahlen Sie immer selbst. Der Anspruch umfasst nach dem Gesetz ausdrücklich nicht die Kosten des Brillengestells. Das gilt für Kinder wie für Erwachsene. Die Quellen zu allen Beträgen sind unten auf dieser Seite verlinkt. Der Rechner oben zeigt den Betrag für Ihren eigenen Fall in einem Schritt.' },
     ],
     body: (h) => `<h2>Augen lasern Krankenkasse: Die Grenzen auf einen Blick</h2>
-${h.table(['Fall', 'Anspruch auf Gläser'], [[`unter ${h.P.sehhilfen.alter_kinder} Jahren`, 'ja, ab 14 Jahren bei Änderung um mindestens 0,5 dpt'], [`Erwachsen, Kurz- oder Weitsichtigkeit über ${h.P.sehhilfen.myopie_hyperopie_dpt} dpt`, 'ja'], [`Erwachsen, Hornhautverkrümmung über ${h.P.sehhilfen.astigmatismus_dpt} dpt`, 'ja'], ['Erwachsen, schwere Sehbeeinträchtigung', 'ja'], ['Erwachsen, sonst', 'nein']], 'Sehhilfen nach § 33 Abs. 2 SGB V', ['l', 'l'])}
+${h.table(['Fall', 'Anspruch auf Gläser'], [[`unter ${h.P.sehhilfen.alter_kinder} Jahren`, 'ja, ab 14 Jahren bei Änderung um mindestens 0,5 Dioptrien'], [`Erwachsen, Kurz- oder Weitsichtigkeit über ${h.P.sehhilfen.myopie_hyperopie_dpt} Dioptrien`, 'ja'], [`Erwachsen, Hornhautverkrümmung über ${h.P.sehhilfen.astigmatismus_dpt} Dioptrien`, 'ja'], ['Erwachsen, schwere Sehbeeinträchtigung', 'ja'], ['Erwachsen, sonst', 'nein']], 'Sehhilfen nach § 33 Abs. 2 SGB V', ['l', 'l'])}
 <h2>Wie man den Brillenpass liest</h2>
-<p>Sphäre (sph) ist die Kurz- oder Weitsichtigkeit, mit Minus bei Kurzsicht. Zylinder (cyl) ist die Hornhautverkrümmung. Maßgeblich ist das stärkere Auge. Bei -6,00 dpt ist die Grenze noch nicht überschritten, bei -6,25 dpt schon.</p>
+<p>Sphäre (sph) ist die Kurz- oder Weitsichtigkeit, mit Minus bei Kurzsicht. Zylinder (cyl) ist die Hornhautverkrümmung. Maßgeblich ist das stärkere Auge. Bei -6,00 Dioptrien ist die Grenze noch nicht überschritten, bei -6,25 Dioptrien schon.</p>
 <h2>Lasern als Selbstzahler</h2>
-<p>Was das Lasern kostet und nach wie vielen Jahren es sich gegenüber Brille und Linsen rechnet, zeigt ${h.a('augen-lasern-kosten', 'Augenlasern')}.</p>`,
+<p>Die Verfahren der refraktiven Augenchirurgie, zu denen das Augenlasern gehört, stehen in der Liste der Methoden, die Ärzte nicht auf Kosten der gesetzlichen Kassen erbringen dürfen (Richtlinie des Gemeinsamen Bundesausschusses, Anlage II Nr. 13). Was das Lasern kostet und nach wie vielen Jahren es sich gegenüber Brille und Linsen rechnet, zeigt ${h.a('augen-lasern-kosten', 'Augenlasern')}.</p>`,
   },
   en: {
     slug: 'laser-eye-surgery-health-insurance', nav: 'Glasses and insurance', card: 'Age and dioptres: whether the insurer pays for lenses, and why not for laser surgery.',
@@ -34,10 +34,10 @@ ${h.table(['Fall', 'Anspruch auf Gläser'], [[`unter ${h.P.sehhilfen.alter_kinde
       { q: 'Does the insurer pay for the frame?', a: 'No, you always pay for the frame yourself. By law the entitlement expressly excludes the cost of the frame. That applies to children and adults alike. The sources for every amount are linked at the bottom of this page. The calculator above shows the amount for your own case in one step.' },
     ],
     body: (h) => `<h2>Laser eye surgery and German health insurance: the limits at a glance</h2>
-${h.table(['Case', 'Entitled to lenses'], [[`under ${h.P.sehhilfen.alter_kinder}`, 'yes; from 14, on a change of at least 0.5 dpt'], [`Adult, short- or long-sight above ${h.P.sehhilfen.myopie_hyperopie_dpt} dpt`, 'yes'], [`Adult, astigmatism above ${h.P.sehhilfen.astigmatismus_dpt} dpt`, 'yes'], ['Adult, severe visual impairment', 'yes'], ['Adult, otherwise', 'no']], 'Visual aids under s. 33(2) SGB V', ['l', 'l'])}
+${h.table(['Case', 'Entitled to lenses'], [[`under ${h.P.sehhilfen.alter_kinder}`, 'yes; from 14, on a change of at least 0.5 dioptres'], [`Adult, short- or long-sight above ${h.P.sehhilfen.myopie_hyperopie_dpt} dioptres`, 'yes'], [`Adult, astigmatism above ${h.P.sehhilfen.astigmatismus_dpt} dioptres`, 'yes'], ['Adult, severe visual impairment', 'yes'], ['Adult, otherwise', 'no']], 'Visual aids under s. 33(2) SGB V', ['l', 'l'])}
 <h2>Reading your prescription</h2>
-<p>Sphere (sph) is short- or long-sightedness, minus for short sight. Cylinder (cyl) is astigmatism. The stronger eye counts. At -6.00 dpt the limit is not yet exceeded; at -6.25 dpt it is.</p>
+<p>Sphere (sph) is short- or long-sightedness, minus for short sight. Cylinder (cyl) is astigmatism. The stronger eye counts. At -6.00 dioptres the limit is not yet exceeded; at -6.25 dioptres it is.</p>
 <h2>Laser surgery as a self-payer</h2>
-<p>What laser surgery costs and after how many years it pays off against glasses and lenses is on ${h.a('augen-lasern-kosten', 'laser eye surgery')}.</p>`,
+<p>Refractive eye surgery, which includes laser surgery, is on the list of methods that doctors may not provide at the expense of statutory insurers (Federal Joint Committee guideline, Annex II no. 13). What laser surgery costs and after how many years it pays off against glasses and lenses is on ${h.a('augen-lasern-kosten', 'laser eye surgery')}.</p>`,
   },
 });
