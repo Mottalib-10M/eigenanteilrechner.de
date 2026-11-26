@@ -8,7 +8,7 @@ const CORE: Record<Locale, Record<string, string>> = {
 };
 /** Menü: kurze Rubriken (≤ 7, Kopfzeile muss bei 1.024 px passen). Kinderwunsch = direkter Link. */
 const GROUP_LABEL: Record<Locale, Record<Group, string>> = {
-  de: { zahnersatz: 'Zahnersatz', zahnarzt: 'Behandlung', zahnspange: 'Zahnspange', regeln: 'Zuschuss', augen: 'Augen, MRT', kinderwunsch: 'Kinderwunsch' },
+  de: { zahnersatz: 'Zahnersatz', zahnarzt: 'Zahnarzt', zahnspange: 'Spange', regeln: 'Zuschuss', augen: 'Augen, MRT', kinderwunsch: 'Kinderwunsch' },
   en: { zahnersatz: 'Dentures', zahnarzt: 'Treatment', zahnspange: 'Braces', regeln: 'Subsidy', augen: 'Eyes, MRI', kinderwunsch: 'Fertility' },
 };
 export const label = (id: string, lang: Locale) => CORE[lang][id] ?? pageById(id)?.[lang].nav ?? id;
