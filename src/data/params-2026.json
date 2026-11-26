@@ -1,0 +1,872 @@
+{
+ "_lisezmoi": "Alle Werte, die die Rechner anwenden (RECETTE §4). Jede Zahl am 2026-11-26 auf der zitierten amtlichen Quelle gelesen. Festzuschüsse: KZBV, Abrechnungshilfe Festzuschüsse, gültig ab 01.01.2026 (Beträge nach § 57 SGB V und der Festzuschuss-Richtlinie des G-BA). Festzuschüsse 2027: am 2026-11-26 noch nicht veröffentlicht. Bezugsgröße 2027: Regierungsentwurf (Kabinett 7.10.2026), Zustimmung des Bundesrats ausstehend: nur als voraussichtlich gezeigt. Marktpreise ohne amtliche Quelle (Augenlasern, Aligner, Labor, IVF-Zyklus) stehen hier NICHT: der Leser tippt sein Angebot.",
+ "year": 2026,
+ "retrieved_at": "2026-11-26",
+ "valid_from": "2026-01-01",
+ "valid_to": "2026-12-31",
+ "festzuschuss": {
+  "stufen": [
+   0.6,
+   0.7,
+   0.75,
+   1.0
+  ],
+  "_stufen": "§ 55 Abs. 1 Satz 2, 3, 5 und Abs. 2 SGB V: 60 % ohne Bonus, 70 % nach 5 Jahren, 75 % nach 10 Jahren, Härtefall: weitere 40 % = 100 % der Regelversorgung.",
+  "befunde": [
+   {
+    "nr": "1.1",
+    "de": "Krone: Zahn weitgehend zerstört, je Zahn",
+    "en": "Crown: tooth largely destroyed, per tooth",
+    "eur": [
+     239.03,
+     278.87,
+     298.79,
+     398.39
+    ]
+   },
+   {
+    "nr": "1.2",
+    "de": "Teilkrone: große Defekte, je Zahn",
+    "en": "Partial crown: large defects, per tooth",
+    "eur": [
+     274.36,
+     320.09,
+     342.95,
+     457.27
+    ]
+   },
+   {
+    "nr": "1.3",
+    "de": "Verblendung einer Krone im sichtbaren Bereich, je Verblendung",
+    "en": "Tooth-coloured facing of a crown in the visible zone, per facing",
+    "eur": [
+     80.66,
+     94.11,
+     100.83,
+     134.44
+    ]
+   },
+   {
+    "nr": "1.4",
+    "de": "Konfektionierter Stiftaufbau, je Zahn",
+    "en": "Prefabricated post and core, per tooth",
+    "eur": [
+     50.11,
+     58.46,
+     62.64,
+     83.52
+    ]
+   },
+   {
+    "nr": "1.5",
+    "de": "Gegossener Stiftaufbau, je Zahn",
+    "en": "Cast post and core, per tooth",
+    "eur": [
+     150.94,
+     176.1,
+     188.68,
+     251.57
+    ]
+   },
+   {
+    "nr": "2.1",
+    "de": "Brücke: Lücke mit 1 fehlenden Zahn, je Lücke",
+    "en": "Bridge: gap of 1 missing tooth, per gap",
+    "eur": [
+     552.96,
+     645.12,
+     691.2,
+     921.6
+    ]
+   },
+   {
+    "nr": "2.2",
+    "de": "Brücke: Lücke mit 2 fehlenden Zähnen, je Lücke",
+    "en": "Bridge: gap of 2 missing teeth, per gap",
+    "eur": [
+     631.1,
+     736.29,
+     788.88,
+     1051.84
+    ]
+   },
+   {
+    "nr": "2.3",
+    "de": "Brücke: Lücke mit 3 fehlenden Zähnen, je Kiefer",
+    "en": "Bridge: gap of 3 missing teeth, per jaw",
+    "eur": [
+     704.93,
+     822.42,
+     881.17,
+     1174.89
+    ]
+   },
+   {
+    "nr": "2.4",
+    "de": "Brücke: Frontzahnlücke mit 4 fehlenden Zähnen, je Kiefer",
+    "en": "Bridge: front gap of 4 missing teeth, per jaw",
+    "eur": [
+     772.74,
+     901.53,
+     965.93,
+     1287.9
+    ]
+   },
+   {
+    "nr": "2.5",
+    "de": "Angrenzende weitere Lücke mit 1 fehlenden Zahn",
+    "en": "Adjacent further gap of 1 missing tooth",
+    "eur": [
+     306.81,
+     357.95,
+     383.51,
+     511.35
+    ]
+   },
+   {
+    "nr": "2.6",
+    "de": "Disparallele Pfeilerzähne, Zuschlag je Lücke",
+    "en": "Non-parallel abutment teeth, surcharge per gap",
+    "eur": [
+     227.23,
+     265.1,
+     284.03,
+     378.71
+    ]
+   },
+   {
+    "nr": "2.7",
+    "de": "Verblendung eines Brückenglieds im sichtbaren Bereich, je Verblendung",
+    "en": "Tooth-coloured facing of a bridge unit in the visible zone, per facing",
+    "eur": [
+     79.46,
+     92.71,
+     99.33,
+     132.44
+    ]
+   },
+   {
+    "nr": "3.1",
+    "de": "Teilprothese: übrige Lücken oder Freiend, je Kiefer",
+    "en": "Partial denture: other gaps or free-end, per jaw",
+    "eur": [
+     571.29,
+     666.51,
+     714.11,
+     952.15
+    ]
+   },
+   {
+    "nr": "3.2",
+    "de": "Kombinationsversorgung: Verankerung je Eckzahn oder 1. Prämolar (höchstens 2 je Kiefer)",
+    "en": "Combined denture: anchorage per canine or first premolar (max. 2 per jaw)",
+    "eur": [
+     400.75,
+     467.54,
+     500.93,
+     667.91
+    ]
+   },
+   {
+    "nr": "4.1",
+    "de": "Restzahnbestand bis 3 Zähne, Oberkiefer",
+    "en": "Up to 3 remaining teeth, upper jaw",
+    "eur": [
+     596.88,
+     696.36,
+     746.1,
+     994.8
+    ]
+   },
+   {
+    "nr": "4.2",
+    "de": "Zahnloser Oberkiefer (Vollprothese)",
+    "en": "Toothless upper jaw (full denture)",
+    "eur": [
+     576.44,
+     672.52,
+     720.56,
+     960.74
+    ]
+   },
+   {
+    "nr": "4.3",
+    "de": "Restzahnbestand bis 3 Zähne, Unterkiefer",
+    "en": "Up to 3 remaining teeth, lower jaw",
+    "eur": [
+     616.79,
+     719.59,
+     770.99,
+     1027.99
+    ]
+   },
+   {
+    "nr": "4.4",
+    "de": "Zahnloser Unterkiefer (Vollprothese)",
+    "en": "Toothless lower jaw (full denture)",
+    "eur": [
+     617.72,
+     720.68,
+     772.16,
+     1029.54
+    ]
+   },
+   {
+    "nr": "4.5",
+    "de": "Metallbasis, Zuschlag je Kiefer",
+    "en": "Metal base, surcharge per jaw",
+    "eur": [
+     133.24,
+     155.45,
+     166.55,
+     222.07
+    ]
+   },
+   {
+    "nr": "4.6",
+    "de": "Restzahnbestand bis 3 Zähne mit Verankerung (Teleskop), je Ankerzahn",
+    "en": "Up to 3 remaining teeth with anchorage (telescope), per anchor tooth",
+    "eur": [
+     410.51,
+     478.93,
+     513.14,
+     684.18
+    ]
+   },
+   {
+    "nr": "4.7",
+    "de": "Verblendung einer Teleskopkrone im sichtbaren Bereich, je Ankerzahn",
+    "en": "Tooth-coloured facing of a telescope crown, per anchor tooth",
+    "eur": [
+     65.29,
+     76.17,
+     81.62,
+     108.82
+    ]
+   },
+   {
+    "nr": "4.8",
+    "de": "Restzahnbestand bis 3 Zähne mit Wurzelstiftkappen, je Ankerzahn",
+    "en": "Up to 3 remaining teeth with root caps, per anchor tooth",
+    "eur": [
+     371.72,
+     433.68,
+     464.66,
+     619.54
+    ]
+   },
+   {
+    "nr": "4.9",
+    "de": "Stützstiftregistrierung bei Totalprothesen, je Gesamtbefund",
+    "en": "Central bearing-point registration for full dentures, per case",
+    "eur": [
+     94.17,
+     109.87,
+     117.71,
+     156.95
+    ]
+   },
+   {
+    "nr": "5.1",
+    "de": "Interimsprothese: bis 4 fehlende Zähne, je Kiefer",
+    "en": "Interim denture: up to 4 missing teeth, per jaw",
+    "eur": [
+     199.15,
+     232.34,
+     248.94,
+     331.92
+    ]
+   },
+   {
+    "nr": "5.2",
+    "de": "Interimsprothese: 5 bis 8 fehlende Zähne, je Kiefer",
+    "en": "Interim denture: 5 to 8 missing teeth, per jaw",
+    "eur": [
+     273.56,
+     319.16,
+     341.96,
+     455.94
+    ]
+   },
+   {
+    "nr": "5.3",
+    "de": "Interimsprothese: über 8 fehlende Zähne, je Kiefer",
+    "en": "Interim denture: more than 8 missing teeth, per jaw",
+    "eur": [
+     354.79,
+     413.92,
+     443.49,
+     591.32
+    ]
+   },
+   {
+    "nr": "5.4",
+    "de": "Interimsprothese: zahnloser Kiefer, je Kiefer",
+    "en": "Interim denture: toothless jaw, per jaw",
+    "eur": [
+     485.84,
+     566.81,
+     607.3,
+     809.73
+    ]
+   },
+   {
+    "nr": "6.0",
+    "de": "Prothesenreparatur ohne Abformung und ohne Labor, je Prothese",
+    "en": "Denture repair without impression or lab work, per denture",
+    "eur": [
+     23.43,
+     27.34,
+     29.29,
+     39.05
+    ]
+   },
+   {
+    "nr": "6.1",
+    "de": "Prothesenreparatur ohne Abformung, je Prothese",
+    "en": "Denture repair without impression, per denture",
+    "eur": [
+     58.04,
+     67.71,
+     72.55,
+     96.73
+    ]
+   },
+   {
+    "nr": "6.2",
+    "de": "Prothesenreparatur mit Abformung (Kunststoff), je Prothese",
+    "en": "Denture repair with impression (acrylic), per denture",
+    "eur": [
+     95.02,
+     110.85,
+     118.77,
+     158.36
+    ]
+   },
+   {
+    "nr": "6.3",
+    "de": "Prothesenreparatur im gegossenen Metall, je Prothese",
+    "en": "Denture repair in cast metal, per denture",
+    "eur": [
+     134.11,
+     156.46,
+     167.64,
+     223.52
+    ]
+   },
+   {
+    "nr": "6.4",
+    "de": "Prothesenerweiterung um einen Zahn (Kunststoff)",
+    "en": "Denture extension by one tooth (acrylic)",
+    "eur": [
+     101.46,
+     118.37,
+     126.83,
+     169.1
+    ]
+   },
+   {
+    "nr": "6.4.1",
+    "de": "Prothesenerweiterung, je weiteren Zahn (Kunststoff)",
+    "en": "Denture extension, each further tooth (acrylic)",
+    "eur": [
+     19.85,
+     23.16,
+     24.81,
+     33.08
+    ]
+   },
+   {
+    "nr": "6.5",
+    "de": "Prothesenerweiterung um einen Zahn (Metall)",
+    "en": "Denture extension by one tooth (metal)",
+    "eur": [
+     147.08,
+     171.6,
+     183.86,
+     245.14
+    ]
+   },
+   {
+    "nr": "6.5.1",
+    "de": "Prothesenerweiterung, je weiteren Zahn (Metall)",
+    "en": "Denture extension, each further tooth (metal)",
+    "eur": [
+     29.0,
+     33.84,
+     36.26,
+     48.34
+    ]
+   },
+   {
+    "nr": "6.6",
+    "de": "Unterfütterung einer Teilprothese, je Prothese",
+    "en": "Relining a partial denture, per denture",
+    "eur": [
+     108.08,
+     126.09,
+     135.1,
+     180.13
+    ]
+   },
+   {
+    "nr": "6.7",
+    "de": "Unterfütterung einer Vollprothese, je Kiefer",
+    "en": "Relining a full denture, per jaw",
+    "eur": [
+     130.15,
+     151.84,
+     162.69,
+     216.92
+    ]
+   },
+   {
+    "nr": "6.8",
+    "de": "Krone oder Brücke wieder befestigen, je Zahn",
+    "en": "Re-cementing a crown or bridge, per tooth",
+    "eur": [
+     16.97,
+     19.8,
+     21.21,
+     28.28
+    ]
+   },
+   {
+    "nr": "6.8.1",
+    "de": "Adhäsivbrücke wieder befestigen, je Flügel",
+    "en": "Re-bonding an adhesive bridge, per wing",
+    "eur": [
+     48.06,
+     56.07,
+     60.08,
+     80.1
+    ]
+   },
+   {
+    "nr": "6.9",
+    "de": "Verblendung wiederherstellen, je Verblendung",
+    "en": "Repairing a facing, per facing",
+    "eur": [
+     94.07,
+     109.75,
+     117.59,
+     156.79
+    ]
+   },
+   {
+    "nr": "6.10",
+    "de": "Teleskop erneuern, je Zahn",
+    "en": "Renewing a telescope crown, per tooth",
+    "eur": [
+     280.58,
+     327.34,
+     350.72,
+     467.63
+    ]
+   },
+   {
+    "nr": "7.1",
+    "de": "Implantatkrone erneuern (Einzelzahnlücke), je Krone",
+    "en": "Renewing an implant crown (single gap), per crown",
+    "eur": [
+     238.51,
+     278.26,
+     298.14,
+     397.52
+    ]
+   },
+   {
+    "nr": "7.2",
+    "de": "Implantatgetragene Versorgung erneuern, je Krone oder Glied",
+    "en": "Renewing implant-borne work, per crown or unit",
+    "eur": [
+     146.39,
+     170.79,
+     182.99,
+     243.98
+    ]
+   },
+   {
+    "nr": "7.3",
+    "de": "Facette auf Implantatarbeit wiederherstellen, je Facette",
+    "en": "Repairing a facing on implant work, per facing",
+    "eur": [
+     87.22,
+     101.76,
+     109.03,
+     145.37
+    ]
+   },
+   {
+    "nr": "7.4",
+    "de": "Implantatkrone wieder befestigen, je Krone",
+    "en": "Re-fixing an implant crown, per crown",
+    "eur": [
+     18.29,
+     21.34,
+     22.87,
+     30.49
+    ]
+   },
+   {
+    "nr": "7.5",
+    "de": "Implantatgetragene Prothese erneuern, je Prothese",
+    "en": "Renewing an implant-retained denture, per denture",
+    "eur": [
+     590.41,
+     688.81,
+     738.01,
+     984.01
+    ]
+   },
+   {
+    "nr": "7.6",
+    "de": "Zuschlag je Konnektor bei atrophiertem Kiefer (höchstens 4)",
+    "en": "Surcharge per connector, atrophied jaw (max. 4)",
+    "eur": [
+     16.9,
+     19.71,
+     21.12,
+     28.16
+    ]
+   },
+   {
+    "nr": "7.7",
+    "de": "Implantatgetragene Prothese wiederherstellen, je Prothese",
+    "en": "Repairing an implant-retained denture, per denture",
+    "eur": [
+     86.23,
+     100.6,
+     107.79,
+     143.72
+    ]
+   }
+  ],
+  "jahr_2027_veroeffentlicht": false
+ },
+ "haertefall": {
+  "anteil": 0.4,
+  "erster_angehoeriger": 0.15,
+  "weitere_angehoerige": 0.1,
+  "faktor_gleitend": 3,
+  "bezugsgroesse": {
+   "2026": {
+    "monat": 3955,
+    "status": "in_kraft"
+   },
+   "2027": {
+    "monat": 4130,
+    "status": "entwurf"
+   }
+  }
+ },
+ "goz": {
+  "punktwert": 0.0562421,
+  "min": 1.0,
+  "schwelle": 2.3,
+  "max": 3.5,
+  "nr": {
+   "0010": 100,
+   "1040": 28,
+   "2050": 213,
+   "2060": 527,
+   "2080": 556,
+   "2100": 642,
+   "2120": 770,
+   "2190": 450,
+   "2197": 130,
+   "2200": 1322,
+   "2210": 1678,
+   "2220": 2067,
+   "2390": 65,
+   "2410": 392,
+   "2440": 258,
+   "5010": 1483,
+   "5040": 2605,
+   "5070": 400,
+   "5210": 1400,
+   "5220": 1850,
+   "5230": 2200,
+   "6030": 1350,
+   "6040": 2100,
+   "6050": 3600,
+   "6100": 165,
+   "9000": 884,
+   "9010": 1545,
+   "9100": 2694
+  }
+ },
+ "goae": {
+  "punktwert": 0.0582873,
+  "min": 1.0,
+  "schwelle": 2.3,
+  "max": 3.5,
+  "schwelle_o": 1.8,
+  "max_o": 2.5,
+  "nr": {
+   "1": 80,
+   "5": 80,
+   "1375": 3500,
+   "5700": 4400,
+   "5705": 4200,
+   "5715": 4300,
+   "5720": 4400,
+   "5721": 4000,
+   "5729": 2400,
+   "5730": 4000,
+   "5731": 1000,
+   "5732": 1000,
+   "5733": 800
+  },
+  "hoechstwert_5735": 6000
+ },
+ "kfo": {
+  "anteil": 0.2,
+  "anteil_weiteres_kind": 0.1,
+  "alter_grenze": 18
+ },
+ "zuzahlung": {
+  "stationaer_tag": 10,
+  "max_tage": 28
+ },
+ "sehhilfen": {
+  "myopie_hyperopie_dpt": 6,
+  "astigmatismus_dpt": 4,
+  "alter_kinder": 18
+ },
+ "kinderwunsch": {
+  "gkv_anteil": 0.5,
+  "alter_min": 25,
+  "alter_max_frau": 40,
+  "alter_max_mann": 50,
+  "versuche_ivf": 3,
+  "versuche_icsi": 3,
+  "iui_ohne_stim": 8,
+  "iui_mit_stim": 3,
+  "bund_verheiratet_1_3": 0.25,
+  "bund_verheiratet_4": 0.25,
+  "bund_unverheiratet_1_3": 0.125,
+  "bund_unverheiratet_4": 0.25,
+  "_bund": "informationsportal-kinderwunsch.de (BMBFSFJ), 'Unterstützung von Bund und Ländern': Zuschuss des Bundes bis zu 25 % des nach Abrechnung mit der Krankenversicherung verbleibenden Eigenanteils (Ehepaare, 1. bis 3. Versuch); 4. Versuch: Selbstbehalt bis zu 50 %, da die Kasse ihn in der Regel nicht fördert; nicht verheiratet: bis zu 12,5 % (1. bis 3.) und 25 % (4.). Das Land beteiligt sich mindestens in gleicher Höhe. Rechner: Bund = Prozentsatz × Eigenanteil nach Kasse, Land = gleicher Betrag (Mindestbeteiligung), als 'bis zu' gezeigt.",
+  "laender_kooperation": [
+   "HB",
+   "HE",
+   "MV",
+   "NI",
+   "RP",
+   "SL",
+   "SN",
+   "ST",
+   "TH"
+  ]
+ },
+ "sources": {
+  "sgb5_55": {
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__55.html",
+   "label": {
+    "de": "§ 55 SGB V – Leistungsanspruch (Festzuschüsse, Bonus, Härtefall)",
+    "en": "Section 55 SGB V – fixed subsidies, bonus, hardship"
+   }
+  },
+  "sgb5_27a": {
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__27a.html",
+   "label": {
+    "de": "§ 27a SGB V – Künstliche Befruchtung",
+    "en": "Section 27a SGB V – assisted reproduction"
+   }
+  },
+  "sgb5_29": {
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__29.html",
+   "label": {
+    "de": "§ 29 SGB V – Kieferorthopädische Behandlung",
+    "en": "Section 29 SGB V – orthodontic treatment"
+   }
+  },
+  "sgb5_28": {
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__28.html",
+   "label": {
+    "de": "§ 28 SGB V – Ärztliche und zahnärztliche Behandlung",
+    "en": "Section 28 SGB V – medical and dental treatment"
+   }
+  },
+  "sgb5_33": {
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__33.html",
+   "label": {
+    "de": "§ 33 SGB V – Hilfsmittel (Sehhilfen)",
+    "en": "Section 33 SGB V – aids (glasses)"
+   }
+  },
+  "sgb5_22": {
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__22.html",
+   "label": {
+    "de": "§ 22 SGB V – Individualprophylaxe",
+    "en": "Section 22 SGB V – individual prevention"
+   }
+  },
+  "sgb5_39": {
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__39.html",
+   "label": {
+    "de": "§ 39 SGB V – Krankenhausbehandlung (Zuzahlung)",
+    "en": "Section 39 SGB V – hospital treatment (co-payment)"
+   }
+  },
+  "sgb5_61": {
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__61.html",
+   "label": {
+    "de": "§ 61 SGB V – Zuzahlungen",
+    "en": "Section 61 SGB V – co-payments"
+   }
+  },
+  "sgb4_18": {
+   "url": "https://www.gesetze-im-internet.de/sgb_4/__18.html",
+   "label": {
+    "de": "§ 18 SGB IV – Bezugsgröße",
+    "en": "Section 18 SGB IV – reference value"
+   }
+  },
+  "svbezgrv2026": {
+   "url": "https://www.gesetze-im-internet.de/svbezgrv_2026/__1.html",
+   "label": {
+    "de": "Sozialversicherungs-Rechengrößenverordnung 2026, § 1 (Bezugsgröße 3 955 Euro)",
+    "en": "Social-insurance values ordinance 2026, s. 1 (reference value)"
+   }
+  },
+  "bmas2027": {
+   "url": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html",
+   "label": {
+    "de": "BMAS – Sozialversicherungsrechengrößen-Verordnung 2027 (Kabinettbeschluss 7.10.2026)",
+    "en": "Federal Labour Ministry – social-insurance values ordinance 2027 (cabinet decision of 7 Oct 2026)"
+   }
+  },
+  "kzbv2026": {
+   "url": "https://www.kzbv.de/wp-content/uploads/KZBV2026_Abrechnungshilfe_Festzuschuesse.pdf",
+   "label": {
+    "de": "KZBV – Abrechnungshilfe Festzuschüsse, gültig ab 01.01.2026",
+    "en": "KZBV – fixed-subsidy table, valid from 1 January 2026"
+   }
+  },
+  "kzbvseite": {
+   "url": "https://www.kzbv.de/zahnaerzte/rechtsgrundlagen/festzuschuesse/festzuschussbetraege/",
+   "label": {
+    "de": "KZBV – Festzuschussbeträge",
+    "en": "KZBV – fixed-subsidy amounts"
+   }
+  },
+  "goz5": {
+   "url": "https://www.gesetze-im-internet.de/goz_1987/__5.html",
+   "label": {
+    "de": "§ 5 GOZ – Bemessung der Gebühren",
+    "en": "Section 5 GOZ – how dental fees are set"
+   }
+  },
+  "gozanl": {
+   "url": "https://www.gesetze-im-internet.de/goz_1987/anlage_1.html",
+   "label": {
+    "de": "GOZ, Anlage 1 – Gebührenverzeichnis für zahnärztliche Leistungen",
+    "en": "GOZ, Annex 1 – dental fee schedule"
+   }
+  },
+  "goae5": {
+   "url": "https://www.gesetze-im-internet.de/go__1982/__5.html",
+   "label": {
+    "de": "§ 5 GOÄ – Bemessung der Gebühren",
+    "en": "Section 5 GOÄ – how medical fees are set"
+   }
+  },
+  "goaeanl": {
+   "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "label": {
+    "de": "GOÄ, Anlage – Gebührenverzeichnis für ärztliche Leistungen",
+    "en": "GOÄ, Annex – medical fee schedule"
+   }
+  },
+  "kiwuBund": {
+   "url": "https://www.informationsportal-kinderwunsch.de/kiwu/finanzielle-foerderung/finanzielle-unterstuetzung",
+   "label": {
+    "de": "Informationsportal Kinderwunsch (BMBFSFJ) – Unterstützung von Bund und Ländern",
+    "en": "Fertility information portal (Federal Family Ministry) – federal and state support"
+   }
+  },
+  "kiwuKasse": {
+   "url": "https://www.informationsportal-kinderwunsch.de/kiwu/finanzielle-foerderung/krankenkasse",
+   "label": {
+    "de": "Informationsportal Kinderwunsch (BMBFSFJ) – Das übernimmt die Krankenkasse",
+    "en": "Fertility information portal (Federal Family Ministry) – what statutory insurance pays"
+   }
+  },
+  "sgb5_87": {
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__87.html",
+   "label": {
+    "de": "§ 87 SGB V – Bundesmantelvertrag (Heil- und Kostenplan)",
+    "en": "Section 87 SGB V – federal framework contract (treatment and cost plan)"
+   }
+  },
+  "goz2": {
+   "url": "https://www.gesetze-im-internet.de/goz_1987/__2.html",
+   "label": {
+    "de": "§ 2 GOZ – Abweichende Vereinbarung",
+    "en": "Section 2 GOZ – agreements on a different fee"
+   }
+  },
+  "goz6": {
+   "url": "https://www.gesetze-im-internet.de/goz_1987/__6.html",
+   "label": {
+    "de": "§ 6 GOZ – Gebühren für andere Leistungen (Analogberechnung)",
+    "en": "Section 6 GOZ – fees for unlisted services (analogy)"
+   }
+  },
+  "goz10": {
+   "url": "https://www.gesetze-im-internet.de/goz_1987/__10.html",
+   "label": {
+    "de": "§ 10 GOZ – Fälligkeit und Abrechnung, Begründung über 2,3",
+    "en": "Section 10 GOZ – billing, reasons above 2.3"
+   }
+  },
+  "sgb5_56": {
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__56.html",
+   "label": {
+    "de": "§ 56 SGB V – Festsetzung der Regelversorgungen",
+    "en": "Section 56 SGB V – setting standard care"
+   }
+  }
+ },
+ "exemple": {
+  "_regle": "Un seul personnage d'exemple pour tout le site (MASTERFACTORY §9.3) : la famille Weber. Les montants de devis (rechnung_*, kosten_*, preis_*) sont des valeurs d'exemple à remplacer par le plan du lecteur, jamais des prix de marché.",
+  "description": {
+   "de": "Beispiel Familie Weber: Anna (38) und Tom (41), verheiratet, eine Tochter (12), Bonusheft seit 10 Jahren, 3.600 € brutto im Monat; Beträge aus einem Beispielplan",
+   "en": "Example: the Weber family, Anna (38) and Tom (41), married, one daughter (12), bonus booklet kept 10 years, €3,600 gross a month; amounts from a sample plan"
+  },
+  "valeurs": {
+   "alterFrau": 38,
+   "alterMann": 41,
+   "verheiratet": 1,
+   "kindAlter": 12,
+   "bonus": 2,
+   "einkommen": 3600,
+   "angehoerige": 2,
+   "faktor": 2.3,
+   "faktorO": 1.8,
+   "zaehne": 28,
+   "sph": -4,
+   "cyl": 0.5,
+   "rechnung": 900,
+   "rechnung_bruecke": 2400,
+   "rechnung_prothese": 1500,
+   "rechnung_tele": 4500,
+   "rechnung_voll": 1800,
+   "rechnung_stift": 1100,
+   "labor_implantat": 900,
+   "labor_veneer": 400,
+   "kosten_kfo": 4000,
+   "kosten_aligner": 4000,
+   "kosten_ivf": 4000,
+   "preis_auge": 1500,
+   "jahres_brille": 300,
+   "mehrkosten_linse": 0,
+   "kanaele": 3,
+   "flaechen": 2,
+   "brackets": 20,
+   "veneers": 2
+  }
+ }
+}

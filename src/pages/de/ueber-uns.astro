@@ -1,0 +1,26 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, AUTHOR_ROLE } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+import { personSchema, organizationSchema, breadcrumbSchema, profilePageSchema } from '../../lib/seo';
+import { displayDate } from '../../lib/format';
+import { P } from '../../lib/engine/params';
+const lang = 'de';
+---
+<PageLayout title="Eigenanteilrechner: wer hinter dem neutralen Rechner steht" description="Wer den Eigenanteilrechner herausgibt, warum es einen neutralen Rechner für Zahnersatz, Augen-OP und Kinderwunsch gibt, woher die Zahlen kommen, Fehler melden." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Start', path: route('home', lang) }, { name: 'Über uns', path: route('about', lang) }])]} breadcrumbs={[{ label: 'Über uns' }]}>
+  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Über den Eigenanteilrechner</h1></header>
+  <div class="prose prose-slate max-w-none">
+    <div class="not-prose mb-6"><p class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</p><p class="text-navy-700">{AUTHOR_ROLE[lang]}</p></div>
+    <p>Der Eigenanteilrechner wird von Radif Partners herausgegeben. Er beantwortet die Frage, die man sich mit dem Heil- und Kostenplan oder dem Angebot einer Praxis in der Hand stellt: was zahlt die Kasse, und was bleibt mir?</p>
+    <h2>Warum es diese Website gibt</h2>
+    <p>Zu dieser Frage zeigt die Suche vor allem Seiten von Zusatzversicherern, Praxen und Vergleichsportalen. Viele nennen Spannen ohne Quelle, manche rechnen mit Prozentsätzen, die das Gesetz nicht kennt. Wir rechnen mit den amtlichen Beträgen und sagen bei jeder Zahl, woher sie kommt.</p>
+    <h2>Woher die Zahlen kommen</h2>
+    <p>Festzuschüsse aus der Tabelle der Kassenzahnärztlichen Bundesvereinigung, Regeln aus dem SGB V und SGB IV, Gebühren aus GOZ und GOÄ auf gesetze-im-internet.de, Förderung bei Kinderwunsch aus dem Informationsportal des Bundesfamilienministeriums; gelesen am {displayDate(P.retrieved_at, 'de-DE')}. Die Rechnung steht in der <a href={route('method', lang)}>Methode</a>.</p>
+    <h2>Was wir nicht sind</h2>
+    <p>Radif Partners ist keine Krankenkasse, keine Praxis, kein Versicherungsvermittler und keine Behörde. Wir geben keinen medizinischen Rat, empfehlen keine Behandlung und verkaufen keine Zusatzversicherung. Verbindlich sind der genehmigte Heil- und Kostenplan und der Bescheid Ihrer Kasse.</p>
+    <h2>Finanzierung und Daten</h2><p>Die Website ist kostenlos und ohne Anmeldung. Die Rechnung läuft in Ihrem Browser: Einkommen, Befund oder Alter, die Sie eingeben, werden nicht gesendet.</p>
+    <h2>Auf Englisch</h2><p>Jede Seite gibt es auch auf Englisch, für Zugezogene, die das deutsche System der Festzuschüsse nicht kennen.</p>
+    <h2>Schreiben Sie uns</h2><p>Ein Betrag hat sich geändert oder eine Regel ist falsch zusammengefasst: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Siehe auch die <a href={route('editorial', lang)}>Redaktionsgrundsätze</a> und das <a href={route('terms', lang)}>Impressum</a>.</p>
+    <p class="text-sm text-navy-700">Werte gelesen am <time datetime={P.retrieved_at}>{displayDate(P.retrieved_at, 'de-DE')}</time>.</p>
+  </div>
+</PageLayout>

@@ -1,0 +1,26 @@
+/** Accueil : Eigenanteil Zahnersatz pour un Befund (§ 55 SGB V, KZBV 2026). */
+import type { MiniSpec } from '../mini-types';
+import * as M from '../engine/index';
+import { T, eur, eur2, EX, exemple, bonusInput, befundOpts, befundIdx, stufeLabel, QUELLE_FZ, type L } from './_kit';
+export default (l: L): MiniSpec => ({
+  title: T(l, 'Ihr Eigenanteil beim Zahnersatz', 'Your share for dentures and crowns'), cta: '', exemple: exemple(l),
+  inputs: [
+    { id: 'befund', label: T(l, 'Befund laut Heil- und Kostenplan', 'Finding on your treatment plan'), def: befundIdx('1.1'), options: befundOpts(l) },
+    { id: 'anzahl', label: T(l, 'Anzahl (Zähne, Lücken oder Kiefer)', 'Number (teeth, gaps or jaws)'), def: 1, max: 32 },
+    bonusInput(l),
+    { id: 'rechnung', label: T(l, 'Gesamtbetrag des Plans', 'Total of the plan'), def: EX.rechnung, unit: '€', max: 100000 },
+  ],
+  run: (v) => {
+    const b = M.BEFUNDE[v.befund] ?? M.BEFUNDE[0];
+    const s = v.bonus as M.Stufe;
+    const fz = M.festzuschuss(b.nr, s, v.anzahl || 1);
+    const eigen = M.eigenanteil(v.rechnung, fz);
+    return {
+      head: [T(l, 'Sie zahlen selbst', 'You pay yourself'), eur(eigen, l)],
+      rows: [[T(l, 'Festzuschuss der Kasse', 'Insurer’s fixed subsidy'), `${eur2(Math.min(fz, v.rechnung), l)} (${stufeLabel(s, l)})`], [T(l, 'Ohne Bonusheft wären es', 'Without a bonus booklet it would be'), eur(M.eigenanteil(v.rechnung, M.festzuschuss(b.nr, 0, v.anzahl || 1)), l)], [T(l, 'Im Härtefall (100 %)', 'Under the hardship rule (100%)'), eur(M.eigenanteil(v.rechnung, M.festzuschuss(b.nr, 3, v.anzahl || 1)), l)]],
+      alert: v.rechnung < fz ? T(l, 'Der Plan liegt unter dem Festzuschuss: die Kasse zahlt höchstens die tatsächlichen Kosten.', 'The plan is below the subsidy: the insurer pays at most the actual cost.') : undefined,
+      details: T(l, `Befund ${b.nr}: ${b.de}. Der Festzuschuss hängt vom Befund ab, nicht von der gewählten Versorgung: wer Keramik, Gold oder ein Implantat wählt, bekommt denselben Betrag.`, `Finding ${b.nr}: ${b.en}. The subsidy depends on the finding, not on the work you choose: ceramic, gold or an implant all receive the same amount.`),
+      sources: QUELLE_FZ(l),
+    };
+  },
+});

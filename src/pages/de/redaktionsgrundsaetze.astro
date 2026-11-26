@@ -1,0 +1,26 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, LAST_UPDATED, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+const lang = 'de';
+---
+<PageLayout title={`Redaktionsgrundsätze – ${SITE_NAMES[lang]}`} description="Woher die Festzuschüsse, Gebühren und Grenzen auf dieser Website stammen, wer für sie geradesteht, wie oft sie geprüft werden und was bei einem Fehler passiert." lang={lang} noindex={true} breadcrumbs={[{ label: 'Redaktionsgrundsätze' }]} showAuthor={false}>
+  <div class="prose prose-slate max-w-none">
+    <h1>Redaktionsgrundsätze und Korrekturen</h1>
+    <p>Ein falscher Festzuschuss lässt einen fairen Plan teuer aussehen oder einen teuren harmlos. Hier steht, woher unsere Zahlen kommen und was wir tun, wenn eine falsch ist.</p>
+    <h2>Verantwortung</h2><p>{AUTHOR_NAME} steht für jeden Betrag und jede hier zusammengefasste Regel ein. Eine Zahl, die nicht zu ihrer Quelle passt, melden Sie an <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+    <h2>Nur amtliche Quellen</h2>
+    <ul>
+      <li><strong>Regeln</strong>: SGB V, SGB IV, GOZ und GOÄ auf gesetze-im-internet.de; Rechengrößen aus Verordnungen und Entwürfen des Bundesarbeitsministeriums, Entwürfe als solche gekennzeichnet.</li>
+      <li><strong>Beträge</strong>: Festzuschüsse der Kassenzahnärztlichen Bundesvereinigung; Förderung bei Kinderwunsch nach dem Informationsportal des Bundesfamilienministeriums.</li>
+    </ul>
+    <p>Marktpreise (Labor, Laser, Aligner, Behandlungszyklus) haben keine amtliche Quelle: wir schätzen sie nicht, Sie tippen den Betrag Ihres Angebots ein.</p>
+    <h2>Kein medizinischer Rat</h2><p>Wir bewerten keine Behandlung und empfehlen keine Praxis. Die Seiten beziffern Kosten und Zuschüsse, sonst nichts.</p>
+    <h2>Prüfungen vor der Veröffentlichung</h2><p>Festzuschüsse, Härtefallgrenzen, Gebühren und Förderanteile sind Tests; eine Aktualisierung, die sie nicht besteht, wird blockiert.</p>
+    <h2>Aktualisierung</h2><p>Die Werte werden zu jedem Jahreswechsel und bei jeder Änderung einer Quelle neu gelesen; das Lesedatum steht auf jeder Seite.</p>
+    <h2>Umgang mit Fehlern</h2>
+    <ol><li>Prüfung an der Quelle.</li><li>Korrektur der Parameterdatei, neuer Test.</li><li>Neues Datum auf den betroffenen Seiten.</li></ol>
+    <h2>Unabhängigkeit</h2><p>Keine geschäftliche Verbindung zu einer Krankenkasse, Praxis, Klinik oder einem Versicherer. Eine solche Verbindung würde offen genannt.</p>
+    <p>Siehe auch die <a href={route('method', lang)}>Methode</a>. Stand: {LAST_UPDATED}.</p>
+  </div>
+</PageLayout>

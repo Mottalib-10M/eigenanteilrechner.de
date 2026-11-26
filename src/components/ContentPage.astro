@@ -1,0 +1,45 @@
+---
+/**
+ * Rendu d'une page de `src/content/outils/`. À l'écran (§5, §9.3) : H1, chapeau, l'outil, la réponse citable ;
+ * le texte de fond va dans <Fond> (replié, indexé). FAQ, pages associées, sources et encart auteur : PageLayout.
+ */
+import PageLayout from '../layouts/PageLayout.astro';
+import MiniSim from './calc/MiniSim';
+import Clamp from './Clamp.astro';
+import { route, ROUTES, type Locale } from '../i18n/routes';
+import { label } from '../i18n/nav';
+import { t } from '../i18n/ui';
+import { pageById } from '../lib/guides';
+import { helpers, befundNr } from '../lib/helpers';
+import { P } from '../lib/engine/params';
+import { articleSchema, faqSchema, breadcrumbSchema, webPageSchema, webApplicationSchema } from '../lib/seo';
+import { AUTHOR_NAME } from '../data/site-config';
+import type { PageDef } from '../lib/guide-types';
+interface Props { page: PageDef; lang: Locale }
+const { page, lang } = Astro.props;
+const x = page[lang];
+const ui = t(lang);
+const path = route(page.id, lang);
+const H = helpers(lang);
+const resume = befundNr(x.resume(H), lang);
+const faqs = x.faqs(H).map((f) => ({ q: befundNr(f.q, lang), a: befundNr(f.a, lang) }));
+const jsonLd = [articleSchema({ title: x.h1, description: x.description, path, lang }), webPageSchema({ name: x.h1, description: x.description, path, lang }), breadcrumbSchema([{ name: ui.breadcrumbHome, path: route('home', lang) }, { name: x.nav, path }]), webApplicationSchema({ name: x.h1, description: x.description, path, lang })];
+if (faqs.length) jsonLd.push(faqSchema(faqs, lang));
+const related = page.related.filter((id) => ROUTES.some((r) => r.id === id)).map((id) => ({ href: route(id, lang), name: label(id, lang), description: befundNr(pageById(id)?.[lang].card ?? '', lang) }));
+const sources = page.sources.map((k) => ({ name: P.sources[k].label[lang], url: P.sources[k].url }));
+const de = lang === 'de';
+---
+<PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs} related={related} sources={sources} breadcrumbs={[{ label: x.nav }]}>
+  <article>
+    <header class="mb-4">
+      <h1 class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
+      <p class="mt-2 text-base text-navy-700 sm:text-lg">{x.intro}</p>
+    </header>
+    <div id="outil" data-outil class="mb-4 scroll-mt-24">
+      <MiniSim client:load kind={page.mini} lang={lang} idPrefix={page.id} />
+    </div>
+    <Clamp text={resume} lang={lang} id={`clamp-${page.id}`} sentences={2} class="mb-3 mt-6" />
+    <p class="mb-6 text-sm text-navy-700">{de ? 'Herausgegeben von' : 'Site published by'} <a href={route('about', lang)} class="underline hover:text-navy-900">{AUTHOR_NAME}</a>{de ? ', unabhängig, ohne Verbindung zu Krankenkasse, Praxis oder Versicherer.' : ', independent, with no link to any insurer, practice or insurance seller.'} · <a href={route('method', lang)} class="underline hover:text-navy-900">{label('method', lang)}</a></p>
+  </article>
+  <Fragment slot="fond"><Fragment set:html={befundNr(x.body(H), lang)} /></Fragment>
+</PageLayout>

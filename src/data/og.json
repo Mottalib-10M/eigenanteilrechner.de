@@ -1,0 +1,20 @@
+{
+ "accent": "#9E1B1B",
+ "symbol": "EA",
+ "variants": [
+  {
+   "file": "og-de.png",
+   "title": "Eigenanteil 2026\nwas die Kasse zahlt, was Ihnen bleibt",
+   "subtitle": "Zahnersatz · Implantat · Zahnspange · Augen lasern · Kinderwunsch",
+   "badge": "Festzuschüsse 2026 nach Befund, GOZ und GOÄ",
+   "brand": "Eigenanteilrechner"
+  },
+  {
+   "file": "og-en.png",
+   "title": "Your share 2026 in Germany\nwhat the insurer pays, what is left to you",
+   "subtitle": "Dentures · Implants · Braces · Laser eye surgery · Fertility",
+   "badge": "2026 fixed subsidies by finding, GOZ and GOÄ fees",
+   "brand": "Eigenanteilrechner"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Eigenanteilrechner",
+ "short_name": "Eigenanteilrechner",
+ "description": "Was zahlt die Krankenkasse, was bleibt Ihnen? Festzuschuss nach Befund, Bonusheft, Härtefall, GOZ und GOÄ, Kinderwunsch: Eigenanteil 2026 nachgerechnet, ohne Anmeldung.",
+ "start_url": "/de/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#9E1B1B",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

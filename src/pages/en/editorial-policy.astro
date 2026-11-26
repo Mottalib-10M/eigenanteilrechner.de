@@ -1,0 +1,26 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, LAST_UPDATED, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+const lang = 'en';
+---
+<PageLayout title={`Editorial policy – ${SITE_NAMES[lang]}`} description="Where the fixed subsidies, fees and income limits on this site come from, who stands behind them, how often they are checked and what happens when one turns out wrong." lang={lang} noindex={true} breadcrumbs={[{ label: 'Editorial policy' }]} showAuthor={false}>
+  <div class="prose prose-slate max-w-none">
+    <h1>Editorial policy and corrections</h1>
+    <p>A wrong subsidy makes a fair plan look expensive or an expensive one look harmless. Here is where our figures come from and what we do when one is wrong.</p>
+    <h2>Responsibility</h2><p>{AUTHOR_NAME} stands behind every amount and every rule summed up here. Report a figure that does not match its source to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+    <h2>Official sources only</h2>
+    <ul>
+      <li><strong>Rules</strong>: Social Code Books V and IV, the GOZ and GOÄ on gesetze-im-internet.de; reference values from Labour Ministry ordinances and drafts, drafts marked as such.</li>
+      <li><strong>Amounts</strong>: fixed subsidies of the National Association of Statutory Health Insurance Dentists; fertility grants as described by the Federal Family Ministry’s portal.</li>
+    </ul>
+    <p>Market prices (lab, laser, aligners, treatment cycle) have no official source: we do not estimate them; you type in the figure from your quote.</p>
+    <h2>No medical advice</h2><p>We rate no treatment and recommend no practice. The pages put figures on costs and subsidies, nothing more.</p>
+    <h2>Checks before publication</h2><p>Fixed subsidies, hardship limits, fees and grant shares are tests; an update that fails them is blocked.</p>
+    <h2>Updates</h2><p>Values are re-read at every turn of the year and whenever a source changes; the reading date is on every page.</p>
+    <h2>Handling errors</h2>
+    <ol><li>Check at source.</li><li>Fix the parameter file, add a test.</li><li>New date on the pages concerned.</li></ol>
+    <h2>Independence</h2><p>No business tie to any health insurer, practice, clinic or insurance company. Any such tie would be stated openly.</p>
+    <p>See also the <a href={route('method', lang)}>method</a>. Updated: {LAST_UPDATED}.</p>
+  </div>
+</PageLayout>

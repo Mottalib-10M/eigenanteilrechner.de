@@ -1,0 +1,9 @@
+# Sources primaires propres à eigenanteilrechner.de (en plus de la liste commune sources_officielles.py).
+# kzbv.de : Kassenzahnärztliche Bundesvereinigung, corporation de droit public (§ 77 SGB V) qui publie les montants des Festzuschüsse (§ 57 SGB V).
+kzbv.de
+# g-ba.de : Gemeinsamer Bundesausschuss, organe fédéral qui fixe les Befunde et la Regelversorgung (§ 56 SGB V) et les directives de procréation assistée (§ 27a SGB V).
+g-ba.de
+# informationsportal-kinderwunsch.de : portail du ministère fédéral de la Famille (BMBFSFJ) sur l'aide Bund-Länder à la procréation assistée.
+informationsportal-kinderwunsch.de
+# bmas.de : ministère fédéral du Travail, auteur des ordonnances sur les Rechengrößen (Bezugsgröße 2026, projet 2027).
+bmas.de
