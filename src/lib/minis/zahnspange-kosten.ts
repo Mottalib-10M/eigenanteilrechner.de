@@ -8,7 +8,7 @@ export default (l: L): MiniSpec => ({
   title: T(l, 'Zahnspange: zahlt die Kasse oder zahlen Sie?', 'Braces: does the insurer pay, or do you?'), cta: '', exemple: exemple(l),
   inputs: [
     { id: 'alter', label: T(l, 'Alter bei Beginn der Behandlung', 'Age when treatment starts'), def: EX.kindAlter < P.kfo.alter_grenze ? 0 : 1, options: [{ value: '0', label: T(l, `unter ${P.kfo.alter_grenze} Jahren`, `under ${P.kfo.alter_grenze}`) }, { value: '1', label: T(l, `${P.kfo.alter_grenze} Jahre oder älter`, `${P.kfo.alter_grenze} or older`) }] },
-    { ...faktorInput(l, EX.faktor), showIf: (v) => v.alter === 1 },
+    { ...faktorInput(l, EX.faktorZ), showIf: (v) => v.alter === 1 },
   ],
   run: (v) => {
     const fees: Array<[string, string]> = [[T(l, 'Geringer Umfang, je Kiefer', 'Minor extent, per jaw'), eur2(M.goz('6030', v.faktor), l)], [T(l, 'Mittlerer Umfang, je Kiefer', 'Medium extent, per jaw'), eur2(M.goz('6040', v.faktor), l)], [T(l, 'Hoher Umfang, je Kiefer', 'Major extent, per jaw'), eur2(M.goz('6050', v.faktor), l)]];

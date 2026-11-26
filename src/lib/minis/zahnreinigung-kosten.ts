@@ -6,7 +6,7 @@ export default (l: L): MiniSpec => ({
   title: T(l, 'Preis der professionellen Zahnreinigung', 'Price of a professional cleaning'), cta: '', exemple: exemple(l),
   inputs: [
     { id: 'zaehne', label: T(l, 'Zähne, Implantate und Brückenglieder', 'Teeth, implants and bridge units'), def: EX.zaehne, max: 32 },
-    faktorInput(l, EX.faktor),
+    faktorInput(l, EX.faktorZ),
     { id: 'mal', label: T(l, 'Reinigungen pro Jahr', 'Cleanings per year'), def: 2, max: 4 },
   ],
   run: (v) => {

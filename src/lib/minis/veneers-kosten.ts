@@ -6,7 +6,7 @@ export default (l: L): MiniSpec => ({
   title: T(l, 'Preis Ihrer Veneers', 'Price of your veneers'), cta: '', exemple: exemple(l),
   inputs: [
     { id: 'n', label: T(l, 'Anzahl Veneers', 'Number of veneers'), def: EX.veneers, max: 20 },
-    faktorInput(l, EX.faktor),
+    faktorInput(l, EX.faktorZ),
     { id: 'labor', label: T(l, 'Labor je Veneer laut Angebot', 'Lab cost per veneer from your quote'), def: EX.labor_veneer, unit: '€', max: 5000 },
   ],
   run: (v) => {

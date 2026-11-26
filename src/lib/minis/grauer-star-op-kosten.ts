@@ -9,7 +9,7 @@ export default (l: L): MiniSpec => ({
     { id: 'augen', label: T(l, 'Augen', 'Eyes'), def: 1, options: [{ value: '1', label: '1' }, { value: '2', label: '2' }] },
     { id: 'mehr', label: T(l, 'Aufpreis Sonderlinse je Auge', 'Premium lens surcharge per eye'), def: EX.mehrkosten_linse, unit: '€', max: 10000 },
     { id: 'tage', label: T(l, 'Nächte im Krankenhaus', 'Nights in hospital'), def: 0, max: 60, showIf: (v) => v.gkv === 1 },
-    { ...faktorInput(l, EX.faktor), showIf: (v) => v.gkv === 0 },
+    { ...faktorInput(l, EX.faktorZ), showIf: (v) => v.gkv === 0 },
   ],
   run: (v) => {
     const r = M.grauerStar({ gkv: v.gkv === 1, augen: v.augen, faktor: v.faktor, tage: v.tage, mehrkosten: v.mehr });

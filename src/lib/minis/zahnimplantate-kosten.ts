@@ -5,7 +5,7 @@ import { T, eur, eur2, num, P, EX, exemple, bonusInput, faktorInput, stufeLabel,
 export default (l: L): MiniSpec => ({
   title: T(l, 'Kosten eines Einzelzahn-Implantats', 'Cost of a single-tooth implant'), cta: '', exemple: exemple(l),
   inputs: [
-    faktorInput(l, EX.faktor),
+    faktorInput(l, EX.faktorZ),
     { id: 'labor', label: T(l, 'Labor und Material laut Angebot', 'Lab and material from your quote'), def: EX.labor_implantat, unit: '€', max: 20000, help: T(l, 'Implantatkörper, Aufbau, Krone aus dem Labor', 'Implant body, abutment, lab-made crown') },
     bonusInput(l),
   ],

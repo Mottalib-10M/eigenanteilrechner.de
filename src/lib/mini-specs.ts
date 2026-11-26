@@ -10,6 +10,7 @@ const mods = import.meta.glob<{ default: Factory }>(['./minis/*.ts', '!./minis/_
 export const MINIS: Record<string, Factory> = Object.fromEntries(
   Object.entries(mods).map(([f, m]) => [f.split('/').pop()!.replace(/\.ts$/, ''), m.default]),
 );
+export const KINDS = () => Object.keys(MINIS);
 export function getSpec(kind: string, lang: string): MiniSpec {
   const f = MINIS[kind];
   if (!f) throw new Error(`Mini-simulateur inconnu : ${kind} (créer src/lib/minis/${kind}.ts)`);

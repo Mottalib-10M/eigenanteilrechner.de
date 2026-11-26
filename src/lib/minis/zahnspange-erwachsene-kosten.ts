@@ -9,7 +9,7 @@ export default (l: L): MiniSpec => ({
     { id: 'umfang', label: T(l, 'Umfang laut Plan', 'Extent on your plan'), def: 1, options: [{ value: '0', label: T(l, 'gering', 'minor') }, { value: '1', label: T(l, 'mittel', 'medium') }, { value: '2', label: T(l, 'hoch', 'major') }] },
     { id: 'kiefer', label: T(l, 'Kiefer', 'Jaws'), def: 2, options: [{ value: '1', label: T(l, 'einer', 'one') }, { value: '2', label: T(l, 'beide', 'both') }] },
     { id: 'brackets', label: T(l, 'Brackets', 'Brackets'), def: EX.brackets, max: 32 },
-    faktorInput(l, EX.faktor),
+    faktorInput(l, EX.faktorZ),
     { id: 'chirurgie', label: T(l, 'Kieferchirurgie mit geplant?', 'Jaw surgery planned too?'), def: 0, options: yesNoOpts(l) },
   ],
   run: (v) => {

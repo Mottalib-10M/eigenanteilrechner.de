@@ -6,7 +6,7 @@ export default (l: L): MiniSpec => ({
   title: T(l, 'Wurzelbehandlung: Honorar nach GOZ', 'Root-canal treatment: fee under GOZ'), cta: '', exemple: exemple(l),
   inputs: [
     { id: 'k', label: T(l, 'Wurzelkanäle', 'Root canals'), def: EX.kanaele, options: ['1', '2', '3', '4'].map((x) => ({ value: x, label: x })) },
-    faktorInput(l, EX.faktor),
+    faktorInput(l, EX.faktorZ),
   ],
   run: (v) => {
     const a = M.goz('2390', v.faktor), b = M.goz('2410', v.faktor, v.k), c = M.goz('2440', v.faktor, v.k);

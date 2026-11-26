@@ -11,7 +11,7 @@ export default (l: L): MiniSpec => ({
     { id: 'jahr', label: T(l, 'Behandlungsjahr', 'Year of treatment'), def: 2026, options: [{ value: '2026', label: '2026' }, { value: '2027', label: T(l, '2027 (voraussichtlich)', '2027 (expected)') }] },
     { id: 'befund', label: T(l, 'Befund', 'Finding'), def: befundIdx('1.1'), options: befundOpts(l), avance: true },
     { ...bonusInput(l), avance: true },
-    { id: 'rechnung', label: T(l, 'Gesamtbetrag des Plans', 'Total of the plan'), def: EX.rechnung, unit: '€', max: 100000, avance: true },
+    { id: 'rechnung', label: T(l, 'Gesamtbetrag des Plans', 'Total of the plan'), def: EX.rechnung_krone, unit: '€', max: 100000, avance: true },
   ],
   run: (v) => {
     const b = M.BEFUNDE[v.befund] ?? M.BEFUNDE[0];

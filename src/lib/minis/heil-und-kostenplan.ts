@@ -5,7 +5,7 @@ import { T, eur, eur2, EX, exemple, bonusInput, befundOpts, befundIdx, type L } 
 export default (l: L): MiniSpec => ({
   title: T(l, 'Ihren Heil- und Kostenplan nachrechnen', 'Check your treatment and cost plan'), cta: '', exemple: exemple(l),
   inputs: [
-    { id: 'gesamt', label: T(l, 'Gesamtsumme des Plans', 'Grand total of the plan'), def: EX.rechnung, unit: '€', max: 100000 },
+    { id: 'gesamt', label: T(l, 'Gesamtsumme des Plans', 'Grand total of the plan'), def: EX.rechnung_krone, unit: '€', max: 100000 },
     { id: 'fzplan', label: T(l, 'Festzuschuss laut Plan', 'Subsidy shown on the plan'), def: M.festzuschuss('1.1', 2), decimals: 2, unit: '€', max: 50000 },
     { id: 'befund', label: T(l, 'Hauptbefund', 'Main finding'), def: befundIdx('1.1'), options: befundOpts(l) },
     { id: 'anzahl', label: T(l, 'Anzahl', 'Number'), def: 1, max: 32 },

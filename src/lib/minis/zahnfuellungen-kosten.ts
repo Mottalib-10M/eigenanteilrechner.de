@@ -7,7 +7,7 @@ export default (l: L): MiniSpec => ({
   title: T(l, 'Kompositfüllung privat', 'Composite filling, private fee'), cta: '', exemple: exemple(l),
   inputs: [
     { id: 'fl', label: T(l, 'Flächen der Füllung', 'Surfaces filled'), def: EX.flaechen - 1, options: [{ value: '0', label: '1' }, { value: '1', label: '2' }, { value: '2', label: '3' }, { value: '3', label: T(l, 'mehr als 3', 'more than 3') }] },
-    faktorInput(l, EX.faktor),
+    faktorInput(l, EX.faktorZ),
   ],
   run: (v) => {
     const nr = KOMP[v.fl] ?? '2080';
