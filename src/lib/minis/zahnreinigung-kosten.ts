@@ -1,9 +1,9 @@
 /** PZR : GOZ 1040 × dents × facteur. */
 import type { MiniSpec } from '../mini-types';
 import * as M from '../engine/index';
-import { T, eur, eur2, EX, exemple, faktorInput, QUELLE_GOZ, type L } from './_kit';
+import { T, eur, eur2, EX, exemple, faktorInput, QUELLE_GOZ, ENSUITE_GOZ, type L } from './_kit';
 export default (l: L): MiniSpec => ({
-  title: T(l, 'Preis der professionellen Zahnreinigung', 'Price of a professional cleaning'), cta: '', exemple: exemple(l),
+  title: T(l, 'Preis der professionellen Zahnreinigung', 'Price of a professional cleaning'), cta: '', exemple: exemple(l), ensuite: ENSUITE_GOZ(l),
   inputs: [
     { id: 'zaehne', label: T(l, 'Zähne, Implantate und Brückenglieder', 'Teeth, implants and bridge units'), def: EX.zaehne, max: 32 },
     faktorInput(l, EX.faktorZ),

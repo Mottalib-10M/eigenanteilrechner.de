@@ -1,9 +1,9 @@
 /** HKP : Gesamtbetrag et Festzuschuss du plan → Eigenanteil et écart avec le FZ attendu pour le Befund. */
 import type { MiniSpec } from '../mini-types';
 import * as M from '../engine/index';
-import { T, eur, eur2, EX, exemple, bonusInput, befundOpts, befundIdx, type L } from './_kit';
+import { T, eur, eur2, EX, exemple, bonusInput, befundOpts, befundIdx, ENSUITE_HKP, type L } from './_kit';
 export default (l: L): MiniSpec => ({
-  title: T(l, 'Ihren Heil- und Kostenplan nachrechnen', 'Check your treatment and cost plan'), cta: '', exemple: exemple(l),
+  title: T(l, 'Ihren Heil- und Kostenplan nachrechnen', 'Check your treatment and cost plan'), cta: '', exemple: exemple(l), ensuite: ENSUITE_HKP(l),
   inputs: [
     { id: 'gesamt', label: T(l, 'Gesamtsumme des Plans', 'Grand total of the plan'), def: EX.rechnung_krone, unit: '€', max: 100000 },
     { id: 'fzplan', label: T(l, 'Festzuschuss laut Plan', 'Subsidy shown on the plan'), def: M.festzuschuss('1.1', 2), decimals: 2, unit: '€', max: 50000 },

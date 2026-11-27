@@ -1,11 +1,11 @@
 /** Fabrique d'un mini « Befund(s) × bonus contre facture » pour les pages d'une prothèse précise. */
 import type { MiniSpec, MiniInput } from '../mini-types';
 import * as M from '../engine/index';
-import { T, eur, eur2, exemple, bonusInput, stufeLabel, QUELLE_FZ, type L } from './_kit';
+import { T, eur, eur2, exemple, bonusInput, stufeLabel, QUELLE_FZ, ENSUITE_HKP, GO_HAERTE, type L } from './_kit';
 export interface Teil { nr: string; anzahl: (v: Record<string, number>) => number }
 export function fzSpec(l: L, o: { title: string; extra: MiniInput[]; rechnung: number; teile: (v: Record<string, number>) => Teil[]; details: string }): MiniSpec {
   return {
-    title: o.title, cta: '', exemple: exemple(l),
+    title: o.title, cta: '', exemple: exemple(l), ensuite: ENSUITE_HKP(l),
     inputs: [...o.extra, bonusInput(l), { id: 'rechnung', label: T(l, 'Gesamtbetrag des Plans', 'Total of the plan'), def: o.rechnung, unit: '€', max: 100000 }],
     run: (v) => {
       const s = v.bonus as M.Stufe;
@@ -15,7 +15,8 @@ export function fzSpec(l: L, o: { title: string; extra: MiniInput[]; rechnung: n
       return {
         head: [T(l, 'Sie zahlen selbst', 'You pay yourself'), eur(M.eigenanteil(v.rechnung, fz), l)],
         rows: [...teile.map((t): [string, string] => [`${T(l, 'Befund', 'Finding')} ${t.nr}${t.anzahl(v) > 1 ? ` × ${t.anzahl(v)}` : ''}`, eur2(M.festzuschuss(t.nr, s, t.anzahl(v)), l)]),
-          [T(l, 'Festzuschuss gesamt', 'Total subsidy'), `${eur2(fz, l)} (${stufeLabel(s, l)})`], [T(l, 'Im Härtefall bliebe', 'Under the hardship rule you would pay'), eur(M.eigenanteil(v.rechnung, fz100), l)]],
+          [T(l, 'Kasse zahlt (Festzuschuss)', 'Insurer pays (subsidy)'), `${eur2(fz, l)} (${stufeLabel(s, l)})`], [T(l, 'Bei geringem Einkommen (Härtefall) blieben', 'On a low income (hardship rule) you would pay'), eur(M.eigenanteil(v.rechnung, fz100), l)]],
+        go: GO_HAERTE(l, M.haertefallGrenze(0)),
         details: o.details, sources: QUELLE_FZ(l),
       };
     },

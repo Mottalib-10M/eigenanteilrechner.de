@@ -1,9 +1,9 @@
 /** Veneers : GOZ 2220 + 2197 × nombre × facteur + Labor tapé ; GKV 0. */
 import type { MiniSpec } from '../mini-types';
 import * as M from '../engine/index';
-import { T, eur, eur2, EX, exemple, faktorInput, QUELLE_GOZ, type L } from './_kit';
+import { T, eur, eur2, EX, exemple, faktorInput, QUELLE_GOZ, ENSUITE_GOZ, type L } from './_kit';
 export default (l: L): MiniSpec => ({
-  title: T(l, 'Preis Ihrer Veneers', 'Price of your veneers'), cta: '', exemple: exemple(l),
+  title: T(l, 'Preis Ihrer Veneers', 'Price of your veneers'), cta: '', exemple: exemple(l), ensuite: ENSUITE_GOZ(l),
   inputs: [
     { id: 'n', label: T(l, 'Anzahl Veneers', 'Number of veneers'), def: EX.veneers, max: 20 },
     faktorInput(l, EX.faktorZ),

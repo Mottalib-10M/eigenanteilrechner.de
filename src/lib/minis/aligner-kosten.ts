@@ -1,8 +1,8 @@
 /** Aligner : devis tapé − part de la caisse indiquée sur le plan (enfant, Mehrleistung § 29 Abs. 5), par mois. */
 import type { MiniSpec } from '../mini-types';
-import { T, eur, EX, exemple, type L } from './_kit';
+import { T, eur, EX, exemple, KFO_MEHR, type L } from './_kit';
 export default (l: L): MiniSpec => ({
-  title: T(l, 'Aligner: was nach der Kasse bleibt', 'Aligners: what is left after the insurer'), cta: '', exemple: exemple(l),
+  title: T(l, 'Aligner: was nach der Kasse bleibt', 'Aligners: what is left after the insurer'), cta: '', exemple: exemple(l), ensuite: { texte: KFO_MEHR(l) },
   inputs: [
     { id: 'kosten', label: T(l, 'Preis laut Angebot', 'Price on your quote'), def: EX.kosten_aligner, unit: '€', max: 30000 },
     { id: 'kasse', label: T(l, 'Davon Kassenleistung laut Plan', 'Of which statutory amount on the plan'), def: 0, unit: '€', max: 30000, help: T(l, '0 bei Erwachsenen ohne schwere Kieferanomalie', '0 for adults without a severe jaw anomaly') },

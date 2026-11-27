@@ -1,9 +1,9 @@
 /** Regelversorgung : les 4 montants d'un Befund 2026. */
 import type { MiniSpec } from '../mini-types';
 import * as M from '../engine/index';
-import { T, eur2, exemple, befundOpts, befundIdx, QUELLE_FZ, type L } from './_kit';
+import { T, eur2, exemple, befundOpts, befundIdx, QUELLE_FZ, ENSUITE_HKP, type L } from './_kit';
 export default (l: L): MiniSpec => ({
-  title: T(l, 'Festzuschuss Ihres Befunds 2026', 'Subsidy for your finding in 2026'), cta: '', exemple: exemple(l), 
+  title: T(l, 'Festzuschuss Ihres Befunds 2026', 'Subsidy for your finding in 2026'), cta: '', exemple: exemple(l), ensuite: ENSUITE_HKP(l), 
   inputs: [{ id: 'befund', label: T(l, 'Befund', 'Finding'), def: befundIdx('1.1'), options: befundOpts(l) }],
   run: (v) => {
     const b = M.BEFUNDE[v.befund] ?? M.BEFUNDE[0];

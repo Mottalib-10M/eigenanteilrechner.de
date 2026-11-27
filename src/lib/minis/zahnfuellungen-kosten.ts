@@ -4,9 +4,9 @@ import * as M from '../engine/index';
 import { T, eur2, EX, exemple, faktorInput, QUELLE_GOZ, type L } from './_kit';
 const KOMP = ['2060', '2080', '2100', '2120'];
 export default (l: L): MiniSpec => ({
-  title: T(l, 'Kompositfüllung privat', 'Composite filling, private fee'), cta: '', exemple: exemple(l),
+  title: T(l, 'Kompositfüllung privat', 'Composite filling, private fee'), cta: '', exemple: exemple(l), ensuite: { texte: T(l, 'Wählen Sie eine aufwendigere Füllung als die Kassenfüllung, treffen Sie vor Beginn eine schriftliche Vereinbarung mit der Praxis; die Kasse rechnet die vergleichbare preisgünstigste Füllung ab, die Mehrkosten tragen Sie.', 'If you choose a more elaborate filling than the statutory one, a written agreement with the practice is made before treatment; the insurer pays for the comparable lowest-cost filling and you bear the extra cost.') },
   inputs: [
-    { id: 'fl', label: T(l, 'Flächen der Füllung', 'Surfaces filled'), def: EX.flaechen - 1, options: [{ value: '0', label: '1' }, { value: '1', label: '2' }, { value: '2', label: '3' }, { value: '3', label: T(l, 'mehr als 3', 'more than 3') }] },
+    { id: 'fl', liste: true, label: T(l, 'Flächen der Füllung', 'Surfaces filled'), def: EX.flaechen - 1, options: [{ value: '0', label: '1' }, { value: '1', label: '2' }, { value: '2', label: '3' }, { value: '3', label: T(l, 'mehr als 3', 'more than 3') }] },
     faktorInput(l, EX.faktorZ),
   ],
   run: (v) => {

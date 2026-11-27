@@ -3,7 +3,7 @@ import type { MiniSpec } from '../mini-types';
 import * as M from '../engine/index';
 import { T, eur, eur2, exemple, yesNoOpts, befundOpts, befundIdx, stufeLabel, type L } from './_kit';
 export default (l: L): MiniSpec => ({
-  title: T(l, 'Was Ihr Bonusheft wert ist', 'What your bonus booklet is worth'), cta: '', exemple: exemple(l),
+  title: T(l, 'Was Ihr Bonusheft wert ist', 'What your bonus booklet is worth'), cta: '', exemple: exemple(l), ensuite: { texte: T(l, 'Gehen Sie ab 18 in jedem Kalenderjahr zur zahnärztlichen Untersuchung (unter 18: in jedem Kalenderhalbjahr) und lassen Sie sie im Bonusheft eintragen; nach fünf Jahren ohne Lücke gilt der Bonus von 70 %, nach zehn Jahren 75 %.', 'From 18, have a dental check-up in every calendar year (under 18: every half-year) and have it entered in the bonus booklet; after five years without a gap the 70% bonus applies, after ten years 75%.') },
   inputs: [
     { id: 'jahre', label: T(l, 'Jahre mit Untersuchung', 'Years with a check-up'), def: 10, max: 60 },
     { id: 'luecke', label: T(l, 'Eine einzige Lücke in den letzten 10 Jahren?', 'One single gap in the last 10 years?'), def: 0, options: yesNoOpts(l) },

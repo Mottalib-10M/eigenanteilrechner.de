@@ -3,7 +3,7 @@ import { fzSpec } from './_fz';
 import { T, EX, type L } from './_kit';
 export default (l: L): MiniSpec => fzSpec(l, {
   title: T(l, 'Eigenanteil für eine Teleskopprothese', 'Your share for a telescope denture'), rechnung: EX.rechnung_tele,
-  extra: [{ id: 'rest', label: T(l, 'Eigene Zähne im Kiefer', 'Own teeth left in the jaw'), def: 0, options: [{ value: '0', label: T(l, '4 oder mehr', '4 or more') }, { value: '1', label: T(l, '1 bis 3, Oberkiefer', '1 to 3, upper') }, { value: '2', label: T(l, '1 bis 3, Unterkiefer', '1 to 3, lower') }] }, { id: 'anker', label: T(l, 'Ankerzähne (Teleskope)', 'Anchor teeth (telescopes)'), def: 2, max: 6 }, { id: 'verbl', label: T(l, 'Davon sichtbar verblendet', 'Of which with visible facing'), def: 0, max: 6 }],
+  extra: [{ id: 'rest', liste: true, label: T(l, 'Eigene Zähne im Kiefer', 'Own teeth left in the jaw'), def: 0, options: [{ value: '0', label: T(l, '4 oder mehr', '4 or more') }, { value: '1', label: T(l, '1 bis 3, Oberkiefer', '1 to 3, upper') }, { value: '2', label: T(l, '1 bis 3, Unterkiefer', '1 to 3, lower') }] }, { id: 'anker', label: T(l, 'Ankerzähne (Teleskope)', 'Anchor teeth (telescopes)'), def: 2, max: 6 }, { id: 'verbl', label: T(l, 'Davon sichtbar verblendet', 'Of which with visible facing'), def: 0, max: 6 }],
   teile: (v) => v.rest === 0
     ? [{ nr: '3.1', anzahl: () => 1 }, { nr: '3.2', anzahl: () => Math.min(2, v.anker) }, { nr: '4.7', anzahl: () => Math.min(v.verbl, v.anker) }]
     : [{ nr: v.rest === 1 ? '4.1' : '4.3', anzahl: () => 1 }, { nr: '4.6', anzahl: () => Math.min(3, v.anker) }, { nr: '4.7', anzahl: () => Math.min(v.verbl, v.anker) }],

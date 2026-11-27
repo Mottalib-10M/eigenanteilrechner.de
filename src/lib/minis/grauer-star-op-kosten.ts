@@ -3,10 +3,10 @@ import type { MiniSpec } from '../mini-types';
 import * as M from '../engine/index';
 import { T, eur, P, EX, exemple, faktorInput, type L } from './_kit';
 export default (l: L): MiniSpec => ({
-  title: T(l, 'Grauer Star: was Sie selbst zahlen', 'Cataract surgery: what you pay yourself'), cta: '', exemple: exemple(l),
+  title: T(l, 'Grauer Star: was Sie selbst zahlen', 'Cataract surgery: what you pay yourself'), cta: '', exemple: exemple(l, 'person'), sansEnsuite: "Kassenleistung ohne Antrag ; le déroulé de l'achat d'une Sonderlinse (accord avec la clinique) n'est dans aucune source lue",
   inputs: [
     { id: 'gkv', label: T(l, 'Versichert', 'Insured'), def: 1, options: [{ value: '1', label: T(l, 'gesetzlich', 'statutory') }, { value: '0', label: T(l, 'privat oder Selbstzahler', 'private or self-paying') }] },
-    { id: 'augen', label: T(l, 'Augen', 'Eyes'), def: 1, options: [{ value: '1', label: '1' }, { value: '2', label: '2' }] },
+    { id: 'augen', liste: true, label: T(l, 'Augen', 'Eyes'), def: 1, options: [{ value: '1', label: '1' }, { value: '2', label: '2' }] },
     { id: 'mehr', label: T(l, 'Aufpreis Sonderlinse je Auge', 'Premium lens surcharge per eye'), def: EX.mehrkosten_linse, unit: '€', max: 10000 },
     { id: 'tage', label: T(l, 'Nächte im Krankenhaus', 'Nights in hospital'), def: 0, max: 60, showIf: (v) => v.gkv === 1 },
     { ...faktorInput(l, EX.faktorZ), showIf: (v) => v.gkv === 0 },

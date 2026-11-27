@@ -3,10 +3,10 @@ import type { MiniSpec } from '../mini-types';
 import * as M from '../engine/index';
 import { T, eur, EX, exemple, num, type L } from './_kit';
 export default (l: L): MiniSpec => ({
-  title: T(l, 'Lohnt sich das Lasern gegenüber Brille und Linsen?', 'Does laser surgery pay off against glasses and lenses?'), cta: '', exemple: exemple(l),
+  title: T(l, 'Lohnt sich das Lasern gegenüber Brille und Linsen?', 'Does laser surgery pay off against glasses and lenses?'), cta: '', exemple: exemple(l, 'person'), sansEnsuite: "Augenlasern ist keine Kassenleistung (G-BA, MVV-RL Anlage II Nr. 13) : aucun antrag ni démarche officielle à indiquer, le prix est celui de l'offre",
   inputs: [
     { id: 'preis', label: T(l, 'Preis je Auge laut Angebot', 'Price per eye on your quote'), def: EX.preis_auge, unit: '€', max: 10000 },
-    { id: 'augen', label: T(l, 'Augen', 'Eyes'), def: 2, options: [{ value: '1', label: '1' }, { value: '2', label: '2' }] },
+    { id: 'augen', liste: true, label: T(l, 'Augen', 'Eyes'), def: 2, options: [{ value: '1', label: '1' }, { value: '2', label: '2' }] },
     { id: 'jahr', label: T(l, 'Brille, Linsen, Pflegemittel pro Jahr', 'Glasses, lenses and solution per year'), def: EX.jahres_brille, unit: '€', max: 5000 },
   ],
   run: (v) => {

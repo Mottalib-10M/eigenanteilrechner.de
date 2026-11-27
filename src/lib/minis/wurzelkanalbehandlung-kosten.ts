@@ -1,11 +1,11 @@
 /** Wurzelkanal : GOZ 2390 + 2410 × canaux + 2440 × canaux. */
 import type { MiniSpec } from '../mini-types';
 import * as M from '../engine/index';
-import { T, eur, eur2, EX, exemple, faktorInput, QUELLE_GOZ, type L } from './_kit';
+import { T, eur, eur2, EX, exemple, faktorInput, QUELLE_GOZ, ENSUITE_GOZ, type L } from './_kit';
 export default (l: L): MiniSpec => ({
-  title: T(l, 'Wurzelbehandlung: Honorar nach GOZ', 'Root-canal treatment: fee under GOZ'), cta: '', exemple: exemple(l),
+  title: T(l, 'Wurzelbehandlung: Honorar nach GOZ', 'Root-canal treatment: fee under GOZ'), cta: '', exemple: exemple(l), ensuite: ENSUITE_GOZ(l),
   inputs: [
-    { id: 'k', label: T(l, 'Wurzelkanäle', 'Root canals'), def: EX.kanaele, options: ['1', '2', '3', '4'].map((x) => ({ value: x, label: x })) },
+    { id: 'k', liste: true, label: T(l, 'Wurzelkanäle', 'Root canals'), def: EX.kanaele, options: ['1', '2', '3', '4'].map((x) => ({ value: x, label: x })) },
     faktorInput(l, EX.faktorZ),
   ],
   run: (v) => {

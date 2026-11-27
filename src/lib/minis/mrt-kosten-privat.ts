@@ -4,7 +4,7 @@ import * as M from '../engine/index';
 import { T, eur, eur2, EX, exemple, faktorInput, yesNoOpts, type L } from './_kit';
 const REG = (l: L) => [['5700', T(l, 'Kopf', 'Head')], ['5705', T(l, 'Wirbelsäule', 'Spine')], ['5715', T(l, 'Brustkorb', 'Chest')], ['5720', T(l, 'Bauch oder Becken', 'Abdomen or pelvis')], ['5721', T(l, 'Brust', 'Breast')], ['5729', T(l, 'Gelenk (Knie, Schulter…)', 'Joint (knee, shoulder…)')], ['5730', T(l, 'Arm oder Bein mit 2 Gelenken', 'Limb with 2 large joints')]];
 export default (l: L): MiniSpec => ({
-  title: T(l, 'MRT als Selbstzahler nach GOÄ', 'MRI as a self-payer under GOÄ'), cta: '', exemple: exemple(l),
+  title: T(l, 'MRT als Selbstzahler nach GOÄ', 'MRI as a self-payer under GOÄ'), cta: '', exemple: exemple(l, 'person'), ensuite: { texte: T(l, 'Fragen Sie vor dem Termin nach dem Steigerungssatz: für MRT-Leistungen gilt das 1,0- bis 2,5-fache, über dem 1,8-fachen nur bei Besonderheiten der Untersuchung, die die Rechnung nennt.', 'Ask for the multiplier before the appointment: MRI items are billed at 1.0 to 2.5 times, above 1.8 only for particular features of the examination, which the bill states.') },
   inputs: [
     { id: 'reg', label: T(l, 'Region', 'Body area'), def: 5, options: REG(l).map(([, x], i) => ({ value: String(i), label: x })) },
     faktorInput(l, EX.faktorO, 2.5),
