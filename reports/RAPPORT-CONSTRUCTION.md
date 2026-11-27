@@ -103,3 +103,22 @@ Ils demeurent (non bloquants). Constat plus large : la trame ne rend des boutons
 
 ### Défaut de factory vu à la reprise
 - `_trame/test-naif/captures.mjs` l. 126 : `el.selectOption(x)` avec une chaîne compare valeur et libellé ; sur une liste dont les libellés sont des nombres décalés des valeurs (« 1 » = valeur 0), le geste `choisir=…=1` choisit le mauvais élément sans erreur. Passer `{ value: x }` (ou une syntaxe `choisir=…=valeur:` / `libelle:`). Contourné ici par le geste.
+
+## Correctif D de la factory porté (2026-11-27), commit 2b1d0b3
+- Fusion trois voies (base banc-D 6bc88c2, trame `_trame/_template`) : 21 fichiers remplacés, 4 nouveaux (Exemple.astro, onglet-neuf.mjs, check-charte.py, check-reste-autre-site.py, test trame-2026-11-27), conflit unique `mini-specs.ts` résolu à la main (registre du site gardé + cache `DEJA`). `check:statique` complété (check-charte, check-reste-autre-site, relever-statique). `befundNr()` gardé.
+- 26 specs : `ensuite` (ou `sansEnsuite` motivé) tiré des textes lus : § 87 Abs. 1a SGB V (plan contrôlé par la caisse avant le début, ajouté à `reports/sources-brut/sgb5_87.html`), GOZ § 2 Abs. 2 et § 10 Abs. 2-3 (copies `goz_1987___2.html`, `___10.html`), § 28 Abs. 2, § 29 Abs. 3 et 7, § 27a Abs. 3, § 55 Abs. 1 et 4 SGB V, GOÄ § 5 Abs. 2-3, portail Kinderwunsch (« vor Beginn der Behandlung beantragt »). Citations de loi en `sources` (check-simulateurs §17.3), pas dans la ligne affichée.
+- `reponse` en gros : Härtefall, Sehhilfe, Zahnspange (Kasse ou moi).
+- Boutons sans valeur d'avance (accord de l'éditeur) : Härtefall « Bürgergeld… ? », FIV « Verheiratet? » (id `ehe`, voir défaut 1), Zahnspange « Alter bei Beginn ». Choix de nombres gardés en liste : drapeau de site `liste: true` (mini-types.ts, `enBoutons` dans mini-etat.ts).
+- Reproches du tour 01 : Vollprothese → ligne « Bei geringem Einkommen (Härtefall) », phrase (139 € pour 1 100 €, seuil 1.582 €) et lien Härtefall ; Härtefall : Befund, Bonusheft, montant `decisif` (plus de repli), rien d'affiché avant la question décisive, phrase sur les Mehrkosten (§ 55 Abs. 4) ; accueil : aide sous Befund, note « nur dieser eine Befund » et lien vers Krone / Brücke / Plan selon le Befund ; « Kasse zahlt (Festzuschuss) … (mit Bonus: 70 % der Regelversorgung) » ; lien Härtefall avec seuil sous Krone, Brücke, Prothese, Teleskop, Stift ; phrase d'exemple propre au sujet (FIV, enfant, yeux/MRT).
+- Aucun texte d'exemple chiffré sous les outils dans les pages : rien à envelopper dans `<Exemple>`.
+- Statique : exit 0 (vitest 151/151, tsc 0, check-charte 0, reste-autre-site 0) ; 10 avertissements check-simulateurs = listes de nombres gardées (choix de l'éditeur).
+
+### Défauts de factory (portage D)
+1. `_template/tests/trame-2026-11-26c.test.ts` l. 91 (`horsExemple`) : exige `def` = `params.exemple.valeurs` même pour un champ `choisir` (sans valeur d'avance, `def: 0`). Contourné en renommant le champ (`verheiratet` → `ehe`).
+2. `_template/src/lib/mini-etat.ts` `enBoutons` : tout choix ≤ 5 options devient boutons, sans moyen de garder une liste de nombres. Contourné par `liste: true` (site).
+3. check-seo §21 : la ligne « étape suivante » allonge le haut de page ; un texte long (GOZ) a fait passer le bloc de 120 mots hors des 30 premiers % (wurzelkanalbehandlung-kosten) ; texte raccourci.
+
+## Phase de test, tour 02 (2026-11-27, version 2b1d0b3) : VALIDÉ
+- Passage navigateur + captures sous le verrou (`reports/logs/passage-D.sh`) : exit 0 ; check-layout, url-propre, saisie 0 défaut ; 87 images, 0 erreur JS, 3 lots de testeur.
+- Notes : Sabine 7/7/8 · Jonas 8/8/8 · Helga 7/7/8 ; moyennes 7,3 / 7,3 / 8,0 (tour 01 : 7,0 / 6,3 / 7,7). check-test-naif : 0 défaut.
+- Reproches restants : ordre du résultat (Befunde avant « Kasse zahlt ») et « % der Regelversorgung » mal lu ; « Nächster Schritt » sans dire qui envoie le plan ni le Härtefall à demander ; accueil à un seul Befund (lien en bas de carte). Détail : `reports/test-naif-2026-11-27-tour02/synthese.md`. Aucune correction après le tour.
