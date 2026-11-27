@@ -1,0 +1,23 @@
+01 / → /de/
+02 menu ☰ ouvert (rubriques dépliées)
+01 même page, replis ouverts (« 01-accueil-replis-… »)
+03 /de/zahnkrone-kosten/
+03 même page, replis ouverts (« 03-de-zahnkrone-kosten-replis-… »)
+04 /de/zahnersatz-haertefall/
+04 même page, replis ouverts (« 04-de-zahnersatz-haertefall-replis-… »)
+05 /de/kuenstliche-befruchtung-kosten/
+05 même page, replis ouverts (« 05-de-kuenstliche-befruchtung-kosten-replis-… »)
+06 /de/zahnspange-kosten/
+06 même page, replis ouverts (« 06-de-zahnspange-kosten-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+07 /de/zahnbruecke-kosten/ (gestes : choisir=#zahnbruecke-kosten-zahnbruecke-kosten-fehlend=2 · taper=#zahnbruecke-kosten-zahnbruecke-kosten-verbl=2 · choisir=#zahnbruecke-kosten-zahnbruecke-kosten-bonus=1 · taper=#zahnbruecke-kosten-zahnbruecke-kosten-rechnung=2150)
+07 même page, replis ouverts (« 07-de-zahnbruecke-kosten-2-2-1-2150-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+08 /de/zahnkrone-kosten/ (gestes : choisir=#zahnkrone-kosten-zahnkrone-kosten-verbl=1 · choisir=#zahnkrone-kosten-zahnkrone-kosten-bonus=0 · taper=#zahnkrone-kosten-zahnkrone-kosten-rechnung=750)
+08 même page, replis ouverts (« 08-de-zahnkrone-kosten-1-0-750-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+09 /de/zahnersatz-haertefall/ (gestes : taper=#zahnersatz-haertefall-zahnersatz-haertefall-einkommen=1450 · taper=#zahnersatz-haertefall-zahnersatz-haertefall-ang=0 · ouvrir=details[data-repli] · choisir=#zahnersatz-haertefall-zahnersatz-haertefall-befund=15 · choisir=#zahnersatz-haertefall-zahnersatz-haertefall-bonus=0 · taper=#zahnersatz-haertefall-zahnersatz-haertefall-rechnung=1100)
+09 même page, replis ouverts (« 09-de-zahnersatz-haertefall-1450-0-details--replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+10 /de/vollprothese-ohne-bonusheft/ (gestes : taper=#vollprothese-ohne-bonusheft-vollprothese-ohne-bonusheft-rechnung=1100)
+10 même page, replis ouverts (« 10-de-vollprothese-ohne-bonusheft-1100-replis-… »)

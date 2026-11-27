@@ -93,3 +93,13 @@ Ils demeurent (non bloquants). Constat plus large : la trame ne rend des boutons
 - `scripts/typo-nbsp.mjs` (DOT_DECIMAL) change aussi les numéros de Befund dans les balises `<meta name="description">` ; `befundNr()` ne protège que le corps de page.
 - `src/pages/*/impressum.astro` et `legal-notice.astro` livrés par `new-site.py` gardent le texte d'un autre site (serrurier) : aucun contrôle ne l'a vu (check-trame 0/71).
 - `PROMPT-TESTEURS`/brief : « les choix sont des `[data-boutons] button` » est faux pour un site dont les choix ont une valeur d'exemple (ce sont des `<select>`, geste `choisir=`).
+
+## Phase de test, tour 01 (repris le 2026-11-27 après coupure) : NON VALIDÉ
+- Version testée : 9c3f274 (correctif C porté, menu raccourci, libellé Befund 1.1). Statique vert sur ce code ; passage navigateur + captures sous le verrou sorti à 0 (check-layout, url-propre, premier-écran, nombres, contraste, saisie : 0 défaut ; 88 captures ; 0 erreur JS).
+- Refait à la reprise : le passage du 27/11 à 01 h était bien sorti à 0, mais le cas 1 (pont) montrait 1 dent manquante au lieu de 2 (1.319 € au lieu de 1.228 €). Cause : `choisir=…fehlend=1` ; Playwright `selectOption('1')` compare valeur ET libellé et a pris l'option de libellé « 1 » (valeur 0). Geste changé en `fehlend=2` (libellé « 2 », valeur 1) dans `reports/logs/passage.sh`, passage relancé (exit 0) ; les 4 cas montrent les résultats attendus de PLAN-TEST.
+- Notes (Clarté / Facilité / Utilité) : Sabine 7/7/8 · Jonas 8/7/8 · Helga 6/5/7 ; moyennes 7,0 / 6,3 / 7,7. check-test-naif : 2 défauts (Facilité 5 < 6, moyenne Facilité < 7).
+- Trois reproches principaux : (1) page Vollprothese : 524 € sans renvoi au Härtefall, alors que la page Härtefall donne 139 € pour le même cas ; (2) Härtefall : le soin et le montant cachés dans un repli « freiwillig, mit Beispielwerten vorbelegt » ; (3) calculateur de l'accueil à un seul Befund, faux sans avertissement pour un pont avec facettes ou une couronne de devant. Détail et décisions : `reports/test-naif-2026-11-26-tour01/synthese.md`.
+- Aucune correction faite après le tour (consigne de l'éditeur). L'écran des listes de choix n'a pas été changé.
+
+### Défaut de factory vu à la reprise
+- `_trame/test-naif/captures.mjs` l. 126 : `el.selectOption(x)` avec une chaîne compare valeur et libellé ; sur une liste dont les libellés sont des nombres décalés des valeurs (« 1 » = valeur 0), le geste `choisir=…=1` choisit le mauvais élément sans erreur. Passer `{ value: x }` (ou une syntaxe `choisir=…=valeur:` / `libelle:`). Contourné ici par le geste.
