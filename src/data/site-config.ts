@@ -33,7 +33,7 @@ export const CONSENT_MODE: 'opt-in' | 'notice' | 'none' = 'none';
  *  pages légales régénérées : `python3 scripts/gen-legal-pages.py .`. Vide = pas de GA4. */
 export const GA4_ID = 'G-WXLMRB4PQ8';
 /** Projet Microsoft Clarity (compte amradif), chargé sans cookie. Vide = aucune mesure. */
-export const CLARITY_ID = '';
+export const CLARITY_ID = 'zkwxna4ua9';
 export const INDEXNOW_KEY = '3840aa464b12738bdd588528a6788f32';
 
 /* ------------------------------------------------------------------------- *
