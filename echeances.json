@@ -1,0 +1,7 @@
+[
+ {"page": "/de/regelversorgung-zahnersatz/", "chiffre": "Festzuschussbeträge ab 1.1.2027 (Euro je Befund) ; d'ici là, taux 2027 appliqués aux montants 2026", "source": "G-BA, Beschluss Festzuschuss-Richtlinie, https://www.g-ba.de/richtlinien/27/beschluesse/ ; KZBV Abrechnungshilfe 2027", "relireLe": "2026-12-20"},
+ {"page": "/de/", "chiffre": "Festzuschussbeträge ab 1.1.2027 (Euro je Befund)", "source": "G-BA, https://www.g-ba.de/richtlinien/27/beschluesse/ ; KZBV Abrechnungshilfe 2027", "relireLe": "2026-12-20"},
+ {"page": "/de/heil-und-kostenplan/", "chiffre": "Festzuschussbeträge ab 1.1.2027 (Euro je Befund)", "source": "G-BA, https://www.g-ba.de/richtlinien/27/beschluesse/ ; KZBV Abrechnungshilfe 2027", "relireLe": "2026-12-20"},
+ {"page": "/de/zahnersatz-haertefall/", "chiffre": "Bezugsgröße 2027 (Verkündung SVBezGrV 2027, Bundesrat d'accord le 20.11.2026)", "source": "Bundesgesetzblatt / gesetze-im-internet.de, SVBezGrV 2027 § 1 (page pas encore en ligne le 2026-12-10)", "relireLe": "2026-12-20"},
+ {"page": "/de/", "chiffre": "Valeur par défaut du choix « Heil- und Kostenplan genehmigt » (hkpInput, _kit.ts) : passer à « ab 1.1.2027 » ; Zuzahlung stationär 15 € devient la valeur courante", "source": "BGBl. 2026 I Nr. 228, art. 8 al. 2 (en vigueur le 1.1.2027)", "relireLe": "2027-01-01"}
+]

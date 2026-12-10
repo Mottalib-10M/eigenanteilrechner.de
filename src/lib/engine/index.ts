@@ -20,8 +20,13 @@ export function befund(nr: string): Befund {
   return b;
 }
 
-/** Festzuschuss d'un Befund, multiplié par le nombre d'unités (« je Zahn », « je Kiefer »…). Montants KZBV 2026. */
-export const festzuschuss = (nr: string, stufe: Stufe, anzahl = 1) => r2(befund(nr).eur[stufe] * anzahl);
+/** Taux à partir du 1.1.2027 (BGBl. 2026 I Nr. 228) : 50 · 60 · 65 · 100 %. */
+export const STUFEN_2027 = P.ab_2027.festzuschuss_stufen;
+/** Festzuschuss d'un Befund, multiplié par le nombre d'unités (« je Zahn », « je Kiefer »…). Montants KZBV 2026.
+ *  ab2027 : HKP bewilligt ab dem 1.1.2027 (§ 55 Abs. 6 n. F.) → nouveaux taux appliqués au montant 100 %.
+ *  shortcut: montants 100 % de 2026 tant que le G-BA n'a pas publié ceux de 2027 (echeances.json). */
+export const festzuschuss = (nr: string, stufe: Stufe, anzahl = 1, ab2027 = false) =>
+  r2((ab2027 ? r2(befund(nr).eur[3] * STUFEN_2027[stufe]) : befund(nr).eur[stufe]) * anzahl);
 
 /** Bonus d'après le Bonusheft (§ 55 Abs. 1 S. 3-7 SGB V).
  *  jahre : années civiles complètes de contrôle sans interruption ; luecke : une seule interruption sur 10 ans. */
@@ -44,7 +49,7 @@ export function haertefallGrenze(angehoerige: number, jahr: Jahr = '2026'): numb
   const satz = H.anteil + (n >= 1 ? H.erster_angehoeriger : 0) + Math.max(0, n - 1) * H.weitere_angehoerige;
   return r2(bzg * satz);
 }
-export const bezugsgroesseEntwurf = (jahr: Jahr) => P.haertefall.bezugsgroesse[jahr].status !== 'in_kraft';
+export const bezugsgroesseEntwurf = (jahr: Jahr) => P.haertefall.bezugsgroesse[jahr].status === 'entwurf';
 
 export interface HaertefallErgebnis { art: 'voll' | 'gleitend' | 'kein'; grenze: number; kasse: number; eigen: number; zusatz: number; fzBonus: number; fz100: number }
 /**
@@ -56,9 +61,10 @@ export interface HaertefallErgebnis { art: 'voll' | 'gleitend' | 'kein'; grenze:
  */
 export function haertefall(o: { einkommen: number; angehoerige: number; leistung: boolean; nr: string; anzahl: number; rechnung: number; stufe: Stufe; jahr?: Jahr }): HaertefallErgebnis {
   const grenze = haertefallGrenze(o.angehoerige, o.jahr ?? '2026');
-  const fz60 = festzuschuss(o.nr, 0, o.anzahl);
-  const fz100 = festzuschuss(o.nr, 3, o.anzahl);
-  const fzBonus = festzuschuss(o.nr, o.stufe, o.anzahl);
+  const neu = o.jahr === '2027'; // 2027 = HKP bewilligt ab dem 1.1.2027 : taux 50/60/65 %, Härtefall + 50 %
+  const fz60 = festzuschuss(o.nr, 0, o.anzahl, neu);
+  const fz100 = festzuschuss(o.nr, 3, o.anzahl, neu);
+  const fzBonus = festzuschuss(o.nr, o.stufe, o.anzahl, neu);
   const cap = (x: number) => r2(Math.min(x, fz100, o.rechnung));
   if (o.leistung || o.einkommen <= grenze) {
     const kasse = cap(fz100);
@@ -101,10 +107,10 @@ export function mrt(o: { nr: string; faktor: number; kontrast: boolean; analyse:
   return { region, serie, ana, ber, summe: r2(region + serie + ana + ber) };
 }
 
-/** Cataracte : GKV = 0 € d'honoraire, Zuzahlung 10 €/jour si hospitalisation (≥ 18 ans, 28 jours max par an) +
- *  surcoût d'une lentille premium choisie. Privé : GOÄ 1375 × facteur par œil. */
-export function grauerStar(o: { gkv: boolean; augen: number; faktor: number; tage: number; mehrkosten: number }) {
-  const zuz = Math.min(o.tage, P.zuzahlung.max_tage) * P.zuzahlung.stationaer_tag;
+/** Cataracte : GKV = 0 € d'honoraire, Zuzahlung 10 €/jour si hospitalisation (15 € à partir du 1.1.2027, § 61 n. F. ;
+ *  ≥ 18 ans, 28 jours max par an) + surcoût d'une lentille premium choisie. Privé : GOÄ 1375 × facteur par œil. */
+export function grauerStar(o: { gkv: boolean; augen: number; faktor: number; tage: number; mehrkosten: number; ab2027?: boolean }) {
+  const zuz = Math.min(o.tage, P.zuzahlung.max_tage) * (o.ab2027 ? P.ab_2027.zuzahlung_stationaer_tag : P.zuzahlung.stationaer_tag);
   if (o.gkv) return { honorar: 0, zuzahlung: zuz, mehrkosten: r2(o.mehrkosten * o.augen), summe: r2(zuz + o.mehrkosten * o.augen) };
   const h = r2(goae('1375', o.faktor) * o.augen);
   return { honorar: h, zuzahlung: 0, mehrkosten: r2(o.mehrkosten * o.augen), summe: r2(h + o.mehrkosten * o.augen) };

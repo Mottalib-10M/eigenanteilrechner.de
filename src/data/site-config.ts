@@ -10,7 +10,8 @@ export const CURRENCY = 'EUR';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026-11-26';
-export const LAST_UPDATED = '2026-11-26';
+/** Date du dernier changement du contenu, tirée de git par scripts/date-maj.mjs (MASTERFACTORY IV.8.2). */
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"de": "Herausgeber unabhängiger Rechner zum Eigenanteil beim Zahnarzt, beim Augenarzt und in der Kinderwunschbehandlung: Festzuschuss, Bonusheft, Härtefall, GOZ und GOÄ", "en": "Publisher of independent calculators for what you pay yourself at the dentist, the eye doctor and in fertility treatment in Germany: fixed subsidy, bonus booklet, hardship rule, GOZ and GOÄ fees"};
 export const AUTHOR_DESC: Record<string, string> = {"de": "Radif Partners liest für jeden Rechner die Quelle selbst: § 55 und § 27a SGB V, die Gebührenordnungen GOZ und GOÄ auf gesetze-im-internet.de, die Festzuschussbeträge 2026 der KZBV und die Bezugsgröße der Sozialversicherungs-Rechengrößenverordnung. Aus diesen Regeln rechnet der Browser Ihren Festzuschuss, Ihre Härtefall-Grenze und das Honorar nach Gebührenordnung. Wir geben keinen medizinischen Rat, vermitteln keine Praxis und verkaufen keine Versicherung.", "en": "Radif Partners reads the source behind every calculator itself: sections 55 and 27a of the German Social Code Book V, the GOZ and GOÄ fee scales on gesetze-im-internet.de, the 2026 fixed-subsidy amounts published by the KZBV and the reference value of the social-insurance ordinance. From those rules your browser works out your fixed subsidy, your hardship threshold and the fee under the official scale. We give no medical advice, refer you to no practice and sell no insurance."};

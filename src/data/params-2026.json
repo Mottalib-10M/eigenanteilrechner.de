@@ -1,5 +1,5 @@
 {
- "_lisezmoi": "Alle Werte, die die Rechner anwenden (RECETTE §4). Jede Zahl am 2026-11-26 auf der zitierten amtlichen Quelle gelesen. Festzuschüsse: KZBV, Abrechnungshilfe Festzuschüsse, gültig ab 01.01.2026 (Beträge nach § 57 SGB V und der Festzuschuss-Richtlinie des G-BA). Festzuschüsse 2027: am 2026-11-26 noch nicht veröffentlicht. Bezugsgröße 2027: Regierungsentwurf (Kabinett 7.10.2026), Zustimmung des Bundesrats ausstehend: nur als voraussichtlich gezeigt. Marktpreise ohne amtliche Quelle (Augenlasern, Aligner, Labor, IVF-Zyklus) stehen hier NICHT: der Leser tippt sein Angebot.",
+ "_lisezmoi": "Alle Werte, die die Rechner anwenden (RECETTE §4). Jede Zahl am 2026-11-26 auf der zitierten amtlichen Quelle gelesen. Festzuschüsse: KZBV, Abrechnungshilfe Festzuschüsse, gültig ab 01.01.2026 (Beträge nach § 57 SGB V und der Festzuschuss-Richtlinie des G-BA). Ab 1.1.2027 (Block ab_2027, am 2026-12-10 im BGBl. 2026 I Nr. 228 gelesen): Festzuschuss 50/60/65 %, Härtefall +50 %, Zuzahlung stationär 15 € je Tag; für vor dem 1.1.2027 bewilligte Festzuschüsse gelten weiter 60/70/75 % (§ 55 Abs. 6 neu). Euro-Beträge je Befund 2027 (G-BA): am 2026-12-10 noch nicht beschlossen, bis dahin 100-%-Beträge 2026 × neue Prozentsätze. Bezugsgröße 2027: Bundesrat hat am 20.11.2026 zugestimmt (Drucksache 576/26 Beschluss). Marktpreise ohne amtliche Quelle (Augenlasern, Aligner, Labor, IVF-Zyklus) stehen hier NICHT: der Leser tippt sein Angebot.",
  "year": 2026,
  "retrieved_at": "2026-11-26",
  "valid_from": "2026-01-01",
@@ -556,9 +556,10 @@
    },
    "2027": {
     "monat": 4130,
-    "status": "entwurf"
+    "status": "beschlossen"
    }
-  }
+  },
+  "_anteil": "anteil = 40 % der Bezugsgröße: Einkommensgrenze (§ 55 Abs. 2 Satz 2 Nr. 1, durch BGBl. 2026 I Nr. 228 nicht geändert). Der Härtefall-Zuschlag selbst steht in festzuschuss.stufen[3] und ab_2027."
  },
  "goz": {
   "punktwert": 0.0562421,
@@ -732,11 +733,12 @@
    }
   },
   "bmas2027": {
-   "url": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html",
+   "url": "https://dserver.bundestag.de/brd/2026/0576-26B.pdf",
    "label": {
-    "de": "BMAS – Sozialversicherungsrechengrößen-Verordnung 2027 (Kabinettbeschluss 7.10.2026)",
-    "en": "Federal Labour Ministry – social-insurance values ordinance 2027 (cabinet decision of 7 Oct 2026)"
-   }
+    "de": "Bundesrat, Drucksache 576/26 (Beschluss) vom 20.11.2026 – Zustimmung zur Sozialversicherungsrechengrößen-Verordnung 2027 (Bezugsgröße 4 130 Euro)",
+    "en": "Bundesrat, printed paper 576/26 (decision) of 20 Nov 2026 – approval of the social-insurance values ordinance 2027 (reference value €4,130)"
+   },
+   "retrieved": "2026-12-10"
   },
   "kzbv2026": {
    "url": "https://www.kzbv.de/wp-content/uploads/KZBV2026_Abrechnungshilfe_Festzuschuesse.pdf",
@@ -863,6 +865,14 @@
     "de": "G-BA – Festzuschuss-Richtlinie (Befunde und Regelversorgungen, gültig ab 01.01.2026)",
     "en": "Federal Joint Committee – fixed-subsidy guideline (findings and standard care, valid from 1 January 2026)"
    }
+  },
+  "bgbl2026_228": {
+   "url": "https://www.recht.bund.de/bgbl/1/2026/228/VO.html",
+   "label": {
+    "de": "BGBl. 2026 I Nr. 228 – GKV-Beitragssatzstabilisierungsgesetz (Festzuschüsse und Zuzahlung ab 1.1.2027)",
+    "en": "Federal Law Gazette 2026 I No. 228 – statutory health insurance contribution stabilisation act (subsidies and co-payment from 1 January 2027)"
+   },
+   "retrieved": "2026-12-10"
   }
  },
  "exemple": {
@@ -904,5 +914,19 @@
    "veneers": 2
   }
  },
- "_relecture": "Relecture du 2026-11-26 : KZBV 48/48 Befunde recomparés au PDF ; GOZ 28/28 et GOÄ 13/13 points recomparés aux annexes ; § 55, § 27a, § 28, § 29, § 33 SGB V, § 5 GOZ, § 5 GOÄ, SVBezGrV 2026 relus ; Bezugsgröße 2027 toujours au stade du Kabinettbeschluss (BMAS, « Abschluss der Verordnung: noch nicht veröffentlicht »)."
+ "_relecture": "Relecture du 2026-11-26 : KZBV 48/48 Befunde recomparés au PDF ; GOZ 28/28 et GOÄ 13/13 points recomparés aux annexes ; § 55, § 27a, § 28, § 29, § 33 SGB V, § 5 GOZ, § 5 GOÄ, SVBezGrV 2026 relus ; Bezugsgröße 2027 toujours au stade du Kabinettbeschluss (BMAS, « Abschluss der Verordnung: noch nicht veröffentlicht »). Relecture du 2026-12-10 : BGBl. 2026 I Nr. 228 lu (Festzuschüsse 50/60/65 %, Härtefall +50 %, Zuzahlung 15 € ab 1.1.2027 ; § 55 Abs. 6 : vor dem 1.1.2027 bewilligte Festzuschüsse nach altem Recht) ; Bundesrat-Drucksache 576/26 (Beschluss) du 20.11.2026 et 576/26 § 1 (49 560 € / 4 130 €) lus ; G-BA : aucune décision « Beträge zum 1. Januar 2027 » au 2026-12-10.",
+ "ab_2027": {
+  "_quelle": "GKV-Beitragssatzstabilisierungsgesetz vom 24.07.2026, BGBl. 2026 I Nr. 228 (ausgegeben 29.07.2026): Art. 1 Nr. 22 (§ 55 Abs. 1, Abs. 2 Satz 1, neuer Abs. 6) und Nr. 23 (§ 61 Satz 2), in Kraft am 1.1.2027 nach Art. 8 Abs. 2. Am 2026-12-10 im Volltext gelesen.",
+  "gilt_ab": "2027-01-01",
+  "festzuschuss_stufen": [
+   0.5,
+   0.6,
+   0.65,
+   1.0
+  ],
+  "_festzuschuss_stufen": "§ 55 Abs. 1 Satz 2, 3, 5 SGB V n. F.: 50 % ohne Bonus, 60 % nach 5 Jahren, 65 % nach 10 Jahren; Härtefall (Abs. 2 Satz 1 n. F.): weitere 50 % = 100 % der Regelversorgung. Gilt für Festzuschüsse, die ab dem 1.1.2027 bewilligt werden (§ 55 Abs. 6 n. F.).",
+  "haertefall_zusatz": 0.5,
+  "betraege_2027_veroeffentlicht": false,
+  "zuzahlung_stationaer_tag": 15
+ }
 }

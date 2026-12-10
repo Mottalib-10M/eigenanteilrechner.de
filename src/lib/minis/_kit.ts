@@ -23,13 +23,20 @@ export const yesNoOpts = (l: L) => [{ value: '0', label: l === 'en' ? 'No' : 'Ne
 /** Bonusheft : 3 choix en boutons. */
 export const bonusInput = (l: L) => ({ id: 'bonus', label: T(l, 'Bonusheft lückenlos geführt', 'Bonus booklet kept without a gap'), def: EX.bonus,
   options: [{ value: '0', label: T(l, 'Nein oder unter 5 Jahre', 'No, or under 5 years') }, { value: '1', label: T(l, '5 bis 9 Jahre', '5 to 9 years') }, { value: '2', label: T(l, '10 Jahre und mehr', '10 years or more') }] });
-export const stufeLabel = (s: number, l: L) => [T(l, 'ohne Bonus: 60 % der Regelversorgung', 'no bonus: 60% of standard care'), T(l, 'mit Bonus: 70 % der Regelversorgung', 'with bonus: 70% of standard care'), T(l, 'mit Bonus: 75 % der Regelversorgung', 'with bonus: 75% of standard care'), T(l, 'Härtefall: 100 % der Regelversorgung', 'hardship: 100% of standard care')][s];
+/** HKP bewilligt vor / ab dem 1.1.2027 (§ 55 Abs. 6 SGB V n. F., BGBl. 2026 I Nr. 228) : 0 = anciens taux, 1 = nouveaux.
+ *  shortcut: défaut « vor » tant qu'on est en 2026 ; à passer à 1 le 1.1.2027 (echeances.json). */
+export const hkpInput = (l: L) => ({ id: 'hkp', label: T(l, 'Heil- und Kostenplan von der Kasse genehmigt', 'Treatment plan approved by the insurer'), def: 0, decisif: true,
+  options: [{ value: '0', label: T(l, 'bis 31.12.2026', 'by 31 Dec 2026') }, { value: '1', label: T(l, 'ab 1.1.2027', 'from 1 Jan 2027') }] });
+export const stufeLabel = (s: number, l: L, ab2027 = false) => {
+  const p = pct((ab2027 ? P.ab_2027.festzuschuss_stufen : P.festzuschuss.stufen)[s], l);
+  return [T(l, `ohne Bonus: ${p} der Regelversorgung`, `no bonus: ${p} of standard care`), T(l, `mit Bonus: ${p} der Regelversorgung`, `with bonus: ${p} of standard care`), T(l, `mit Bonus: ${p} der Regelversorgung`, `with bonus: ${p} of standard care`), T(l, `Härtefall: ${p} der Regelversorgung`, `hardship: ${p} of standard care`)][s];
+};
 /** Liste de Befunde (valeur = rang dans la table KZBV 2026). */
 export const befundIdx = (nr: string) => BEFUNDE.findIndex((b) => b.nr === nr);
 export const befundOpts = (l: L, nrs?: string[]) => BEFUNDE.map((b, i) => ({ b, i })).filter(({ b }) => !nrs || nrs.includes(b.nr)).map(({ b, i }) => ({ value: String(i), label: `${b.nr} · ${b[l]}` }));
 export const faktorInput = (l: L, def: number, max = 3.5) => ({ id: 'faktor', label: T(l, 'Steigerungsfaktor', 'Fee multiplier'), def, max, decimals: 1, unit: '×',
   help: T(l, `Steht auf Rechnung oder Kostenvoranschlag hinter jeder Nummer: von 1,0 bis ${String(max).replace('.', ',')}, üblich ${String(def).replace('.', ',')}`, `Shown on the bill or quote after each item: from 1.0 to ${max}, usually ${def}`) });
-export const QUELLE_FZ = (l: L) => T(l, 'Festzuschüsse: KZBV, Abrechnungshilfe gültig ab 01.01.2026; Prozentsätze: § 55 Abs. 1 SGB V; Prüfung des Plans vor Beginn: § 87 Abs. 1a SGB V.', 'Fixed subsidies: KZBV table valid from 1 January 2026; percentages: s. 55(1) SGB V; plan checked before treatment: s. 87(1a) SGB V.');
+export const QUELLE_FZ = (l: L) => T(l, 'Festzuschüsse: KZBV ab 01.01.2026; § 55 Abs. 1 SGB V; Pläne ab 1.1.2027 genehmigt: 50/60/65 % (BGBl. 2026 I Nr. 228) der Beträge 2026, bis die Beträge 2027 beschlossen sind; § 87 Abs. 1a SGB V.', 'Fixed subsidies: KZBV from 1 Jan 2026; s. 55(1) SGB V; plans approved from 1 Jan 2027: 50/60/65% (Federal Law Gazette 2026 I No. 228) of the 2026 amounts until the 2027 amounts are set; s. 87(1a) SGB V.');
 export const QUELLE_GOZ = (l: L) => T(l, 'GOZ § 5 Abs. 1 und 2 (Punktwert 5,62421 Cent, 1,0- bis 3,5-fach, über 2,3 nur mit Begründung), GOZ Anlage 1; Rechnung und Begründung: GOZ § 10 Abs. 2 und 3; Vereinbarung: GOZ § 2 Abs. 2.', 'GOZ s. 5(1)-(2) (point value 5.62421 cents, 1.0 to 3.5 times, above 2.3 only with written reasons), GOZ Annex 1; bill and reasons: GOZ s. 10(2)-(3); agreement: GOZ s. 2(2).');
 /** Étapes suivantes (trame 2026-11-27), chacune tirée d'un texte officiel lu (reports/sources-brut). */
 export const pfad = (l: L, de: string, en: string) => (l === 'en' ? `/en/${en}/` : `/de/${de}/`);

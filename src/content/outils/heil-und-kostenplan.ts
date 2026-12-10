@@ -1,7 +1,7 @@
 import { defineGuide } from '../../lib/guide-types';
 export default defineGuide({
   id: 'heil-und-kostenplan', group: 'regeln', order: 43, mini: 'heil-und-kostenplan',
-  related: ['regelversorgung-zahnersatz', 'bonusheft', 'zahnersatz-haertefall'], sources: ['sgb5_87', 'sgb5_55', 'kzbv2026'],
+  related: ['regelversorgung-zahnersatz', 'bonusheft', 'zahnersatz-haertefall'], sources: ['sgb5_87', 'sgb5_55', 'kzbv2026', 'bgbl2026_228'],
   de: {
     slug: 'heil-und-kostenplan', nav: 'Heil- und Kostenplan', card: 'Gesamtsumme und Festzuschuss Ihres Plans gegen den erwarteten Betrag prüfen.',
     title: 'Heil- und Kostenplan prüfen 2026: Festzuschuss nachrechnen',
@@ -17,7 +17,7 @@ export default defineGuide({
     body: (h) => `<h2>Heil- und Kostenplan prüfen: Was im Plan steht</h2>
 <ul><li>Befund je Zahn oder Kiefer, mit Nummer aus der Festzuschuss-Richtlinie.</li><li>Regelversorgung und geplante Versorgung, mit Kosten für Honorar, Labor und Material.</li><li>Herstellungsort des Zahnersatzes.</li><li>Der Festzuschuss, den die Kasse einträgt.</li></ul>
 <h2>Drei Zahlen prüfen</h2>
-<p>Erstens: stimmt der Bonus? Fünf Jahre bringen ${h.pct(h.P.festzuschuss.stufen[1])}, zehn ${h.pct(h.P.festzuschuss.stufen[2])}. Zweitens: sind alle Befunde aufgeführt, auch Verblendungen? Drittens: wie hoch sind die Laborkosten? Sie sind frei kalkuliert und lohnen den Vergleich mit einem zweiten Plan.</p>
+<p>Erstens: stimmt der Bonus? Fünf Jahre bringen ${h.pct(h.P.festzuschuss.stufen[1])}, zehn ${h.pct(h.P.festzuschuss.stufen[2])}; genehmigt die Kasse den Plan ab dem 1. Januar 2027, sind es ${h.pct(h.P.ab_2027.festzuschuss_stufen[1])} und ${h.pct(h.P.ab_2027.festzuschuss_stufen[2])}, ohne Bonus ${h.pct(h.P.ab_2027.festzuschuss_stufen[0])} (BGBl. 2026 I Nr. 228). Für einen bis 31.12.2026 genehmigten Plan bleiben die alten Sätze. Zweitens: sind alle Befunde aufgeführt, auch Verblendungen? Drittens: wie hoch sind die Laborkosten? Sie sind frei kalkuliert und lohnen den Vergleich mit einem zweiten Plan.</p>
 <h2>Nach der Behandlung</h2>
 <p>Die Praxis rechnet den bewilligten Festzuschuss mit der Kassenzahnärztlichen Vereinigung ab und stellt Ihnen den Rest in Rechnung, mit einer Kopie der Laborrechnung. Weicht die Rechnung vom Plan ab, fragen Sie nach dem Grund.</p>`,
   },
@@ -36,7 +36,7 @@ export default defineGuide({
     body: (h) => `<h2>Treatment and cost plan Germany: what the plan contains</h2>
 <ul><li>The finding per tooth or jaw, numbered under the fixed-subsidy guideline.</li><li>Standard care and the planned treatment, with fee, lab and material costs.</li><li>Where the denture will be made.</li><li>The subsidy the insurer enters.</li></ul>
 <h2>Three figures to check</h2>
-<p>First: is the bonus right? Five years give ${h.pct(h.P.festzuschuss.stufen[1])}, ten give ${h.pct(h.P.festzuschuss.stufen[2])}. Second: are all findings listed, including facings? Third: how high are the lab costs? They are priced freely and worth comparing with a second plan.</p>
+<p>First: is the bonus right? Five years give ${h.pct(h.P.festzuschuss.stufen[1])}, ten give ${h.pct(h.P.festzuschuss.stufen[2])}; if the insurer approves the plan from 1 January 2027, it is ${h.pct(h.P.ab_2027.festzuschuss_stufen[1])} and ${h.pct(h.P.ab_2027.festzuschuss_stufen[2])}, with no bonus ${h.pct(h.P.ab_2027.festzuschuss_stufen[0])} (Federal Law Gazette 2026 I No. 228). A plan approved by 31 Dec 2026 keeps the old rates. Second: are all findings listed, including facings? Third: how high are the lab costs? They are priced freely and worth comparing with a second plan.</p>
 <h2>After treatment</h2>
 <p>The practice bills the approved subsidy to the regional dentists’ association and charges you the rest, with a copy of the lab invoice. If the bill differs from the plan, ask why.</p>`,
   },

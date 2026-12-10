@@ -19,6 +19,19 @@ describe('Festzuschüsse 2026 (KZBV)', () => {
   });
 });
 
+describe('Festzuschüsse ab 1.1.2027 (BGBl. 2026 I Nr. 228)', () => {
+  it('Krone 1.1, HKP ab 1.1.2027 : 50 / 60 / 65 / 100 % de 398,39 €', () => {
+    expect([0, 1, 2, 3].map((s) => M.festzuschuss('1.1', s as M.Stufe, 1, true))).toEqual([199.2, 239.03, 258.95, 398.39]);
+  });
+  it('vor dem 1.1.2027 bewilligt : anciens taux inchangés', () => {
+    expect(M.festzuschuss('1.1', 0, 1, false)).toBe(239.03);
+  });
+  it('Zuzahlung stationär : 10 € puis 15 € par jour, 28 jours au plus', () => {
+    expect(M.grauerStar({ gkv: true, augen: 1, faktor: 2.3, tage: 30, mehrkosten: 0 }).zuzahlung).toBe(280);
+    expect(M.grauerStar({ gkv: true, augen: 1, faktor: 2.3, tage: 30, mehrkosten: 0, ab2027: true }).zuzahlung).toBe(420);
+  });
+});
+
 describe('Bonusheft (§ 55 Abs. 1)', () => {
   it('0-4 ans 60 %, 5-9 ans 70 %, 10 ans 75 %, 10 ans avec une interruption : 70 % sûr, 75 % possible', () => {
     expect(M.bonusStufe(4).stufe).toBe(0);
@@ -35,10 +48,16 @@ describe('Härtefall (§ 55 Abs. 2-3, SVBezGrV 2026)', () => {
     expect(M.haertefallGrenze(1)).toBe(2175.25);
     expect(M.haertefallGrenze(2)).toBe(2570.75);
   });
-  it('limites 2027 (projet) : 1 652 € ; 2 271,50 €', () => {
+  it('limites 2027 (Bundesrat 20.11.2026) : 1 652 € ; 2 271,50 €', () => {
     expect(M.haertefallGrenze(0, '2027')).toBe(1652);
     expect(M.haertefallGrenze(1, '2027')).toBe(2271.5);
-    expect(M.bezugsgroesseEntwurf('2027')).toBe(true);
+    expect(M.bezugsgroesseEntwurf('2027')).toBe(false);
+  });
+  it('HKP bewilligt ab 1.1.2027 : Härtefall = 50 % + 50 %, gleitend sur la base de 50 %', () => {
+    const r = M.haertefall({ einkommen: 1500, angehoerige: 0, leistung: false, nr: '1.1', anzahl: 1, rechnung: 900, stufe: 0, jahr: '2027' });
+    expect(r.art).toBe('voll'); expect(r.kasse).toBe(398.39);
+    const g = M.haertefall({ einkommen: 1700, angehoerige: 0, leistung: false, nr: '1.1', anzahl: 1, rechnung: 900, stufe: 0, jahr: '2027' });
+    expect(g.zusatz).toBe(Math.round((199.2 - 3 * (1700 - 1652)) * 100) / 100);
   });
   it('sous la limite : 100 % de la Regelversorgung, au plus la facture', () => {
     const r = M.haertefall({ einkommen: 1500, angehoerige: 0, leistung: false, nr: '1.1', anzahl: 1, rechnung: 900, stufe: 0 });

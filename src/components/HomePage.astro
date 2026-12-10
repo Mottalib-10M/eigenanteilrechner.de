@@ -18,7 +18,7 @@ const x = HOME[lang];
 const H = helpers(lang);
 const path = route('home', lang);
 const faqs = x.faqs(H).map((f) => ({ q: befundNr(f.q, lang), a: befundNr(f.a, lang) }));
-const keys: SourceKey[] = ['sgb5_55', 'kzbv2026', 'svbezgrv2026', 'bmas2027', 'sgb4_18', 'sgb5_87', 'goz5', 'gozanl', 'goae5', 'sgb5_27a', 'sgb5_29'];
+const keys: SourceKey[] = ['sgb5_55', 'kzbv2026', 'svbezgrv2026', 'bmas2027', 'bgbl2026_228', 'sgb4_18', 'sgb5_87', 'goz5', 'gozanl', 'goae5', 'sgb5_27a', 'sgb5_29'];
 const sources = keys.map((k) => ({ name: P.sources[k].label[lang], url: P.sources[k].url }));
 const jsonLd = [websiteSchema(lang), organizationSchema(lang), webPageSchema({ name: x.h1, description: x.description, path, lang }), webApplicationSchema({ name: x.h1, description: x.description, path, lang }), faqSchema(faqs, lang)];
 const de = lang === 'de';
