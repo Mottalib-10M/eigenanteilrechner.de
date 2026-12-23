@@ -24,6 +24,9 @@ export interface MiniInput { id: string; label: string; def: number; unit?: stri
    *  `def` (celle du build) est remplacée après le premier rendu par la partie voulue de « aujourd'hui moins `joursAvant` »
    *  (année, mois, jour, ou `aaaammjj` en un seul nombre). Reste une valeur d'exemple (pas une saisie). */
   dateExemple?: { joursAvant: number; partie: 'a' | 'm' | 'j' | 'aaaammjj' };
+  /** 2026-12-23 — bascule datée (règle qui change le 1.1.2027) : à partir de `date` (AAAA-MM-JJ, heure du lecteur), la valeur
+   *  d'exemple devient `def`, après le premier rendu comme `dateExemple`. Reste une valeur d'exemple (pas une saisie). */
+  defDepuis?: { date: string; def: number };
   /** 2026-11-27 (défauts 19, 27, 47) — séparateur de milliers ; par défaut absent pour une année (entier 1900-2100 sans
    *  unité, `groupeDe`), présent sinon. */
   groupe?: boolean;

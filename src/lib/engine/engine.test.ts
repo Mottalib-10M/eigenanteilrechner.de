@@ -20,8 +20,23 @@ describe('Festzuschüsse 2026 (KZBV)', () => {
 });
 
 describe('Festzuschüsse ab 1.1.2027 (BGBl. 2026 I Nr. 228)', () => {
-  it('Krone 1.1, HKP ab 1.1.2027 : 50 / 60 / 65 / 100 % de 398,39 €', () => {
-    expect([0, 1, 2, 3].map((s) => M.festzuschuss('1.1', s as M.Stufe, 1, true))).toEqual([199.2, 239.03, 258.95, 398.39]);
+  it('Krone 1.1, HKP ab 1.1.2027 : 206,02 / 247,22 / 267,82 / 412,03 € (G-BA, Beschluss du 17.12.2026, partie B)', () => {
+    expect([0, 1, 2, 3].map((s) => M.festzuschuss('1.1', s as M.Stufe, 1, true))).toEqual([206.02, 247.22, 267.82, 412.03]);
+  });
+  it('autres lignes lues dans la décision : 1.2, 3.2, 4.2, 6.8.1, 7.5', () => {
+    expect(M.festzuschuss('1.2', 3, 1, true)).toBe(472.92); expect(M.festzuschuss('3.2', 0, 1, true)).toBe(345.38);
+    expect(M.festzuschuss('4.2', 2, 1, true)).toBe(645.79); expect(M.festzuschuss('6.8.1', 3, 1, true)).toBe(82.84);
+    expect(M.festzuschuss('7.5', 1, 2, true)).toBe(1221.12);
+  });
+  it('48 Befunde ont leurs 4 montants 2027 : croissants, 50/60/65 % du 100 % au cent près, 100 % au-dessus de 2026', () => {
+    for (const b of M.BEFUNDE) {
+      const e = P.ab_2027.betraege[b.nr as keyof typeof P.ab_2027.betraege];
+      expect(e, b.nr).toHaveLength(4);
+      expect(e[0]).toBeLessThan(e[1]); expect(e[1]).toBeLessThan(e[2]); expect(e[2]).toBeLessThan(e[3]);
+      [0.5, 0.6, 0.65].forEach((t, s) => expect(Math.abs(e[3] * t - e[s]), b.nr).toBeLessThanOrEqual(0.011));
+      expect(e[3]).toBeGreaterThan(b.eur[3]); expect(e[3]).toBeLessThan(b.eur[3] * 1.05);
+    }
+    expect(Object.keys(P.ab_2027.betraege)).toHaveLength(M.BEFUNDE.length);
   });
   it('vor dem 1.1.2027 bewilligt : anciens taux inchangés', () => {
     expect(M.festzuschuss('1.1', 0, 1, false)).toBe(239.03);
@@ -55,9 +70,9 @@ describe('Härtefall (§ 55 Abs. 2-3, SVBezGrV 2026)', () => {
   });
   it('HKP bewilligt ab 1.1.2027 : Härtefall = 50 % + 50 %, gleitend sur la base de 50 %', () => {
     const r = M.haertefall({ einkommen: 1500, angehoerige: 0, leistung: false, nr: '1.1', anzahl: 1, rechnung: 900, stufe: 0, jahr: '2027' });
-    expect(r.art).toBe('voll'); expect(r.kasse).toBe(398.39);
+    expect(r.art).toBe('voll'); expect(r.kasse).toBe(412.03); // montant 2027 du G-BA (17.12.2026)
     const g = M.haertefall({ einkommen: 1700, angehoerige: 0, leistung: false, nr: '1.1', anzahl: 1, rechnung: 900, stufe: 0, jahr: '2027' });
-    expect(g.zusatz).toBe(Math.round((199.2 - 3 * (1700 - 1652)) * 100) / 100);
+    expect(g.zusatz).toBe(Math.round((206.02 - 3 * (1700 - 1652)) * 100) / 100);
   });
   it('sous la limite : 100 % de la Regelversorgung, au plus la facture', () => {
     const r = M.haertefall({ einkommen: 1500, angehoerige: 0, leistung: false, nr: '1.1', anzahl: 1, rechnung: 900, stufe: 0 });

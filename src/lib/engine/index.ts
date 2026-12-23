@@ -22,11 +22,12 @@ export function befund(nr: string): Befund {
 
 /** Taux à partir du 1.1.2027 (BGBl. 2026 I Nr. 228) : 50 · 60 · 65 · 100 %. */
 export const STUFEN_2027 = P.ab_2027.festzuschuss_stufen;
+/** Montants au 1.1.2027 par Befund (50 · 60 · 65 · 100 %) : G-BA, Beschluss du 17.12.2026, partie B, lus un à un. */
+const EUR_2027: Record<string, number[]> = P.ab_2027.betraege;
 /** Festzuschuss d'un Befund, multiplié par le nombre d'unités (« je Zahn », « je Kiefer »…). Montants KZBV 2026.
- *  ab2027 : HKP bewilligt ab dem 1.1.2027 (§ 55 Abs. 6 n. F.) → nouveaux taux appliqués au montant 100 %.
- *  shortcut: montants 100 % de 2026 tant que le G-BA n'a pas publié ceux de 2027 (echeances.json). */
+ *  ab2027 : HKP bewilligt ab dem 1.1.2027 (§ 55 Abs. 6 n. F.) → montants 2027 du G-BA (jamais recalculés). */
 export const festzuschuss = (nr: string, stufe: Stufe, anzahl = 1, ab2027 = false) =>
-  r2((ab2027 ? r2(befund(nr).eur[3] * STUFEN_2027[stufe]) : befund(nr).eur[stufe]) * anzahl);
+  r2((ab2027 ? (EUR_2027[befund(nr).nr] ?? []) : befund(nr).eur)[stufe] * anzahl);
 
 /** Bonus d'après le Bonusheft (§ 55 Abs. 1 S. 3-7 SGB V).
  *  jahre : années civiles complètes de contrôle sans interruption ; luecke : une seule interruption sur 10 ans. */

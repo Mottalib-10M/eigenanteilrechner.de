@@ -1,7 +1,7 @@
 import { defineGuide } from '../../lib/guide-types';
 export default defineGuide({
   id: 'regelversorgung-zahnersatz', group: 'regeln', order: 42, mini: 'regelversorgung-zahnersatz',
-  related: ['heil-und-kostenplan', 'bonusheft', 'zahnersatz-haertefall'], sources: ['sgb5_55', 'sgb5_56', 'kzbv2026', 'kzbvseite', 'bgbl2026_228'],
+  related: ['heil-und-kostenplan', 'bonusheft', 'zahnersatz-haertefall'], sources: ['sgb5_55', 'sgb5_56', 'kzbv2026', 'kzbvseite', 'bgbl2026_228', 'gba2027'],
   de: {
     slug: 'regelversorgung-zahnersatz', nav: 'Regelversorgung', card: 'Die vier Beträge jedes Befunds 2026: 60, 70, 75 und 100 %.',
     title: 'Regelversorgung Zahnersatz 2026: alle Beträge je Befund',
@@ -12,14 +12,17 @@ export default defineGuide({
     faqs: (h) => [
       { q: 'Was ist der Unterschied zwischen Regelversorgung und Festzuschuss?', a: 'Die Regelversorgung ist die Standardlösung für einen Befund mit festgelegten Kosten; der Festzuschuss ist der Anteil davon, den die Kasse zahlt: 60, 70, 75 oder 100 %. Wählen Sie mehr als die Regelversorgung, bleibt der Festzuschuss gleich, und Sie tragen die Mehrkosten. Der Rechner zeigt die vier Beträge für jeden Befund.' },
       { q: 'Wie viele Befunde gibt es?', a: `Die Tabelle ab 1. Januar 2026 enthält ${h.M.BEFUNDE.length} Befunde in sieben Gruppen. Gruppe 1 betrifft Kronen, Gruppe 2 Brücken, Gruppe 3 und 4 Prothesen, Gruppe 5 Interimsprothesen, Gruppe 6 Reparaturen und Gruppe 7 implantatgetragene Arbeiten. Verbindlich ist am Ende der Bescheid Ihrer Kasse oder die Rechnung der Praxis.` },
-      { q: 'Werden die Beträge jedes Jahr angepasst?', a: 'In der Regel zum Jahreswechsel. Für 2027 ändern sich zusätzlich die Sätze: Für Pläne, die die Kasse ab dem 1. Januar 2027 genehmigt, zahlt sie 50, 60 oder 65 % statt 60, 70 oder 75 %, im Härtefall weiter 100 % (BGBl. 2026 I Nr. 228); vorher genehmigte Pläne behalten die alten Sätze. Die Euro-Beträge je Befund für 2027 legt der Gemeinsame Bundesausschuss noch fest; bis dahin rechnet der Rechner die neuen Sätze auf die Beträge 2026 und sagt es.' },
+      { q: 'Werden die Beträge jedes Jahr angepasst?', a: 'In der Regel zum Jahreswechsel. Für 2027 ändern sich zusätzlich die Sätze: Für Pläne, die die Kasse ab dem 1. Januar 2027 genehmigt, zahlt sie 50, 60 oder 65 % statt 60, 70 oder 75 %, im Härtefall weiter 100 % (BGBl. 2026 I Nr. 228); vorher genehmigte Pläne behalten die alten Sätze. Die Euro-Beträge je Befund für 2027 hat der Gemeinsame Bundesausschuss am 17. Dezember 2026 beschlossen; sie stehen in der Tabelle unten, und der Rechner verwendet sie für ab dem 1. Januar 2027 genehmigte Pläne.' },
     ],
     body: (h) => `<h2>Regelversorgung Zahnersatz: Die Gruppen der Befunde</h2>
 ${h.table(['Gruppe', 'Inhalt', 'Befunde'], [['1', 'Erhaltungswürdiger Zahn: Kronen, Stiftaufbauten'], ['2', 'Zahnbegrenzte Lücken: Brücken'], ['3', 'Lücken ohne Brückenmöglichkeit: Teilprothesen'], ['4', 'Restzahnbestand bis 3 Zähne und zahnlose Kiefer'], ['5', 'Interimsversorgung'], ['6', 'Wiederherstellung und Erweiterung'], ['7', 'Implantatgetragene Versorgung, Erneuerung und Wiederherstellung']].map(([g, t]) => [g, t, h.M.BEFUNDE.filter((b) => b.nr.startsWith(g + '.')).length]), 'Festzuschuss-Befunde ab 1. Januar 2026', ['l', 'l', 'r'])}
 <h2>Gleichartig und andersartig</h2>
 <p>Gleichartig ist eine Versorgung, die die Regelversorgung enthält und etwas hinzufügt, etwa eine vollverblendete statt einer Metallkrone. Andersartig ist eine andere Art der Versorgung, etwa ein Implantat statt einer Brücke. In beiden Fällen zahlt die Kasse den Festzuschuss des Befunds; den Rest tragen Sie.</p>
 <h2>Alle Beträge</h2>
-<p>Die vollständige Tabelle aller Befunde mit vier Beträgen steht auf der ${h.a('home', 'Startseite')}.</p>`,
+<p>Die vollständige Tabelle aller Befunde mit vier Beträgen steht auf der ${h.a('home', 'Startseite')}.</p>
+<h2>Beträge ab 1. Januar 2027</h2>
+<p>Für Heil- und Kostenpläne, die die Kasse ab dem 1. Januar 2027 genehmigt, gelten neue Beträge: der ${h.src('gba2027', 'Gemeinsame Bundesausschuss hat sie am 17. Dezember 2026 beschlossen')}. Der Beschluss tritt mit Wirkung vom 1. Januar 2027 in Kraft; am 23. Dezember 2026 stand seine Veröffentlichung im Bundesanzeiger noch aus. Für vorher genehmigte Pläne bleibt es bei den Beträgen 2026. Was die Kürzung für Ihren Plan bedeutet, zeigt die Seite zum ${h.a('festzuschuss-2027', 'Festzuschuss 2027')}.</p>
+${h.table(['Befund', '50 % (ohne Bonus)', '60 % (Bonus 5 Jahre)', '65 % (Bonus 10 Jahre)', '100 % (Härtefall)'], h.M.BEFUNDE.map((b) => [`${b.nr} ${b.de}`, ...([0, 1, 2, 3] as const).map((s) => h.eur2(h.M.festzuschuss(b.nr, s, 1, true)))]), 'Festzuschüsse für ab dem 1. Januar 2027 genehmigte Pläne; Gemeinsamer Bundesausschuss, Beschluss vom 17.12.2026', ['l', 'r', 'r', 'r', 'r'])}`,
   },
   en: {
     slug: 'standard-care-dentures', nav: 'Standard care', card: 'The four amounts for every finding in 2026: 60, 70, 75 and 100%.',
@@ -31,13 +34,16 @@ ${h.table(['Gruppe', 'Inhalt', 'Befunde'], [['1', 'Erhaltungswürdiger Zahn: Kro
     faqs: (h) => [
       { q: 'What is the difference between standard care and the fixed subsidy?', a: 'Standard care is the default solution for a finding, with a set cost; the fixed subsidy is the share of it the insurer pays: 60, 70, 75 or 100%. If you choose more than standard care, the subsidy stays the same and you bear the extra cost. The calculator shows the four amounts for every finding.' },
       { q: 'How many findings are there?', a: `The table from 1 January 2026 contains ${h.M.BEFUNDE.length} findings in seven groups. Group 1 covers crowns, group 2 bridges, groups 3 and 4 dentures, group 5 interim dentures, group 6 repairs and group 7 implant-supported work. In the end, what binds is your insurer’s decision or the practice’s bill.` },
-      { q: 'Are the amounts updated every year?', a: 'Usually at the turn of the year. For 2027 the rates change as well: for plans the insurer approves from 1 January 2027 it pays 50, 60 or 65% instead of 60, 70 or 75%, still 100% under the hardship rule (Federal Law Gazette 2026 I No. 228); plans approved earlier keep the old rates. The Federal Joint Committee has yet to set the 2027 euro amounts per finding; until then the calculator applies the new rates to the 2026 amounts and says so.' },
+      { q: 'Are the amounts updated every year?', a: 'Usually at the turn of the year. For 2027 the rates change as well: for plans the insurer approves from 1 January 2027 it pays 50, 60 or 65% instead of 60, 70 or 75%, still 100% under the hardship rule (Federal Law Gazette 2026 I No. 228); plans approved earlier keep the old rates. The Federal Joint Committee set the 2027 euro amounts per finding on 17 December 2026; they are in the table below, and the calculator uses them for plans approved from 1 January 2027.' },
     ],
     body: (h) => `<h2>Standard care for dentures in Germany: groups of findings</h2>
 ${h.table(['Group', 'Content', 'Findings'], [['1', 'Tooth worth keeping: crowns, post cores'], ['2', 'Gaps bounded by teeth: bridges'], ['3', 'Gaps a bridge cannot close: partial dentures'], ['4', 'Up to 3 remaining teeth and toothless jaws'], ['5', 'Interim dentures'], ['6', 'Repairs and extensions'], ['7', 'Implant-supported work: renewal and repair']].map(([g, t]) => [g, t, h.M.BEFUNDE.filter((b) => b.nr.startsWith(g + '.')).length]), 'Fixed-subsidy findings from 1 January 2026', ['l', 'l', 'r'])}
 <h2>Same-type and different-type</h2>
 <p>Same-type care contains standard care and adds something, such as a fully faced crown instead of a metal one. Different-type care is another kind of treatment, such as an implant instead of a bridge. In both cases the insurer pays the subsidy for the finding; you bear the rest.</p>
 <h2>All amounts</h2>
-<p>The full table of every finding with its four amounts is on the ${h.a('home', 'home page')}.</p>`,
+<p>The full table of every finding with its four amounts is on the ${h.a('home', 'home page')}.</p>
+<h2>Amounts from 1 January 2027</h2>
+<p>New amounts apply to treatment and cost plans the insurer approves from 1 January 2027: the ${h.src('gba2027', 'Federal Joint Committee set them on 17 December 2026')}. The decision takes effect on 1 January 2027; on 23 December 2026 its publication in the Federal Gazette (Bundesanzeiger) was still pending. Plans approved earlier keep the 2026 amounts. The ${h.a('festzuschuss-2027', 'subsidy 2027')} page shows what the cut means for your plan.</p>
+${h.table(['Finding', '50% (no bonus)', '60% (bonus 5 years)', '65% (bonus 10 years)', '100% (hardship)'], h.M.BEFUNDE.map((b) => [`${b.nr} ${b.en}`, ...([0, 1, 2, 3] as const).map((s) => h.eur2(h.M.festzuschuss(b.nr, s, 1, true)))]), 'Fixed subsidies for plans approved from 1 January 2027; Federal Joint Committee, decision of 17 Dec 2026', ['l', 'r', 'r', 'r', 'r'])}`,
   },
 });

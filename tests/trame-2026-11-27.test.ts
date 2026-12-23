@@ -253,3 +253,12 @@ describe('5. petits défauts d’écran communs', () => {
     expect(k).toMatch(/text-2xl[^"]*">Einzelunternehmen</);
   });
 });
+
+describe('bascule datée du 1.1.2027 (defDepuis, 2026-12-23)', () => {
+  const i = { id: 'hkp', label: 'x', def: 0, defDepuis: { date: '2027-01-01', def: 1 } };
+  it('avant le 1.1.2027 : la valeur du build reste ; à partir du 1.1.2027 : « ab 1.1.2027 »', () => {
+    expect(dateDuJour(i, new Date(2026, 11, 31, 23, 59))).toBeUndefined();
+    expect(dateDuJour(i, new Date(2027, 0, 1, 0, 1))).toBe(1);
+    expect(dateDuJour(i, new Date(2027, 0, 2))).toBe(1);
+  });
+});

@@ -21,7 +21,7 @@ export default (l: L): MiniSpec => ({
       rows: [[T(l, 'Festzuschuss erwartet für diesen Befund', 'Subsidy expected for this finding'), eur2(erw, l)], [T(l, 'Abweichung zum Plan', 'Difference from the plan'), eur2(diff, l)]],
       alert: Math.abs(diff) > 0.05 ? T(l, 'Der Plan weicht ab: weitere Befunde im Plan? Bonus eingetragen? Fragen Sie die Praxis oder die Kasse.', 'The plan differs: more findings on it? Bonus entered? Ask the practice or the insurer.') : undefined,
       details: T(l, 'Der Plan nennt alle Befunde mit Nummer; die Kasse trägt den Festzuschuss ein und genehmigt ihn vor Behandlungsbeginn. Mehrere Befunde zählen zusammen.', 'The plan lists every finding by number; the insurer enters and approves the subsidy before treatment starts. Several findings add up.'),
-      sources: T(l, '§ 55 und § 87 Abs. 1a SGB V; KZBV, Festzuschüsse ab 01.01.2026; ab 1.1.2027 genehmigte Pläne: 50, 60 oder 65 % (BGBl. 2026 I Nr. 228), auf die Beträge 2026 gerechnet, bis die Beträge 2027 beschlossen sind.', 'ss. 55 and 87(1a) SGB V; KZBV fixed subsidies from 1 January 2026; plans approved from 1 January 2027: 50, 60 or 65% (Federal Law Gazette 2026 I No. 228), applied to the 2026 amounts until the 2027 amounts are set.'),
+      sources: T(l, '§ 55 und § 87 Abs. 1a SGB V; KZBV, Festzuschüsse ab 01.01.2026; ab 1.1.2027 genehmigte Pläne: 50, 60 oder 65 % (BGBl. 2026 I Nr. 228), Beträge 2027 nach Beschluss des Gemeinsamen Bundesausschusses vom 17.12.2026.', 'ss. 55 and 87(1a) SGB V; KZBV fixed subsidies from 1 January 2026; plans approved from 1 January 2027: 50, 60 or 65% (Federal Law Gazette 2026 I No. 228), 2027 amounts as set by the Federal Joint Committee on 17 Dec 2026.'),
     };
   },
 });

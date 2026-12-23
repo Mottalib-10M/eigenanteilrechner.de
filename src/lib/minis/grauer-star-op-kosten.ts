@@ -10,7 +10,7 @@ export default (l: L): MiniSpec => ({
     { id: 'mehr', label: T(l, 'Aufpreis Sonderlinse je Auge', 'Premium lens surcharge per eye'), def: EX.mehrkosten_linse, unit: '€', max: 10000 },
     { id: 'tage', label: T(l, 'Nächte im Krankenhaus', 'Nights in hospital'), def: 0, max: 60, showIf: (v) => v.gkv === 1 },
     // § 61 Satz 2 SGB V n. F. (BGBl. 2026 I Nr. 228) : 15 € par jour à partir du 1.1.2027.
-    { id: 'ab2027', label: T(l, 'Aufenthalt im Krankenhaus', 'Hospital stay'), def: 0, options: [{ value: '0', label: '2026' }, { value: '1', label: T(l, 'ab 1.1.2027', 'from 1 Jan 2027') }], showIf: (v) => v.gkv === 1 && v.tage > 0 },
+    { id: 'ab2027', label: T(l, 'Aufenthalt im Krankenhaus', 'Hospital stay'), def: 0, defDepuis: { date: '2027-01-01', def: 1 }, options: [{ value: '0', label: '2026' }, { value: '1', label: T(l, 'ab 1.1.2027', 'from 1 Jan 2027') }], showIf: (v) => v.gkv === 1 && v.tage > 0 },
     { ...faktorInput(l, EX.faktorZ), showIf: (v) => v.gkv === 0 },
   ],
   run: (v) => {

@@ -11,7 +11,7 @@ export default (l: L): MiniSpec => ({
       // Choix qui renverse la réponse : boutons sans valeur d'avance (éditeur, 27/11) ; 1 = Nein, 2 = Ja.
       choisir: T(l, 'Bitte zuerst Ja oder Nein wählen: Bürgergeld, Grundsicherung, Sozialhilfe oder BAföG?', 'Please choose Yes or No first: citizen’s income, basic income support, social assistance or BAföG?'),
       options: [{ value: '1', label: T(l, 'Nein', 'No') }, { value: '2', label: T(l, 'Ja', 'Yes') }] },
-    { id: 'jahr', liste: true, label: T(l, 'Heil- und Kostenplan genehmigt', 'Treatment plan approved'), def: 2026, options: [{ value: '2026', label: T(l, 'bis 31.12.2026', 'by 31 Dec 2026') }, { value: '2027', label: T(l, 'ab 1.1.2027', 'from 1 Jan 2027') }] },
+    { id: 'jahr', liste: true, label: T(l, 'Heil- und Kostenplan genehmigt', 'Treatment plan approved'), def: 2026, defDepuis: { date: '2027-01-01', def: 2027 }, options: [{ value: '2026', label: T(l, 'bis 31.12.2026', 'by 31 Dec 2026') }, { value: '2027', label: T(l, 'ab 1.1.2027', 'from 1 Jan 2027') }] },
     { id: 'befund', label: T(l, 'Befund laut Heil- und Kostenplan', 'Finding on your treatment plan'), def: befundIdx('1.1'), options: befundOpts(l), decisif: true, help: T(l, 'Steht im Plan neben dem Zahn, zum Beispiel 4.2 für einen zahnlosen Oberkiefer', 'Shown on the plan next to the tooth, for example 4.2 for an upper jaw with no teeth') },
     { ...bonusInput(l), decisif: true },
     { id: 'rechnung', label: T(l, 'Gesamtbetrag des Plans', 'Total of the plan'), def: EX.rechnung_krone, unit: '€', max: 100000, decisif: true },

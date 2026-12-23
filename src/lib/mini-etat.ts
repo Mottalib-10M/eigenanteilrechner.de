@@ -85,6 +85,10 @@ export const dansRepli = (i: MiniInput) => !!i.avance && !i.decisif && !i.dateEx
 export const groupeDe = (i: MiniInput) => i.groupe ?? !(!i.unit && !i.decimals && Number.isInteger(i.def) && i.def >= 1900 && i.def <= 2100);
 /** Valeur d'un champ `dateExemple` pour ce jour : aujourd'hui moins `joursAvant` (heure locale du lecteur). */
 export function dateDuJour(i: MiniInput, aujourdhui = new Date()): number | undefined {
+  if (i.defDepuis) { // bascule datée : comparaison AAAA-MM-JJ en heure locale du lecteur
+    const p = (n: number) => String(n).padStart(2, '0');
+    return `${aujourdhui.getFullYear()}-${p(aujourdhui.getMonth() + 1)}-${p(aujourdhui.getDate())}` >= i.defDepuis.date ? i.defDepuis.def : undefined;
+  }
   if (!i.dateExemple) return undefined;
   const d = new Date(aujourdhui.getFullYear(), aujourdhui.getMonth(), aujourdhui.getDate() - i.dateExemple.joursAvant);
   const a = d.getFullYear(), m = d.getMonth() + 1, j = d.getDate();
